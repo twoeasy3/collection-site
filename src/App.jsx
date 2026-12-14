@@ -26,6 +26,7 @@ import { useMissingImages } from './hooks/useMissingImages';
 import { useColumnCount, useSelectedCardHighlight, useAutoScrollToSelection } from './hooks/useGalleryDom';
 import { useCarDeepLink, readInitialCarId } from './hooks/useCarDeepLink';
 import { useKeyboardNav, KEYBOARD_SHORTCUTS } from './hooks/useKeyboardNav';
+import { useDailyCar, shouldAutoOpenSpotlight } from './hooks/useDailyCar';
 
 import AppSidebar, { DesktopSecondarySidebar } from './components/AppSidebar';
 import CarDetailsPane from './components/CarDetailsPane';
@@ -37,6 +38,7 @@ import CastingCopyModal from './components/CastingCopyModal';
 import DragDropOverlay from './components/DragDropOverlay';
 import SensitivePreviewOverlay from './components/SensitivePreviewOverlay';
 import HeroPopup from './components/HeroPopup';
+import DailyCarSpotlight from './components/DailyCarSpotlight';
 import MobileTopBar from './components/MobileTopBar';
 import MobileEditOverlay from './components/MobileEditOverlay';
 import MobileBottomNav from './components/MobileBottomNav';
@@ -79,6 +81,9 @@ function App({ isPublic = false }) {
   const isGalleryEditingRef = useRef(false);
   isGalleryEditingRef.current = isGalleryEditing;
   const [heroPopupOpen, setHeroPopupOpen] = useState(false);
+  // Car of the Day: auto-opens once per day on the public display, unless the
+  // visitor arrived via a ?car= deep link.
+  const [spotlightOpen, setSpotlightOpen] = useState(() => isPublic && !readInitialCarId() && shouldAutoOpenSpotlight());
   const [prioritizeAiPending, setPrioritizeAiPending] = useState(false);
   const [expandedStacks, setExpandedStacks] = useState(new Set());
   const [isDragging, setIsDragging] = useState(false);
@@ -110,6 +115,7 @@ function App({ isPublic = false }) {
   const uploads = useImageUploads(showToast);
   const { imageUpdates, sensitivePreview, setSensitivePreview } = uploads;
   const { getStats, statsAvailable, editStats, resetStats, classPercentile, classQuantile, classProfile, classSizes } = useCarStats();
+  const daily = useDailyCar(cars, getStats);
 
   // Rating sort replaces the chosen grouping with a by-class view; the tab
   // choice is kept so A-Z returns to it.
@@ -270,7 +276,7 @@ function App({ isPublic = false }) {
   const keyboardCtxRef = useRef(null);
   keyboardCtxRef.current = {
     viewMode, isGalleryEditing, heroPopupOpen, gridPaneRef,
-    modalOpen: !!(dialog.active || castingCopy.castingCopyState || sensitivePreview || isDragging),
+    modalOpen: !!(dialog.active || castingCopy.castingCopyState || sensitivePreview || isDragging || spotlightOpen),
     canEdit: !isPublic && hasAdminKey,
     navigable: navigableCars, selectedId: selectedCar?.ID ?? null, selectedGroup: selectedCarGroup,
     hasLetter: !!selectedLetter,
@@ -337,6 +343,15 @@ function App({ isPublic = false }) {
         <HeroPopup src={getHeroImage(selectedCar, imageUpdates)} alt={getCarDisplayName(selectedCar)} fallbackSrc={FALLBACK_HERO_IMAGE} onClose={() => setHeroPopupOpen(false)} />
       )}
 
+      {spotlightOpen && daily.spotlightCar && (
+        <DailyCarSpotlight
+          daily={daily} imageUpdates={imageUpdates}
+          getStats={getStats} classPercentile={classPercentile} statsAvailable={statsAvailable}
+          onViewInGallery={(car) => { setSpotlightOpen(false); setViewMode('gallery'); handleSelectCar(car); }}
+          onClose={() => setSpotlightOpen(false)}
+        />
+      )}
+
       {isMobile && !isPublic && isGalleryEditing && selectedCar && (
         <MobileEditOverlay
           selectedCar={selectedCar} onClose={cancelGalleryEdits}
@@ -384,7 +399,7 @@ function App({ isPublic = false }) {
         isMobile={isMobile} isPublic={isPublic} sidebarOpen={sidebarOpen} setSidebarOpen={setSidebarOpen}
         auth={{ hasAdminKey, onLogin: handleAdminLogin, onLogout: handleAdminLogout }}
         admin={{ onCreateNew: handleCreateNew, onFillToId: mutations.handleFillToId, backupAvailable, onUndo: undoSave, onPublish: mutations.handlePublish }}
-        view={{ viewMode, setViewMode, stackingEnabled, setStackingEnabled, sortMode, setSortMode, statsAvailable, theme, setTheme, soundEnabled, setSoundEnabled, autoScroll, toggleAutoScroll, useRemoteImages, toggleImageSource }}
+        view={{ viewMode, setViewMode, stackingEnabled, setStackingEnabled, sortMode, setSortMode, statsAvailable, theme, setTheme, soundEnabled, setSoundEnabled, autoScroll, toggleAutoScroll, useRemoteImages, toggleImageSource, onOpenSpotlight: () => setSpotlightOpen(true) }}
         search={{ searchMode, setSearchMode, searchInput, setSearchInput, searchInputRef, pendingAiCount: pendingAiSuggestions.length, prioritizeAiPending, setPrioritizeAiPending }}
         grouping={grouping}
       />
@@ -454,7 +469,7 @@ function App({ isPublic = false }) {
 
       </div>
 
-      {isMobile && <MobileBottomNav viewMode={viewMode} setViewMode={setViewMode} isPublic={isPublic} />}
+      {isMobile && <MobileBottomNav viewMode={viewMode} setViewMode={setViewMode} isPublic={isPublic} onOpenSpotlight={() => setSpotlightOpen(true)} />}
     </div>
   );
 }
