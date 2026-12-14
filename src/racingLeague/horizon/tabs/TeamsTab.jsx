@@ -1,13 +1,28 @@
-import { useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { CLASSES, TIERS, driverCategory } from '../data';
 import TierSwitch from '../../shared/TierSwitch';
 import { carImageUrl } from '../../shared/carImages';
+import HeadToHead from '../../shared/HeadToHead';
+import { compareEntrants, horizonClassOrder } from '../../shared/headToHead';
 
 function TeamsTab() {
   const [tierId, setTierId] = useState('tier1');
   const [selectedDriverId, setSelectedDriverId] = useState(null);
+  const [h2hClass, setH2hClass] = useState(CLASSES[0]);
   const tier = TIERS[tierId];
   const { teamsByClass, driversByTeam, teamById, driverById, season } = tier;
+
+  // Drivers sharing a car share its results, so the comparison is car vs car
+  // within one class; defaults to the top two in the final class standings.
+  const h2hEntrants = useMemo(
+    () => teamsByClass[h2hClass].map(t => ({ id: t.id, label: `#${t.car} ${t.name}`, color: t.colorPrimary })),
+    [teamsByClass, h2hClass],
+  );
+  const h2hFinal = season.races[season.races.length - 1].standingsAfter[h2hClass];
+  const h2hCompute = useCallback((idA, idB) => {
+    const opts = horizonClassOrder(h2hClass);
+    return compareEntrants(season.races, opts.getOrder, idA, idB, opts);
+  }, [season, h2hClass]);
 
   const selected = selectedDriverId ? driverById[selectedDriverId] : null;
   const selectedTeam = selected ? teamById[selected.teamId] : null;
@@ -83,6 +98,22 @@ function TeamsTab() {
           <button className="rl-detail-close" onClick={() => setSelectedDriverId(null)} aria-label="Close">×</button>
         </div>
       )}
+
+      <div className="rl-section-title">Head to head</div>
+      <HeadToHead
+        key={`${tierId}-${h2hClass}`}
+        entrants={h2hEntrants}
+        defaultA={h2hFinal[0]?.id}
+        defaultB={h2hFinal[1]?.id}
+        compute={h2hCompute}
+        controls={(
+          <div className="rl-toggle-row">
+            {CLASSES.map(cls => (
+              <button key={cls} className={`rl-toggle-btn${h2hClass === cls ? ' active' : ''}`} onClick={() => setH2hClass(cls)}>{cls}</button>
+            ))}
+          </div>
+        )}
+      />
     </div>
   );
 }
