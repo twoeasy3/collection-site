@@ -1,0 +1,347 @@
+{
+  "event": "window_close",
+  "family": "transfer",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "window_close.h.001",
+      "t": "Transfer window closes",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.002",
+      "t": "Market shuts: line-ups set for the new season",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.003",
+      "t": "The {year} transfer window is closed",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.004",
+      "t": "Window closed, grids complete",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.005",
+      "t": "TAF confirms close of the transfer window",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.006",
+      "t": "Window closes; rumour writers take a well-earned nap",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.007",
+      "t": "Market shuts, and the phones finally go quiet",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.008",
+      "t": "That is the window done. Somebody check on the team accountants",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.009",
+      "t": "The window closes, and everyone pretends they planned it this way",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.010",
+      "t": "The doors slam shut on the transfer market",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.011",
+      "t": "Window closed: the winners and losers of the market",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.012",
+      "t": "No more deals: the market is shut",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.013",
+      "t": "Final whistle on the transfer window",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.014",
+      "t": "Window closed: which team did the best business?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.015",
+      "t": "After the window, who is under the most pressure?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.016",
+      "t": "The market is shut. Did anyone get it badly wrong?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.h.017",
+      "t": "Grids are set, but are they settled?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "window_close.l.001",
+      "t": "The transfer window has closed, and every team now has its line-up in place for the new season.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.002",
+      "t": "The market is shut. From here, teams can only reshuffle within their own squads or sign from the free-agent pool.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.003",
+      "t": "The Apex Federation confirmed the close of the transfer window today, with all race seats filled.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.004",
+      "t": "The last contracts have been filed and the window is closed until the end of next season.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.005",
+      "t": "The transfer window is closed, and the paddock can return to its usual hobby of arguing about the racing.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.006",
+      "t": "That is the end of the window. Every team is delighted with its business, as every team always is.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.007",
+      "t": "It is over. The transfer window has closed, and for better or worse the grids are set.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.008",
+      "t": "The window has slammed shut on a market that left some teams celebrating and others counting the cost.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.009",
+      "t": "The window is closed, but the verdicts on its business will take a whole season to arrive.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.l.010",
+      "t": "With the market shut, attention turns to which new partnerships will click and which will crack.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "window_close.d.001",
+      "t": "Mid-season changes are limited to free-agent signings and reserve swaps within a team.",
+      "tones": [
+        "neutral",
+        "wry",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.d.002",
+      "t": "Any seats still vacant on deadline day were filled from the free-agent pool.",
+      "tones": [
+        "neutral",
+        "wry",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.d.003",
+      "t": "Drivers left without a seat stay in the free-agent pool.",
+      "tones": [
+        "neutral",
+        "wry",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.d.004",
+      "t": "The next window opens after the final round of next season.",
+      "tones": [
+        "neutral",
+        "wry",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_close.d.005",
+      "t": "New contracts take effect from the first round of the new season.",
+      "tones": [
+        "neutral",
+        "wry",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

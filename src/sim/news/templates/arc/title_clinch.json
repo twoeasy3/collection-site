@@ -1,0 +1,229 @@
+{
+  "event": "title_clinch",
+  "family": "arc",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "title_clinch.h.001",
+      "t": "{driver.last} clinches the {league.short} title",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.h.002",
+      "t": "{driver.name} is {league.name} champion with {rounds.left} still to run",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.h.003",
+      "t": "Title settled: {driver.last} can no longer be caught",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.h.004",
+      "t": "{team.name}'s {driver.last} wraps up the championship at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.h.005",
+      "t": "Champion! {driver.last} seals the {league.short} crown",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.h.006",
+      "t": "{driver.last} makes it official in style: {league.short} champion",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.h.007",
+      "t": "Crowned early: {driver.last} puts the {league.short} title beyond reach",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.h.008",
+      "t": "Nobody could live with {driver.last} this season, and now {driver.he} has the title to prove it",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.h.009",
+      "t": "{driver.natAdj} star {driver.last} takes the {league.name} title",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.h.010",
+      "t": "It is done: {driver.last} is champion, and {rival.last} is out of time",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.h.011",
+      "t": "{rival.last}'s challenge ends as {driver.last} clinches the title",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.h.012",
+      "t": "The wait is over for {driver.last}, the new {league.short} champion",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.h.013",
+      "t": "{driver.last} seals the title at {venue.short}, and the {league.short} exhales",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.h.014",
+      "t": "{points.ahead} clear and out of reach: {driver.last} takes the crown",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.h.015",
+      "t": "{driver.last} lifts the {discipline.trophy} with rounds to spare",
+      "tones": [
+        "hype"
+      ],
+      "tiers": [
+        1
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "title_clinch.l.001",
+      "t": "{driver.name} has clinched the {league.name} title with {rounds.left} still to run, after round {round} at {venue.short} left {driver.him} out of reach.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.l.002",
+      "t": "Round {round} at {venue.short} settled it: {driver.name} of {team.name} is the {year} {league.name} champion.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.l.003",
+      "t": "{driver.name} is champion. A result at {venue.short} put {driver.him} beyond the reach of {rival.name}, who can no longer close the gap.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.l.004",
+      "t": "With {driver.points} points and {rounds.left} still to run, {driver.name} can no longer be caught in the {league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.l.005",
+      "t": "The {league.name} title is decided early. {driver.name} sealed it at {venue.short}, {points.ahead} clear of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_clinch.l.006",
+      "t": "What a season from {driver.name}! The {team.name} driver wrapped up the {league.name} title at {venue.short}, with rounds to spare.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.l.007",
+      "t": "{driver.name} has turned a brilliant {year} into a championship, clinching the {league.short} crown with {rounds.left} still to run.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.l.008",
+      "t": "Champion, and with time to spare. {driver.name} put the {league.name} title out of reach at {venue.short}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_clinch.l.009",
+      "t": "For {rival.name}, the arithmetic finally ran out at {venue.short}. For {driver.name}, it means the {league.name} title.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.l.010",
+      "t": "It came down to numbers at {venue.short}, and the numbers said {driver.name}. The {league.short} title is settled.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_clinch.l.011",
+      "t": "{driver.name} needed one more strong result. {driver.He} got it at {venue.short}, and with it the {league.name} title.",
+      "tones": [
+        "dramatic"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "title_clinch.d.001",
+      "t": "{driver.last} has {driver.points} points, a total nobody can now match."
+    },
+    {
+      "id": "title_clinch.d.002",
+      "t": "{rival.last} remains the closest challenger, {points.ahead} back."
+    },
+    {
+      "id": "title_clinch.d.003",
+      "t": "{team.name} also celebrates its part in a title-winning campaign."
+    },
+    {
+      "id": "title_clinch.d.004",
+      "t": "What remains of the calendar is now a victory parade for {driver.last}."
+    },
+    {
+      "id": "title_clinch.d.005",
+      "t": "{driver.last}, {driver.age}, becomes the {year} champion of the {league.name}."
+    },
+    {
+      "id": "title_clinch.d.006",
+      "t": "{team.principal} and {team.name} can begin the celebrations early."
+    },
+    {
+      "id": "title_clinch.d.007",
+      "t": "The title was built on consistency, round after round."
+    },
+    {
+      "id": "title_clinch.d.008",
+      "t": "{driver.last} sits on {driver.points} points, a total nobody can now reach."
+    }
+  ],
+  "quotes": []
+}

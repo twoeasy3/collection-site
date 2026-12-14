@@ -1,0 +1,974 @@
+{
+  "title": "News template corpus: file format and slot dictionary (DESIGN.md §4.3–§4.5)",
+  "version": 1,
+  "description": [
+    "Writers create JSON files at src/sim/news/templates/<family>/<event>.json (one per event type) and quotes/<speaker>.json. Never hand-edit _index.generated.js.",
+    "Validate with: npm run sim:templates && node scripts/sim/lint-templates.mjs [your files or dirs]. Add --strict to require every event file and the 3,600 total.",
+    "Template entry fields: id (unique, <event>.<h|l|d|q>.<nnn>, the letter matching the array), t (text), tones (default [\"neutral\"]), disc (default [\"*\"]), tiers (default [1,2,3,4]), when (each key must be present in event data and its value in the list), needs (extra slot paths that must be present), w (weight > 0, default 1). Quote entries also have sentiment.",
+    "Every {slot} used in t outside an optional fragment is automatically required (a template whose slots are missing is simply not eligible). needs is for slots you want guaranteed but do not print, or for documentation.",
+    "needs may name a bare root (\"driver\", \"venue\", \"team\", ...): that means \"<root>.name\" must be present (as in the §4.3 example).",
+    "Optional fragments: the single space after the colon is dropped, so write the surrounding spaces OUTSIDE the fragment: \"{driver.name} {?team.name: of {team.name}} won\" (double spaces left by an omitted fragment are collapsed, and \" ,\" / \" .\" are tidied).",
+    "Text syntax: {path} slot; modifiers {x.ord} (3 -> third, 13 -> 13th), {x.Cap}, {x.upper}, {x.lower} (max 2 chained, e.g. {driver.pos.ord.Cap}); pronouns {driver.he|him|his|himself} and capitalised {driver.He|Him|His|Himself} for any person root (needs <root>.gender); inline variation [[a|b|c]] (one level, >= 2 options, options may contain {slots}); optional fragment {?slot: text with {slot}} rendered only when slot is present (no nesting).",
+    "Pronoun rule: write so both he and she read grammatically (singular verbs; avoid he/she contractions that change form).",
+    "Numbers are printed as-is (integers) or to 1 decimal; pre-formatted strings (gap, fee, salary) are printed verbatim. Arrays print as \"a, b and c\".",
+    "Headlines: no trailing full stop. Ledes/details: full sentences ending in . ! or ?. Quotes: the spoken words only (no surrounding quote marks, no attribution); the engine adds `\"<t>,\" said {speaker.name}.` variants."
+  ],
+  "tones": [
+    "neutral",
+    "hype",
+    "dramatic",
+    "critical",
+    "wry",
+    "somber",
+    "speculative"
+  ],
+  "disciplines": [
+    "*",
+    "gp",
+    "endurance",
+    "rally",
+    "touring",
+    "drift"
+  ],
+  "tiers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "parts": {
+    "headlines": "h",
+    "ledes": "l",
+    "details": "d",
+    "quotes": "q"
+  },
+  "sentiments": [
+    "elated",
+    "satisfied",
+    "frustrated",
+    "defiant",
+    "gutted",
+    "diplomatic",
+    "ominous"
+  ],
+  "speakers": [
+    "driver",
+    "principal",
+    "rival",
+    "steward"
+  ],
+  "minimums": {
+    "note": "Per event file (§4.5). headlines = generic headlines (disc contains \"*\"; for a discipline-specific event file such as drift_omt, headlines for its own discipline also count). perDiscipline = headlines whose disc names that discipline, required for EACH of the 5 disciplines, only for the events in perDisciplineHeadlineEvents.",
+    "H": {
+      "headlines": 24,
+      "perDiscipline": 6,
+      "ledes": 24,
+      "details": 12
+    },
+    "M": {
+      "headlines": 12,
+      "perDiscipline": 0,
+      "ledes": 12,
+      "details": 6
+    },
+    "L": {
+      "headlines": 8,
+      "perDiscipline": 0,
+      "ledes": 8,
+      "details": 4
+    },
+    "minTonesPerFile": 3,
+    "minHeadlinesPerUsedTone": 4,
+    "quotesPerSpeakerSentiment": 15,
+    "corpusTotal": 3600
+  },
+  "perDisciplineHeadlineEvents": [
+    "race_win",
+    "dominant_win",
+    "close_win",
+    "podium_surprise",
+    "pole_position",
+    "tier_roundup",
+    "dnf_mechanical",
+    "dnf_crash"
+  ],
+  "events": {
+    "race_win": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "dominant_win": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "close_win": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "maiden_win": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "home_win": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "comeback_win": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "podium_surprise": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "win_streak": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "back_to_back": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "pole_position": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "team_one_two": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "first_points": {
+      "family": "race",
+      "frequency": "M"
+    },
+    "tier_roundup": {
+      "family": "race",
+      "frequency": "H"
+    },
+    "gp_sprint_win": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "gp_sprint_double": {
+      "family": "discipline",
+      "frequency": "L"
+    },
+    "endurance_class_win": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "endurance_24h_win": {
+      "family": "discipline",
+      "frequency": "L"
+    },
+    "endurance_crew_hero": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "rally_power_stage": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "rally_stage_domination": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "rally_puncture": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "touring_reverse_grid_win": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "touring_ballast_leader_win": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "touring_double": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "drift_omt": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "drift_upset_battle": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "drift_perfect_run": {
+      "family": "discipline",
+      "frequency": "M"
+    },
+    "drift_qualifying_top": {
+      "family": "discipline",
+      "frequency": "H"
+    },
+    "dnf_mechanical": {
+      "family": "misfortune",
+      "frequency": "H"
+    },
+    "dnf_crash": {
+      "family": "misfortune",
+      "frequency": "H"
+    },
+    "injury": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "illness": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "return_from_injury": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "standin_debut": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "reserve_debut": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "form_slump": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "form_surge": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "morale_crisis": {
+      "family": "misfortune",
+      "frequency": "M"
+    },
+    "leader_change": {
+      "family": "arc",
+      "frequency": "H"
+    },
+    "title_clinch": {
+      "family": "arc",
+      "frequency": "L"
+    },
+    "title_decider_preview": {
+      "family": "arc",
+      "frequency": "L"
+    },
+    "title_won_final_round": {
+      "family": "arc",
+      "frequency": "L"
+    },
+    "promotion_clinched": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "relegation_confirmed": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "relegation_battle": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "midseason_report": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "season_preview": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "season_recap": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "record_broken": {
+      "family": "arc",
+      "frequency": "L"
+    },
+    "milestone": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "rivalry_flashpoint": {
+      "family": "arc",
+      "frequency": "M"
+    },
+    "signing": {
+      "family": "transfer",
+      "frequency": "H"
+    },
+    "signing_cross_discipline": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "renewal": {
+      "family": "transfer",
+      "frequency": "H"
+    },
+    "release": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "sacking": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "demotion_to_reserve": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "promotion_to_race": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "rookie_signing": {
+      "family": "transfer",
+      "frequency": "H"
+    },
+    "retirement": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "buyout": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "window_open": {
+      "family": "transfer",
+      "frequency": "L"
+    },
+    "window_close": {
+      "family": "transfer",
+      "frequency": "L"
+    },
+    "deadline_day": {
+      "family": "transfer",
+      "frequency": "L"
+    },
+    "unsigned_veteran": {
+      "family": "transfer",
+      "frequency": "M"
+    },
+    "rumour_linked": {
+      "family": "rumour",
+      "frequency": "H"
+    },
+    "bid_made": {
+      "family": "rumour",
+      "frequency": "H"
+    },
+    "bid_rejected": {
+      "family": "rumour",
+      "frequency": "H"
+    },
+    "counter_offer": {
+      "family": "rumour",
+      "frequency": "M"
+    },
+    "saga_update": {
+      "family": "rumour",
+      "frequency": "H"
+    },
+    "saga_end_moves": {
+      "family": "rumour",
+      "frequency": "M"
+    },
+    "saga_end_stays": {
+      "family": "rumour",
+      "frequency": "M"
+    },
+    "contract_rebel": {
+      "family": "rumour",
+      "frequency": "M"
+    },
+    "cl_qualifiers": {
+      "family": "cross",
+      "frequency": "L"
+    },
+    "cl_duel": {
+      "family": "cross",
+      "frequency": "M"
+    },
+    "cl_upset": {
+      "family": "cross",
+      "frequency": "M"
+    },
+    "cl_champion": {
+      "family": "cross",
+      "frequency": "L"
+    },
+    "wc_squads": {
+      "family": "cross",
+      "frequency": "L"
+    },
+    "wc_round": {
+      "family": "cross",
+      "frequency": "M"
+    },
+    "wc_nation_champion": {
+      "family": "cross",
+      "frequency": "L"
+    },
+    "wc_golden_driver": {
+      "family": "cross",
+      "frequency": "L"
+    }
+  },
+  "quoteFile": {
+    "path": "quotes/<speaker>.json",
+    "shape": "{ \"speaker\": \"driver\"|\"principal\"|\"rival\"|\"steward\", \"quotes\": [{ \"id\": \"<speaker>.q.<nnn>\", \"t\": \"...\", \"sentiment\": \"elated\", \"disc\": [\"*\"], \"needs\": [] }] }",
+    "note": "Event files may also carry event-specific quotes in \"quotes\" (id <event>.q.<nnn>, with sentiment and optional speaker); they are preferred over the shared pools when eligible. Inside a quote, {speaker.*} is the person speaking; the other slots are the event slots."
+  },
+  "slots": {
+    "note": "The sim provides these in event.data (nested objects or flat dotted keys; both work). The news engine fills some defaults itself (marked \"engine\"). Any path below may take modifiers; person roots also take pronouns.",
+    "groups": {
+      "person": {
+        "roots": {
+          "driver": "the lead person of the event (winner, signer, injured driver, ...)",
+          "rival": "the main opponent (runner-up, previous leader, rival bidder's target, duel opponent)",
+          "teammate": "the lead person's team-mate",
+          "codriver": "rally co-driver of the lead crew",
+          "replacement": "the person coming in (stand-in, reserve promoted, signing that replaces a sacked driver)",
+          "leader": "the championship leader when the lead person is not the leader",
+          "speaker": "quotes only: the person being quoted (engine)"
+        },
+        "keys": {
+          "id": {
+            "desc": "person id (engine uses it to fill missing keys and entity links)",
+            "example": "p00042"
+          },
+          "name": {
+            "desc": "full name",
+            "example": "Mara Velde"
+          },
+          "first": {
+            "desc": "first name",
+            "example": "Mara"
+          },
+          "last": {
+            "desc": "last name",
+            "example": "Velde"
+          },
+          "gender": {
+            "desc": "m | f; drives pronouns",
+            "example": "f"
+          },
+          "nat": {
+            "desc": "nationality as country name",
+            "example": "Finland"
+          },
+          "natAdj": {
+            "desc": "nationality adjective",
+            "example": "Finnish"
+          },
+          "number": {
+            "desc": "car number",
+            "example": 17
+          },
+          "age": {
+            "desc": "age in years",
+            "example": 24
+          },
+          "team": {
+            "desc": "current team name",
+            "example": "Basalt Racing"
+          },
+          "pos": {
+            "desc": "championship position (use .ord)",
+            "example": 3
+          },
+          "points": {
+            "desc": "championship points",
+            "example": 112
+          },
+          "wins": {
+            "desc": "wins this season",
+            "example": 4
+          },
+          "starts": {
+            "desc": "career starts in this discipline",
+            "example": 58
+          },
+          "finish": {
+            "desc": "finishing position in this round (use .ord)",
+            "example": 2
+          },
+          "grid": {
+            "desc": "grid / start position in this round",
+            "example": 9
+          },
+          "seed": {
+            "desc": "drift qualifying seed",
+            "example": 14
+          },
+          "role": {
+            "desc": "speaker only: descriptor, e.g. \"Basalt Racing team principal\" (engine)",
+            "example": "team principal at Basalt Racing"
+          }
+        },
+        "pronouns": [
+          "he",
+          "him",
+          "his",
+          "himself",
+          "He",
+          "Him",
+          "His",
+          "Himself"
+        ]
+      },
+      "team": {
+        "roots": {
+          "team": "the lead person's team (or the team the event is about)",
+          "from_team": "team being left",
+          "to_team": "team being joined",
+          "rival_team": "opposing / bidding team"
+        },
+        "keys": {
+          "id": {
+            "desc": "team id",
+            "example": "t0007"
+          },
+          "name": {
+            "desc": "team name",
+            "example": "Basalt Racing"
+          },
+          "short": {
+            "desc": "3-letter code",
+            "example": "BAS"
+          },
+          "principal": {
+            "desc": "team principal name",
+            "example": "Ilse Brandt"
+          },
+          "country": {
+            "desc": "team country name",
+            "example": "Germany"
+          },
+          "pos": {
+            "desc": "team standings position",
+            "example": 2
+          },
+          "points": {
+            "desc": "team points",
+            "example": 201
+          }
+        }
+      },
+      "league": {
+        "roots": {
+          "league": "the event's league (engine fills from leagueId)",
+          "from_league": "league being left",
+          "to_league": "league being joined"
+        },
+        "keys": {
+          "id": {
+            "desc": "league id",
+            "example": "gp-1"
+          },
+          "name": {
+            "desc": "league name",
+            "example": "World Grand Prix Championship"
+          },
+          "short": {
+            "desc": "short code",
+            "example": "WGP"
+          },
+          "tierName": {
+            "desc": "tier kind",
+            "example": "World Championship"
+          },
+          "tier": {
+            "desc": "tier number 1..4",
+            "example": 1
+          }
+        }
+      },
+      "venue": {
+        "roots": {
+          "venue": "the round's venue"
+        },
+        "keys": {
+          "name": {
+            "desc": "venue / event name",
+            "example": "Grand Prix of Corvessa"
+          },
+          "short": {
+            "desc": "short name",
+            "example": "Corvessa"
+          },
+          "country": {
+            "desc": "country name",
+            "example": "Portugal"
+          },
+          "circuit": {
+            "desc": "circuit name",
+            "example": "Corvessa Ring"
+          },
+          "surface": {
+            "desc": "rally: Gravel | Tarmac | Snow",
+            "example": "Gravel"
+          },
+          "hours": {
+            "desc": "endurance race length in hours",
+            "example": 24
+          },
+          "stages": {
+            "desc": "rally stage count",
+            "example": 18
+          },
+          "weather": {
+            "desc": "touring: wet | dry",
+            "example": "wet"
+          },
+          "style": {
+            "desc": "drift venue style",
+            "example": "technical"
+          },
+          "type": {
+            "desc": "gp: street | high-speed | technical",
+            "example": "street"
+          }
+        }
+      },
+      "discipline": {
+        "roots": {
+          "discipline": "the event's discipline (engine)"
+        },
+        "keys": {
+          "noun": {
+            "desc": "display noun",
+            "example": "Grand Prix"
+          },
+          "lower": {
+            "desc": "lower-case noun",
+            "example": "grand prix"
+          },
+          "trophy": {
+            "desc": "tier-1 drivers' trophy",
+            "example": "Solaris Trophy"
+          }
+        }
+      },
+      "cross": {
+        "roots": {
+          "cross": "cross-league event context (cross/ family)"
+        },
+        "keys": {
+          "name": {
+            "desc": "event name",
+            "example": "Apex Champions League"
+          },
+          "short": {
+            "desc": "event code",
+            "example": "ACL"
+          },
+          "round": {
+            "desc": "round label",
+            "example": "semi-final"
+          },
+          "edition": {
+            "desc": "edition label",
+            "example": "Edition V · 2032"
+          },
+          "discipline": {
+            "desc": "discipline noun of this duel / trial",
+            "example": "Rally"
+          }
+        }
+      }
+    },
+    "scalars": {
+      "round": {
+        "desc": "round number 1..16",
+        "example": 7
+      },
+      "rounds.left": {
+        "desc": "rounds remaining after this one",
+        "example": 9
+      },
+      "rounds.total": {
+        "desc": "rounds in the season",
+        "example": 16
+      },
+      "rounds.out": {
+        "desc": "injury: rounds expected out",
+        "example": 2
+      },
+      "season.label": {
+        "desc": "season label (engine)",
+        "example": "Season IX · 2032"
+      },
+      "year": {
+        "desc": "in-universe year (engine)",
+        "example": 2032
+      },
+      "gap": {
+        "desc": "pre-formatted winning gap",
+        "example": "4.2s"
+      },
+      "margin": {
+        "desc": "dominant | clear | close | photo",
+        "example": "clear"
+      },
+      "points": {
+        "desc": "points scored / at stake in this event",
+        "example": 25
+      },
+      "points.behind": {
+        "desc": "points off the lead",
+        "example": 12
+      },
+      "points.ahead": {
+        "desc": "lead over the next driver",
+        "example": 8
+      },
+      "streak": {
+        "desc": "consecutive wins / results",
+        "example": 3
+      },
+      "wins": {
+        "desc": "a win count relevant to the event",
+        "example": 5
+      },
+      "starts": {
+        "desc": "a start count relevant to the event",
+        "example": 100
+      },
+      "kg": {
+        "desc": "touring success ballast in kg",
+        "example": 45
+      },
+      "score": {
+        "desc": "drift judging score",
+        "example": 96.5
+      },
+      "fee": {
+        "desc": "pre-formatted transfer fee",
+        "example": "3.4m Cr"
+      },
+      "salary": {
+        "desc": "pre-formatted salary",
+        "example": "1.2m Cr a season"
+      },
+      "years": {
+        "desc": "contract length in seasons",
+        "example": 2
+      },
+      "grid": {
+        "desc": "grid position",
+        "example": 11
+      },
+      "finish": {
+        "desc": "finishing position (use .ord)",
+        "example": 3
+      },
+      "stage": {
+        "desc": "rally stage number",
+        "example": 12
+      },
+      "stages.won": {
+        "desc": "rally stages won",
+        "example": 8
+      },
+      "race": {
+        "desc": "touring race number 1 | 2",
+        "example": 2
+      },
+      "cls": {
+        "desc": "endurance class Prototype | GT",
+        "example": "GT"
+      },
+      "seat": {
+        "desc": "race | reserve | codriver | standin",
+        "example": "race"
+      },
+      "window": {
+        "desc": "offseason | midseason | emergency",
+        "example": "offseason"
+      },
+      "kind": {
+        "desc": "injury | illness (misfortune) or mech | crash",
+        "example": "injury"
+      },
+      "attempt": {
+        "desc": "saga bid attempt 1..3",
+        "example": 2
+      },
+      "milestone": {
+        "desc": "pre-formatted milestone",
+        "example": "100th start"
+      },
+      "record": {
+        "desc": "pre-formatted record description",
+        "example": "most wins in a season"
+      },
+      "count": {
+        "desc": "generic count (e.g. signings today, qualifiers)",
+        "example": 12
+      },
+      "winners.list": {
+        "desc": "digest: pre-formatted list of winners",
+        "example": "Mara Velde (Basalt Racing) and Theo Lind (Kestrel GP)"
+      },
+      "winners.count": {
+        "desc": "digest: number of winners listed",
+        "example": 2
+      },
+      "nation": {
+        "desc": "World Cup nation name",
+        "example": "Finland"
+      },
+      "nation.adj": {
+        "desc": "World Cup nation adjective",
+        "example": "Finnish"
+      },
+      "outlet.name": {
+        "desc": "the publishing outlet (engine)",
+        "example": "The Apex Wire"
+      }
+    }
+  },
+  "conditions": {
+    "note": "Keys allowed in \"when\" (any known slot path is also allowed). The sim sets these in event.data where relevant; a template with a when-key the event lacks is not eligible.",
+    "margin": [
+      "dominant",
+      "clear",
+      "close",
+      "photo"
+    ],
+    "isLeader": [
+      true,
+      false
+    ],
+    "wasLeader": [
+      true,
+      false
+    ],
+    "isFinalRound": [
+      true,
+      false
+    ],
+    "isHome": [
+      true,
+      false
+    ],
+    "isRookie": [
+      true,
+      false
+    ],
+    "isMaiden": [
+      true,
+      false
+    ],
+    "crossDiscipline": [
+      true,
+      false
+    ],
+    "atFault": [
+      true,
+      false
+    ],
+    "upset": [
+      true,
+      false
+    ],
+    "omt": [
+      true,
+      false
+    ],
+    "titleDecided": [
+      true,
+      false
+    ],
+    "cls": [
+      "Prototype",
+      "GT"
+    ],
+    "surface": [
+      "Gravel",
+      "Tarmac",
+      "Snow"
+    ],
+    "weather": [
+      "wet",
+      "dry"
+    ],
+    "kind": [
+      "injury",
+      "illness",
+      "mech",
+      "crash"
+    ],
+    "window": [
+      "offseason",
+      "midseason",
+      "emergency"
+    ],
+    "seat": [
+      "race",
+      "reserve",
+      "codriver",
+      "standin"
+    ],
+    "direction": [
+      "up",
+      "down"
+    ],
+    "race": [
+      1,
+      2
+    ]
+  },
+  "denylist": {
+    "note": "Real-world names that must not appear (linter warns, case-insensitive whole words).",
+    "words": [
+      "Formula 1",
+      "Formula One",
+      "F1",
+      "FIA",
+      "WRC",
+      "WEC",
+      "WTCC",
+      "WTCR",
+      "Le Mans",
+      "Daytona",
+      "Sebring",
+      "Nurburgring",
+      "Nürburgring",
+      "Monza",
+      "Silverstone",
+      "Spa-Francorchamps",
+      "Suzuka",
+      "Indy",
+      "IndyCar",
+      "NASCAR",
+      "Formula Drift",
+      "D1GP",
+      "Hamilton",
+      "Verstappen",
+      "Schumacher",
+      "Senna",
+      "Prost",
+      "Alonso",
+      "Leclerc",
+      "Loeb",
+      "Ogier",
+      "McRae",
+      "Ferrari",
+      "Mercedes",
+      "Red Bull",
+      "McLaren",
+      "Porsche",
+      "Toyota",
+      "Hyundai",
+      "Subaru",
+      "Mitsubishi",
+      "Lancia"
+    ]
+  }
+}

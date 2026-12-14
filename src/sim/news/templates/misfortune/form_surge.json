@@ -1,0 +1,536 @@
+{
+  "event": "form_surge",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "form_surge.h.001",
+      "t": "{driver.last} is flying",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.002",
+      "t": "Red-hot {driver.last} on a roll",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.003",
+      "t": "{driver.last} in the form of {driver.his} life",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.004",
+      "t": "Unstoppable? {driver.last}'s surge continues",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.005",
+      "t": "Top gear for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.006",
+      "t": "{driver.last} on an upswing",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.007",
+      "t": "Strong run continues for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.008",
+      "t": "Form rises for {driver.last} at {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.h.009",
+      "t": "Recent results lift {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.010",
+      "t": "{driver.last} turns the corner",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.011",
+      "t": "The {driver.last} revival is real",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.012",
+      "t": "From quiet to unmissable: the rise of {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.013",
+      "t": "Transformed: {driver.last} in recent rounds",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.014",
+      "t": "Go-faster setting apparently found by {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.015",
+      "t": "Rivals would like to know what {driver.last} is having for breakfast",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.016",
+      "t": "Suddenly everyone's problem: {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.h.017",
+      "t": "Polite no longer, {driver.last} starts scoring",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "form_surge.l.001",
+      "t": "{driver.name} is in the best form of the season, with recent results well ahead of expectations for the {team.name} driver.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.002",
+      "t": "Recent rounds have seen {driver.name} hit a rich vein of form, lifting {driver.him} to {driver.pos.ord} in the {league.name} standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos",
+        "league"
+      ]
+    },
+    {
+      "id": "form_surge.l.003",
+      "t": "{driver.name} has strung together a run of strong results, and the {team.name} driver is outperforming the car.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.004",
+      "t": "The upswing in {driver.name}'s form is impossible to ignore: {driver.he} has finished ahead of expectations round after round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.l.005",
+      "t": "{team.name} is reaping the rewards of {driver.name}'s purple patch.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.l.006",
+      "t": "Round {round} was the latest strong showing from {driver.name}, extending an impressive run for {team.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.007",
+      "t": "{driver.name}, {driver.age}, is driving with real confidence, consistently finishing higher than the {team.name} car's pace suggests.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.008",
+      "t": "{driver.name}'s rise in form has not gone unnoticed, with bigger teams in the {discipline.lower} paddock said to be watching.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "discipline.lower"
+      ]
+    },
+    {
+      "id": "form_surge.l.009",
+      "t": "{driver.name} is on fire. The {team.name} driver keeps beating cars that, on paper, should be faster.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.010",
+      "t": "Confidence, rhythm and results: {driver.name} has all three right now, and rivals in the {league.short} have taken note.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "form_surge.l.011",
+      "t": "A few rounds ago, nobody was talking about {driver.name}. Now the {team.name} driver is one of the stories of the {league.short} season.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "league"
+      ]
+    },
+    {
+      "id": "form_surge.l.012",
+      "t": "Form is temporary, but {driver.name}'s current run has been remarkable, and the {team.name} garage is enjoying every moment of it.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_surge.l.013",
+      "t": "{driver.name} is in the kind of form that makes rival engineers check their data twice.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "form_surge.d.001",
+      "t": "{driver.last} now sits {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos",
+        "driver.points"
+      ]
+    },
+    {
+      "id": "form_surge.d.002",
+      "t": "The team credits a calmer, more confident approach.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_surge.d.003",
+      "t": "{driver.He} credits a settled set-up and a clear head.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.d.004",
+      "t": "The challenge now is to keep the run going.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_surge.d.005",
+      "t": "Rivals have started to take {driver.last} seriously.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_surge.d.006",
+      "t": "A contract conversation may not be far away.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_surge.d.007",
+      "t": "Form like this tends to attract attention from elsewhere in the paddock.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

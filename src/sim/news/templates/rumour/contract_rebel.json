@@ -1,0 +1,285 @@
+{
+  "event": "contract_rebel",
+  "family": "rumour",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "contract_rebel.h.001",
+      "t": "Unrest at {from_team.short}? {driver.last} said to want out",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.002",
+      "t": "{driver.last} reportedly unhappy with {from_team.short} terms",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.003",
+      "t": "Sources: {driver.last} pushing for a new deal or a new team",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.004",
+      "t": "{driver.last} stalling on {from_team.short} talks, insiders claim",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.005",
+      "t": "Is {driver.last} angling for a way out of {from_team.short}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.006",
+      "t": "{driver.last} would like a word with {from_team.short} accounts",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.007",
+      "t": "{driver.last} and {from_team.short}: it is complicated",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.008",
+      "t": "Happy at {from_team.short}? {driver.last}'s silence says otherwise",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.009",
+      "t": "{driver.last} discovers the joys of contract negotiation",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.010",
+      "t": "{driver.last} rocks the boat at {from_team.short}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.011",
+      "t": "Contract standoff threatens {from_team.short} harmony",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.012",
+      "t": "{from_team.short} face unwanted distraction over {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.013",
+      "t": "{driver.last} row puts {from_team.name} in awkward spot",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.014",
+      "t": "Standoff! {driver.last} digs in against {from_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.015",
+      "t": "Cracks appear between {driver.last} and {from_team.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.016",
+      "t": "{driver.last} rebellion casts shadow over {from_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.017",
+      "t": "Showdown at {from_team.short}: {driver.last} wants change",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.018",
+      "t": "{driver.name} and {from_team.name} yet to agree new terms",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.019",
+      "t": "Contract talks stall between {driver.last} and {from_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.020",
+      "t": "{driver.last} seeking improved deal at {from_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.h.021",
+      "t": "No agreement yet on {driver.last} contract",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "contract_rebel.l.001",
+      "t": "{driver.name} is said to be unhappy with {driver.his} contract at {from_team.name}, according to people close to the driver.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.002",
+      "t": "Sources suggest {driver.name} has asked {from_team.name} to improve {driver.his} terms, and is prepared to listen to other offers if they do not.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.003",
+      "t": "All is reportedly not well between {driver.name} and {from_team.name}, with contract talks said to have stalled.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.004",
+      "t": "Paddock gossip has {driver.name} growing restless at {from_team.name}, and nobody at the team is rushing to deny it.",
+      "tones": [
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.005",
+      "t": "{driver.name} has reportedly decided that {driver.his} current deal at {from_team.name} undervalues {driver.him}. Agents everywhere nod in agreement.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.006",
+      "t": "Contract season has arrived at {from_team.name}, where {driver.name} is said to be in no hurry to make anyone's life easier.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.007",
+      "t": "A contract dispute with {driver.name} is the last thing {from_team.name} need, but that is what they appear to have.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.008",
+      "t": "The relationship between {driver.name} and {from_team.name} looks strained, with {driver.his} contract at the heart of it.",
+      "tones": [
+        "critical",
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.009",
+      "t": "Tension is rising at {from_team.name}, where {driver.name} is reportedly pushing hard for a better deal or a way out.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.010",
+      "t": "The future of {driver.name} at {from_team.name} is suddenly uncertain, amid reports of a breakdown in contract talks.",
+      "tones": [
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.011",
+      "t": "{driver.name} and {from_team.name} have yet to agree new terms, with reports suggesting the driver wants a substantial improvement.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.012",
+      "t": "{driver.name} is understood to be seeking better terms at {from_team.name}, and rival teams have noticed.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "contract_rebel.l.013",
+      "t": "Reports of friction between {driver.name} and {from_team.name} have surfaced as the market heats up.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "contract_rebel.d.001",
+      "t": "{driver.last} is currently paid a reported {salary}."
+    },
+    {
+      "id": "contract_rebel.d.002",
+      "t": "Rival teams, including {to_team.short}, are believed to be monitoring the situation."
+    },
+    {
+      "id": "contract_rebel.d.003",
+      "t": "{from_team.short} have not commented, beyond saying that talks are ongoing."
+    },
+    {
+      "id": "contract_rebel.d.004",
+      "t": "{driver.last} finished the season {driver.pos.ord} in the standings, which may strengthen {driver.his} hand."
+    },
+    {
+      "id": "contract_rebel.d.005",
+      "t": "Such disputes are often settled quietly, but this one has already spilled into the open."
+    },
+    {
+      "id": "contract_rebel.d.006",
+      "t": "At {driver.age}, {driver.last} may feel this is the moment to secure a bigger deal."
+    },
+    {
+      "id": "contract_rebel.d.007",
+      "t": "{from_team.principal} is said to be keen to resolve the matter before the deadline."
+    }
+  ],
+  "quotes": []
+}

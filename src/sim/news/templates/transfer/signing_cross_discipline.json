@@ -1,0 +1,480 @@
+{
+  "event": "signing_cross_discipline",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "signing_cross_discipline.h.001",
+      "t": "{driver.last} switches from {from_league.short} to {to_league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.002",
+      "t": "{driver.name} crosses over to {discipline.lower} with [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.003",
+      "t": "New discipline for {driver.last}: [[{to_team.short}|{to_team.name}]] sign the {from_league.short} racer",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.004",
+      "t": "{driver.last} leaves {from_league.name} behind for {to_team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.005",
+      "t": "Cross-discipline move: {driver.last} joins [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.006",
+      "t": "{driver.last} discovers there is more than one way to go fast",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.007",
+      "t": "Same helmet, different rulebook: {driver.last} joins [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.008",
+      "t": "{driver.last} heads to {discipline.lower}; the learning curve books a front-row seat",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.009",
+      "t": "{driver.last} to {to_league.short}, and the manual is very thick",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.010",
+      "t": "[[{to_team.short}|{to_team.name}]] hire {driver.last}, who will need a new vocabulary",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.011",
+      "t": "Bold switch! {driver.last} jumps from {from_league.short} to {to_league.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.012",
+      "t": "[[{to_team.short}|{to_team.name}]] raid {from_league.short} for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.013",
+      "t": "Crossover star {driver.last} arrives in {discipline.lower}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.014",
+      "t": "{driver.last} takes on a whole new challenge with [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.015",
+      "t": "Can {driver.last} adapt from {from_league.short} to {to_league.short}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.016",
+      "t": "Will {driver.last}'s skills translate to {discipline.lower}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.017",
+      "t": "{driver.last} crossover: inspired idea or expensive experiment?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.018",
+      "t": "How long before {driver.last} gets up to speed at [[{to_team.short}|{to_team.name}]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.019",
+      "t": "[[{to_team.short}|{to_team.name}]] look outside {discipline.lower} for {driver.last}. Why?",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.020",
+      "t": "Risky business: [[{to_team.short}|{to_team.name}]] hand a seat to newcomer {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.021",
+      "t": "{driver.last} switch leaves [[{to_team.short}|{to_team.name}]] with a steep learning bill",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.h.022",
+      "t": "Outsider {driver.last} gets the nod while {discipline.lower} regulars wait",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "signing_cross_discipline.l.001",
+      "t": "{driver.name} is leaving the {from_league.name} to join {to_team.name} in the {to_league.name}, a rare move between disciplines.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.002",
+      "t": "{to_team.name} have signed {driver.name} from {from_team.name}, bringing a {from_league.short} racer into {discipline.lower} on a {years}-year deal.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.003",
+      "t": "After a career built in the {from_league.name}, {driver.name} will race in {discipline.lower} for the first time with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.004",
+      "t": "The {to_league.name} welcomes a newcomer from another discipline: {driver.name} has agreed a {years}-year contract with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.005",
+      "t": "{driver.name}, {driver.age}, swaps the {from_league.short} for the {to_league.short} after signing with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.006",
+      "t": "Cross-discipline moves are uncommon, which makes the signing of {driver.name} by {to_team.name} one to watch.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.007",
+      "t": "{driver.name} has decided that one discipline was not quite enough, and has signed for {to_team.name} in the {to_league.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.008",
+      "t": "Somebody at {to_team.name} watched a lot of {from_league.short} footage, and the result is a contract for {driver.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.009",
+      "t": "{driver.name} will spend the coming weeks learning which buttons do what. {to_team.name} have signed {driver.him} anyway.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.010",
+      "t": "{to_team.name} have gone shopping in another discipline and come back with {driver.name}, one of the more eye-catching moves of the window.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.011",
+      "t": "A crossover with real star power: {driver.name} trades the {from_league.short} for {discipline.lower} and {to_team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.012",
+      "t": "{driver.name} has crossed from the {from_league.short} to {to_team.name}. Whether the talent travels is the big unknown.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.013",
+      "t": "Few have made the switch {driver.name} is attempting, and the {to_league.short} paddock is split on how it will go.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.014",
+      "t": "{to_team.name} have overlooked established {discipline.lower} names to sign {driver.name} from the {from_league.short}, a call that will be judged harshly if it fails.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.l.015",
+      "t": "The signing of {driver.name} is ambitious. It is also a gamble, given {driver.he} has never raced in {discipline.lower}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "signing_cross_discipline.d.001",
+      "t": "{driver.last} made {starts} starts in {driver.his} previous discipline.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.002",
+      "t": "The deal with {to_team.name} runs for {years} [[years|seasons]].",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.003",
+      "t": "{to_team.principal} said the team had tracked {driver.last} for some time.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.004",
+      "t": "The switch means {driver.last} will start the season with a lot of testing to catch up on.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.005",
+      "t": "Cross-discipline signings remain rare in the {to_league.short}.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.006",
+      "t": "{driver.last} leaves {from_team.name} with the team's best wishes.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "signing_cross_discipline.d.007",
+      "t": "Insiders expect {driver.him} to need several rounds to adapt.",
+      "tones": [
+        "neutral",
+        "wry",
+        "hype",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

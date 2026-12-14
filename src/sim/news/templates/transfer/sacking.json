@@ -1,0 +1,474 @@
+{
+  "event": "sacking",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "sacking.h.001",
+      "t": "[[{team.short}|{team.name}]] sack {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.002",
+      "t": "{driver.last} fired by [[{team.short}|{team.name}]] after string of poor results",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.003",
+      "t": "Axe falls on {driver.last} at [[{team.short}|{team.name}]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.004",
+      "t": "[[{team.short}|{team.name}]] lose patience and dismiss {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.005",
+      "t": "Results-driven: {driver.last} out at [[{team.short}|{team.name}]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.006",
+      "t": "{driver.last} pays for the slump with {driver.his} seat",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.007",
+      "t": "Shock exit: [[{team.short}|{team.name}]] sack {driver.last} mid-campaign",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.008",
+      "t": "{driver.last} out with immediate effect",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.009",
+      "t": "Bombshell at [[{team.short}|{team.name}]] as {driver.last} is dismissed",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.010",
+      "t": "Brutal call: [[{team.short}|{team.name}]] part with {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.011",
+      "t": "{team.name} dismiss {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.012",
+      "t": "{driver.last} leaves [[{team.short}|{team.name}]] after dismissal",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.013",
+      "t": "[[{team.short}|{team.name}]] terminate {driver.last} contract",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.014",
+      "t": "{driver.last} contract ended by [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.015",
+      "t": "{driver.last} learns the meaning of \"performance clause\"",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.016",
+      "t": "[[{team.short}|{team.name}]] decide {driver.last} was a short-term project after all",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.017",
+      "t": "{driver.last} has a lot more free weekends now",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.018",
+      "t": "[[{team.short}|{team.name}]] reach for the big red button, labelled {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.019",
+      "t": "Who replaces {driver.last} at [[{team.short}|{team.name}]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.020",
+      "t": "{driver.last} sacking: the first of several?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.021",
+      "t": "After {driver.last}, is the [[{team.short}|{team.name}]] principal next?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.h.022",
+      "t": "{driver.last} out. Does [[{team.short}|{team.name}]] have a plan?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "sacking.l.001",
+      "t": "{team.name} have sacked {driver.name} following a run of results that left the team well short of its targets.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.002",
+      "t": "Patience has run out at {team.name}: {driver.name} has been dismissed after failing to deliver in the {league.name}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.003",
+      "t": "{driver.name} has paid the price for a difficult season, with {team.name} ending {driver.his} contract early.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.004",
+      "t": "The pressure on {driver.name} had been building for weeks. Today {team.name} acted, dismissing the {driver.natAdj} driver.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.005",
+      "t": "Poor form, poor points and now no seat: {driver.name} has been let go by {team.name}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.006",
+      "t": "In a move that stunned the {league.short} paddock, {team.name} have dismissed {driver.name} with immediate effect.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.007",
+      "t": "No warning, no farewell lap: {driver.name} is out at {team.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.008",
+      "t": "{team.name} have terminated the contract of {driver.name}, the team confirmed today.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.009",
+      "t": "{team.name} have dismissed {driver.name} and handed the vacant seat to {replacement.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.010",
+      "t": "{driver.name} has left {team.name} after the team exercised its right to end the contract on performance grounds.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.011",
+      "t": "{team.name} have parted with {driver.name}, who currently sits {driver.pos.ord} in the {league.short} standings.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.012",
+      "t": "{driver.name} has been relieved of {driver.his} duties by {team.name}, which is a polite way of saying sacked.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.l.013",
+      "t": "{team.name} have sacked {driver.name}, and the hunt for a replacement is on.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "sacking.d.001",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.002",
+      "t": "The decision leaves the team searching for stability in the second half of the year.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.003",
+      "t": "Team principal {team.principal} said the decision had not been taken lightly.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.004",
+      "t": "A replacement is expected to come from the reserve seat or the free-agent pool.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.005",
+      "t": "{driver.last} made {starts} starts for the team.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.006",
+      "t": "{driver.He} becomes a free agent immediately.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.007",
+      "t": "Severance terms were not disclosed.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "sacking.d.008",
+      "t": "{replacement.name} takes over the vacant seat.",
+      "tones": [
+        "critical",
+        "dramatic",
+        "neutral",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

@@ -1,0 +1,1446 @@
+{
+  "event": "dnf_crash",
+  "family": "misfortune",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "dnf_crash.h.001",
+      "t": "{driver.last} crashes out of round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.002",
+      "t": "Accident ends {driver.last}'s race at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.003",
+      "t": "{driver.last} out after contact with the barrier",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.004",
+      "t": "Off and out: {driver.last}'s race ends at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.005",
+      "t": "Crash brings {driver.last}'s round {round} to a halt",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.006",
+      "t": "{driver.last} retires following an accident",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.007",
+      "t": "Round {round} retirement for {driver.last} after a crash",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.008",
+      "t": "No finish for {team.name} as {driver.last} goes off",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.009",
+      "t": "High drama as {driver.last} crashes out",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.010",
+      "t": "Big moment, early exit: {driver.last} out at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.011",
+      "t": "{driver.last}'s charge ends in the barrier",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.012",
+      "t": "One mistake, race over for {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.013",
+      "t": "Crash at the {venue.name} ends {driver.last}'s challenge",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.014",
+      "t": "Costly error from {driver.last} at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.015",
+      "t": "{driver.last} throws it away at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.016",
+      "t": "Too much, too soon: {driver.last} crashes out",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.017",
+      "t": "Avoidable accident costs {driver.last} dear",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.018",
+      "t": "Pushing too hard, {driver.last} pays the price",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.019",
+      "t": "{driver.last} finds the limit, then a little beyond it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.020",
+      "t": "An unscheduled tour of the run-off for {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.021",
+      "t": "The barrier wins again: {driver.last} out at {venue.short}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.022",
+      "t": "Grip runs out before {driver.last}'s ambition does",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.023",
+      "t": "Bitter end to {driver.last}'s outing at {venue.short}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.024",
+      "t": "{driver.last} left empty-handed after an accident",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.025",
+      "t": "A day to forget for {driver.last} and {team.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.026",
+      "t": "Nothing to show for {driver.last} after a crash",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.027",
+      "t": "{driver.last} crashes out of the grand prix at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.028",
+      "t": "Yellow flags fly as {driver.last} ends {driver.his} grand prix in the barrier",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.029",
+      "t": "Snap of oversteer ends {driver.last}'s grand prix",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.030",
+      "t": "Locked brakes, broken wing: {driver.last} out of the grand prix",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.031",
+      "t": "Grand prix error from {driver.last} hands points to {driver.his} rivals",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.032",
+      "t": "Gravel trap claims {driver.last}, grand prix over",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.033",
+      "t": "{team.name} car out after {driver.last} accident",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.034",
+      "t": "Crash in traffic ends the {team.name} race",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.035",
+      "t": "Caught out in traffic: {driver.last} and the {team.name} car retire",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.036",
+      "t": "Hours of crew effort lost in {driver.last} crash",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.037",
+      "t": "Costly stint: {driver.last} crash ends {team.name} challenge",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.038",
+      "t": "{driver.last} shoulders the blame for {team.name} retirement",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.039",
+      "t": "{driver.last} rolls out of the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.040",
+      "t": "Off the road at {venue.short}: {driver.last} retires",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.041",
+      "t": "Into the scenery goes {driver.last}, and out of the rally",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.042",
+      "t": "{driver.last} and {codriver.last} out after leaving the road",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "codriver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.043",
+      "t": "Overcommitted corner ends {driver.last}'s rally",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.044",
+      "t": "Rally over for a beached {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.045",
+      "t": "Contact in the pack puts {driver.last} out",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.046",
+      "t": "Door-to-door scrap ends in retirement for {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.047",
+      "t": "Pile-up at {venue.short} claims {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.048",
+      "t": "Touring car race ends in the barrier for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.049",
+      "t": "Overambitious lunge ends {driver.last}'s race",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.050",
+      "t": "The pack bites back, and {driver.last} learns the hard way",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.051",
+      "t": "{driver.last} hits the wall and exits the bracket",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.052",
+      "t": "Wall contact ends {driver.last}'s day at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.053",
+      "t": "Overcommitted entry puts {driver.last} out of the battles",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.054",
+      "t": "Too close for comfort: {driver.last}'s battle ends in the wall",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.055",
+      "t": "{driver.last} finds the wall instead of the clipping point",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.h.056",
+      "t": "Crash ends {driver.last}'s bid for the final",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "dnf_crash.l.001",
+      "t": "{driver.name} crashed out of round {round} of the {league.name} at the {venue.name}, ending {driver.his} race in the {team.name} car.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "league",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.002",
+      "t": "An accident at the {venue.name} brought {driver.name}'s race to a premature close, leaving {team.name} with work to do before the next round.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.003",
+      "t": "{driver.name} ({team.name}) failed to finish round {round} after losing control and making contact with the barrier at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "round",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.004",
+      "t": "Round {round} ended early for {driver.name}, who went off at the {venue.name} and could not continue.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.005",
+      "t": "The {league.short} field was one car lighter after {driver.name} crashed out at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.006",
+      "t": "{driver.name} was out of round {round} after an accident, the {team.name} car too damaged to continue.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.007",
+      "t": "There was no finish at the {venue.name} for {driver.name}, whose race ended against the barrier.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.008",
+      "t": "Contact with the barrier ended {driver.name}'s involvement at the {venue.name}, a costly retirement for {team.name} in round {round}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.009",
+      "t": "It happened in a heartbeat. {driver.name} lost the car at the {venue.name}, and the {team.name} driver's race was over.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.010",
+      "t": "{driver.name} was pushing hard at the {venue.name} when the car snapped away from {driver.him}, ending {driver.his} round {round} on the spot.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.011",
+      "t": "A sudden loss of control sent {driver.name} off at the {venue.name}, and the damage was too great for {team.name} to repair in time.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.012",
+      "t": "{driver.name} will look back on round {round} with regret: an unforced error at the {venue.name} put the {team.name} car into the barrier and cost the team a result.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.013",
+      "t": "The accident was of {driver.name}'s own making, a misjudgement at the {venue.name} that left {team.name} with nothing to show from round {round}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.014",
+      "t": "{team.name} needed points at the {venue.name}. Instead, {driver.name} delivered a damaged car and an early exit.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.015",
+      "t": "{driver.name} spent part of round {round} conducting a close inspection of the barrier at the {venue.name}, a test the {team.name} car did not pass.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.016",
+      "t": "Grip, it turns out, is finite. {driver.name} found the end of it at the {venue.name} and retired from round {round}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.017",
+      "t": "A frustrating round for {driver.name} ended early at the {venue.name}, an accident leaving the {team.name} garage with a repair job and no points.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.018",
+      "t": "{driver.name} climbed from the damaged {team.name} car at the {venue.name}, round {round} over well short of the finish.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.019",
+      "t": "{driver.name} crashed out of the grand prix at the {venue.name}, the {team.name} car sliding into the barrier and bringing out the yellow flags.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.020",
+      "t": "A mistake under braking sent {driver.name} into the run-off at the {venue.name}, and the {team.name} car was too damaged to continue the grand prix.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.021",
+      "t": "{driver.name} crashed the {team.name} car at the {venue.name}, ending the race for the whole crew after hours of shared effort.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.022",
+      "t": "Caught out while negotiating traffic, {driver.name} went off at the {venue.name} and the {team.name} entry was retired.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.023",
+      "t": "{driver.name} left the road at the {venue.name}, and the {team.name} car was too damaged to make it back to service.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.024",
+      "t": "{driver.name}'s rally ended in a ditch at the {venue.name}, the crew unable to get the car back onto the road.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.025",
+      "t": "{driver.name} was eliminated from round {round} after contact in a crowded pack at the {venue.name}, the {team.name} car out with suspension damage.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.026",
+      "t": "Bumper-to-bumper racing at the {venue.name} claimed {driver.name}, who crashed out after a tangle with another car.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.027",
+      "t": "{driver.name} hit the wall during a battle at the {venue.name}, the damage ending the {team.name} driver's run through the bracket.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.l.028",
+      "t": "An overcommitted entry put {driver.name} into the wall at the {venue.name}, and with it went any hope of progressing in the bracket.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "dnf_crash.d.001",
+      "t": "The team will assess the damage ahead of the next round.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.002",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings after the retirement.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.003",
+      "t": "Crashes take a toll on confidence, and {driver.last} will want a clean run next time out.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.004",
+      "t": "Stewards [[noted|reviewed]] the incident and took no further action.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.005",
+      "t": "The {team.name} mechanics face a busy few days rebuilding the car.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.006",
+      "t": "{driver.He} apologised to the crew afterwards.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.007",
+      "t": "It was the costliest kind of mistake: no points and a repair bill.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.008",
+      "t": "Replays suggested a small error on entry was enough to start the slide.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.009",
+      "t": "Marshals cleared the scene quickly and the action resumed.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.010",
+      "t": "Before the accident, {driver.last} had looked quick.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.011",
+      "t": "The incident costs {driver.last} valuable ground in the {league.short} standings.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.012",
+      "t": "The {team.name} garage was quick to back its driver afterwards.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.013",
+      "t": "{driver.last} will be keen to put the episode behind {driver.him}.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_crash.d.014",
+      "t": "A spare chassis may be needed for the next round.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

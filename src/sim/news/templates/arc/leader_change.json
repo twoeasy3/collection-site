@@ -1,0 +1,534 @@
+{
+  "event": "leader_change",
+  "family": "arc",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "leader_change.h.001",
+      "t": "{driver.last} takes over at the top of the {league.short} standings",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.002",
+      "t": "New {league.short} leader: {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.003",
+      "t": "{driver.last} moves ahead of {rival.last} in the title race",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.004",
+      "t": "Standings shake-up puts {driver.last} in front after round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.005",
+      "t": "{team.name} driver {driver.last} now [[heads|leads]] the {league.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.006",
+      "t": "{driver.last} [[edges|nudges]] into the championship lead by {points.ahead}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.007",
+      "t": "Change at the summit as {rival.last} slips to second",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.008",
+      "t": "Round {round} hands {driver.last} the {league.short} lead",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.h.009",
+      "t": "{driver.last} storms to the top of the {league.short} table!",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.010",
+      "t": "Top of the pile: {driver.last} grabs the {league.short} lead in style",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.011",
+      "t": "Unstoppable {driver.last} seizes control of the title race",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.012",
+      "t": "{driver.natAdj} star {driver.last} rockets into the championship lead",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.013",
+      "t": "The {driver.last} surge is real, and {driver.he} now [[leads|heads]] the standings",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.014",
+      "t": "Lead secured, momentum building: {driver.last} is the one to catch",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.h.015",
+      "t": "Twist in the title fight as {rival.last} loses the lead to {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.016",
+      "t": "{rival.last} toppled: {driver.last} snatches the {league.short} lead",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.017",
+      "t": "Knife-edge {league.short} standings flip once more",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.018",
+      "t": "Just {points.ahead} in it as {driver.last} takes the lead from {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.019",
+      "t": "Power shift in the {league.short}: {driver.last} moves to the top",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.020",
+      "t": "{rival.last}'s grip finally breaks as {driver.last} goes top",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.h.021",
+      "t": "Musical chairs at the top of the {league.short}, and {driver.last} has the seat for now",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.h.022",
+      "t": "{driver.last} leads the {league.short}. Check back next round",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.h.023",
+      "t": "Somebody had to lead the {league.short} this week, and it is {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.h.024",
+      "t": "{rival.last} tries second place for size as {driver.last} goes top",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.h.025",
+      "t": "Is {driver.last} the {league.short} favourite now?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.h.026",
+      "t": "{driver.last} leads, but can {driver.he} hold off {rival.last}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.h.027",
+      "t": "New leader {driver.last} faces the big question: is this lead built to last?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.h.028",
+      "t": "Could round {round} prove the turning point of the {league.short} title race?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.h.029",
+      "t": "{rival.last} hands over the {league.short} lead after a costly slide",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.h.030",
+      "t": "Lead lost: {rival.last} pays for a sloppy run of results",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.h.031",
+      "t": "{rival.last}'s camp lets the {league.short} lead slip away",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.h.032",
+      "t": "Missed chances cost {rival.last} top spot in the standings",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.h.033",
+      "t": "World title race: {driver.last} moves to the front",
+      "tones": [
+        "neutral"
+      ],
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": "leader_change.h.034",
+      "t": "Academy ace {driver.last} takes the {league.short} lead",
+      "tones": [
+        "hype"
+      ],
+      "tiers": [
+        4
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "leader_change.l.001",
+      "t": "{driver.name} is the new leader of the {league.name} after round {round} at {venue.short}, {points.ahead} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.002",
+      "t": "After round {round}, {driver.name} ({team.name}) sits top of the {league.name} standings on {driver.points} points.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.003",
+      "t": "The {league.name} has a new leader: {driver.name} moved {points.ahead} clear of {rival.name} at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.004",
+      "t": "{driver.name} took the championship lead from {rival.name} and now has {driver.points} points, with {rounds.left} still to run.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.005",
+      "t": "Round {round} reshaped the {league.name}: {driver.name} now leads, with {rival.name} {points.ahead} behind.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.006",
+      "t": "{team.name}'s {driver.name} heads the {league.short} standings after round {round}, with {rival.name} dropping to second.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.007",
+      "t": "There is a new name at the top of the {league.name}. {driver.name} leads by {points.ahead} after the round at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.008",
+      "t": "{driver.name}, {driver.age}, has moved into the lead of the {league.name} and holds an advantage of {points.ahead} over {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.009",
+      "t": "{driver.name} heads the {league.name} on {driver.points} points following round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.010",
+      "t": "Top spot in the {league.short} now belongs to {driver.name} of {team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.011",
+      "t": "The championship order changed after round {round}: {driver.name} first, {rival.name} second, {points.ahead} between them.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.012",
+      "t": "A new leader emerges in the {league.name}, as {driver.name} moves {points.ahead} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "leader_change.l.013",
+      "t": "{driver.name} is on a charge. The {team.name} driver swept past {rival.name} in the standings at {venue.short} and now leads the {league.name} by {points.ahead}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.l.014",
+      "t": "What a run from {driver.name}! A haul of points at {venue.short} lifts {driver.him} to the top of the {league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.l.015",
+      "t": "The {league.short} has a new pace-setter, and {driver.name} looks every bit the part after taking the lead on {driver.points} points.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.l.016",
+      "t": "{driver.natAdj} fans have reason to cheer: {driver.name} leads the {league.name} after round {round}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.l.017",
+      "t": "Few saw it coming this early, but {driver.name} is now the driver to beat in the {league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "leader_change.l.018",
+      "t": "The {league.name} lead changed hands at {venue.short}, where {rival.name} lost top spot and {driver.name} took it by {points.ahead}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.l.019",
+      "t": "For {rival.name}, round {round} was the day the lead slipped away. For {driver.name}, it was the day the title race opened up.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.l.020",
+      "t": "Nothing is settled in the {league.name}. {driver.name} now leads {rival.name} by {points.ahead}, with {rounds.left} still to run.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.l.021",
+      "t": "The standings have flipped. {driver.name} leads, {rival.name} chases, and {points.ahead} separates them.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "leader_change.l.022",
+      "t": "The {league.name} standings have a new name on top, at least until next round: {driver.name}, {points.ahead} up on {rival.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.l.023",
+      "t": "{rival.name} spent round {round} discovering how quickly a lead can evaporate. {driver.name} was happy to take it.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.l.024",
+      "t": "If the {league.short} lead were a trophy, it would need a revolving plinth. This week it belongs to {driver.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "leader_change.l.025",
+      "t": "{driver.name} leads the {league.name} by {points.ahead}, and the paddock is already asking whether {driver.he} can stay there.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.l.026",
+      "t": "With {driver.name} now ahead of {rival.name}, the {league.short} title race may have found its new favourite.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.l.027",
+      "t": "Is this the start of something for {driver.name}? The {team.name} driver leads the {league.name} with {rounds.left} still to run.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "leader_change.l.028",
+      "t": "{rival.name} gave up the {league.name} lead at {venue.short}, and {driver.name} wasted no time taking it.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.l.029",
+      "t": "A lean round for {rival.name} has cost the {league.short} lead. {driver.name} now sits {points.ahead} clear.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "leader_change.l.030",
+      "t": "{rival.name} has let a hard-earned lead slip, and {driver.name} is the beneficiary, now {points.ahead} ahead.",
+      "tones": [
+        "critical"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "leader_change.d.001",
+      "t": "{driver.last} has {driver.points} points to {driver.his} name after round {round}."
+    },
+    {
+      "id": "leader_change.d.002",
+      "t": "{rival.last} now trails by {points.ahead}, with {rounds.left} still on the calendar."
+    },
+    {
+      "id": "leader_change.d.003",
+      "t": "{team.name} now has the championship leader in its line-up."
+    },
+    {
+      "id": "leader_change.d.004",
+      "t": "With {rounds.left} still to run, a margin of {points.ahead} is far from decisive."
+    },
+    {
+      "id": "leader_change.d.005",
+      "t": "{driver.last} carries number {driver.number}, now the number every rival is watching."
+    },
+    {
+      "id": "leader_change.d.006",
+      "t": "{rival.last} drops to second in the standings on {rival.points} points."
+    },
+    {
+      "id": "leader_change.d.007",
+      "t": "Round {round} at {venue.short} proved to be the swing point."
+    },
+    {
+      "id": "leader_change.d.008",
+      "t": "The {league.short} lead has changed hands before this season, and few expect it to stay quiet now."
+    },
+    {
+      "id": "leader_change.d.009",
+      "t": "It is a proud moment for {team.principal}, whose {team.name} outfit now has the championship leader."
+    },
+    {
+      "id": "leader_change.d.010",
+      "t": "{rival.last} will look to strike straight back at the next round."
+    },
+    {
+      "id": "leader_change.d.011",
+      "t": "In a {discipline.lower} season this tight, a lead of {points.ahead} can disappear in a single bad outing."
+    },
+    {
+      "id": "leader_change.d.012",
+      "t": "{driver.first} {driver.last} will now start every round as the target."
+    },
+    {
+      "id": "leader_change.d.013",
+      "t": "Both {driver.last} and {rival.last} will be watching each other closely from here."
+    },
+    {
+      "id": "leader_change.d.014",
+      "t": "The next round will reveal whether {driver.last} can handle life at the front."
+    },
+    {
+      "id": "leader_change.d.015",
+      "t": "Team-mate {teammate.last} may yet have a part to play in the title fight."
+    },
+    {
+      "id": "leader_change.d.016",
+      "t": "Behind the top two, the rest of the {league.short} field is still waiting for a slip."
+    },
+    {
+      "id": "leader_change.d.017",
+      "t": "Neither contender can afford a quiet weekend from here."
+    }
+  ],
+  "quotes": []
+}

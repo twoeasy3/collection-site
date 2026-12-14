@@ -1,0 +1,392 @@
+{
+  "event": "deadline_day",
+  "family": "transfer",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "deadline_day.h.001",
+      "t": "Deadline day: the final scramble for seats",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.002",
+      "t": "Last chance saloon on deadline day",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.003",
+      "t": "The clock is ticking: deadline day is here",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.004",
+      "t": "Deadline day: every empty seat must be filled",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.005",
+      "t": "Final hours of the transfer market",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.006",
+      "t": "It is deadline day, and anything can happen",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.007",
+      "t": "Deadline day frenzy begins",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.008",
+      "t": "Buckle up: the busiest day of the market is here",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.009",
+      "t": "Deadline day: double the bids, double the drama",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.010",
+      "t": "Deadline day: who is still looking for a seat?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.011",
+      "t": "Will there be a late twist on deadline day?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.012",
+      "t": "Which team blinks first on deadline day?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.013",
+      "t": "Deadline day: bargains, panic buys or both?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.014",
+      "t": "Deadline day: fax machines dusted off, just in case",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.015",
+      "t": "Deadline day, when every free agent suddenly looks brilliant",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.016",
+      "t": "Deadline day arrives; principals cancel lunch",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.017",
+      "t": "Deadline day: the one day nobody in the paddock gets any sleep",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.018",
+      "t": "Transfer deadline day arrives",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.019",
+      "t": "Market enters its final day",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.020",
+      "t": "Deadline day: what you need to know",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.h.021",
+      "t": "Last day of the {year} transfer window",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "deadline_day.l.001",
+      "t": "It is deadline day. Every vacant race seat must be filled before the window closes tonight.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.002",
+      "t": "The final day of the market has arrived, and with it the usual rush to fill empty seats.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.003",
+      "t": "Deadline day is here. Teams can make two bids today, and some of them will need every one.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.004",
+      "t": "The market saves its wildest day for last, and deadline day has begun.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.005",
+      "t": "With hours to go, several teams still have seats to fill and decisions to make.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.006",
+      "t": "Deadline day has begun, and the free-agent pool is about to find out who it is worth to whom.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.007",
+      "t": "Deadline day has dawned, bringing its traditional mix of urgency, bluffing and very strong coffee.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.008",
+      "t": "It is deadline day, when teams that spent the window waiting suddenly discover a sense of urgency.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.009",
+      "t": "Today is the final day of the transfer window. Any seat still empty at the close will be filled from the free-agent pool.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.l.010",
+      "t": "The transfer window closes at the end of today, the last chance for teams to complete deals.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "deadline_day.d.001",
+      "t": "Teams can make up to two bids on deadline day.",
+      "tones": [
+        "dramatic",
+        "hype",
+        "speculative",
+        "wry",
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.d.002",
+      "t": "Free agents accept any offer once the deadline arrives.",
+      "tones": [
+        "dramatic",
+        "hype",
+        "speculative",
+        "wry",
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.d.003",
+      "t": "If no willing free agent can be found, a rookie fills the seat.",
+      "tones": [
+        "dramatic",
+        "hype",
+        "speculative",
+        "wry",
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.d.004",
+      "t": "Reserve seats in the lower tiers may be left empty.",
+      "tones": [
+        "dramatic",
+        "hype",
+        "speculative",
+        "wry",
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "deadline_day.d.005",
+      "t": "Deals agreed today take effect from the new season.",
+      "tones": [
+        "dramatic",
+        "hype",
+        "speculative",
+        "wry",
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

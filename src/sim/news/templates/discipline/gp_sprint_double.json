@@ -1,0 +1,223 @@
+{
+  "event": "gp_sprint_double",
+  "family": "discipline",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "gp_sprint_double.h.001",
+      "t": "{driver.last} completes the sprint and Grand Prix double at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.002",
+      "t": "Two races, two wins: {driver.last} sweeps the {venue.short} weekend",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.003",
+      "t": "{driver.name} adds the main race to {driver.his} sprint win in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.004",
+      "t": "Maximum weekend for {driver.last} and {team.short} at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.005",
+      "t": "{driver.last} [[sweeps|conquers|owns]] the {venue.name} weekend: sprint AND main race",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.006",
+      "t": "Clean sweep! {driver.last} takes every trophy {venue.short} has to offer",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.007",
+      "t": "{driver.last} goes perfect at {venue.short} with a statement double",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.008",
+      "t": "Nobody touches {driver.last}: sprint win, race win, weekend over",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.009",
+      "t": "{driver.last} survives a late {rival.last} charge to seal the {venue.short} double",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.010",
+      "t": "Double completed under pressure: {driver.last} holds on at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.011",
+      "t": "From sprint glory to a nerve-shredding finale, {driver.last} takes both races",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.h.012",
+      "t": "{driver.last} wins twice in one weekend as {rival.last} runs out of answers",
+      "tones": [
+        "dramatic"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "gp_sprint_double.l.001",
+      "t": "{driver.name} completed a rare weekend double at {venue.short}, adding victory in the Grand Prix to the sprint win {driver.he} took earlier in round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.002",
+      "t": "A sprint win and a Grand Prix win: {driver.name} left the {venue.name} with every first-place point on offer for {team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.003",
+      "t": "{driver.name} won both races at {venue.short}, finishing the main event {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.004",
+      "t": "Round {round} of the {league.name} belonged entirely to {driver.name}, who followed up a sprint victory by taking the Grand Prix as well.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.005",
+      "t": "{driver.name} owned the {venue.name} weekend from first practice to the final flag, sweeping the sprint and the Grand Prix with something to spare.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.006",
+      "t": "There was no stopping {driver.name} at {venue.short}: sprint winner, Grand Prix winner, and {gap} clear of {rival.name} when it mattered most.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.007",
+      "t": "{driver.name} made it two from two at {venue.short}, though {rival.name} pushed {driver.him} all the way to the flag in the main race.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.008",
+      "t": "A slow pit stop handed {rival.name} the lead for a handful of laps, but {driver.name} fought back to complete the {venue.short} double.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.009",
+      "t": "Having won the sprint without breaking a sweat, {driver.name} had to work far harder in the Grand Prix, eventually winning by just {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.l.010",
+      "t": "{driver.name} became the latest name to win both races in a single {league.short} weekend, doing so at {venue.short}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "gp_sprint_double.d.001",
+      "t": "A two-stop strategy in the Grand Prix kept {driver.last} on fresher tyres than the cars around {driver.him} in the closing stint.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.d.002",
+      "t": "{driver.last} also set the fastest lap of the main race, rounding off a near-perfect weekend.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.d.003",
+      "t": "The double is worth 33 points before any fastest-lap bonus, the biggest haul available in a single weekend.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.d.004",
+      "t": "{driver.last} now sits {driver.pos.ord} in the championship on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "needs": [
+        "driver.pos",
+        "driver.points"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.d.005",
+      "t": "{rival.last} finished as runner-up in the Grand Prix, the closest anyone came to {driver.last} all weekend.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_double.d.006",
+      "t": "{team.name} leaves the {venue.name} with the kind of weekend that ends up framed on the factory wall.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    }
+  ],
+  "quotes": []
+}

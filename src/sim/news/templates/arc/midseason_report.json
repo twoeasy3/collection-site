@@ -1,0 +1,275 @@
+{
+  "event": "midseason_report",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "midseason_report.h.001",
+      "t": "{league.short} at the halfway mark: {driver.last} leads",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.h.002",
+      "t": "Midseason report: the {league.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.h.003",
+      "t": "Halfway in the {league.short}: {driver.last} on top, {rival.last} chasing",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.h.004",
+      "t": "{league.short} midseason review: what we have learned",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.h.005",
+      "t": "{driver.last} heads the {league.short} at the season's midpoint",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.h.006",
+      "t": "Halfway hero: {driver.last} sets the {league.short} pace",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.h.007",
+      "t": "{driver.last} owns the first half of the {league.short} season",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.h.008",
+      "t": "The {league.short} has a star at the halfway point, and it is {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.h.009",
+      "t": "Brilliant first half puts {driver.last} on top of the {league.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.h.010",
+      "t": "Half a season done in the {league.short}, and the standings have opinions",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.h.011",
+      "t": "{league.short} midterm grades: {driver.last} top of the class",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.h.012",
+      "t": "The {league.short} at halfway: one leader and a lot of recalculating",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.h.013",
+      "t": "Midseason in the {league.short}: {rival.last} would like a word with the scoreboard",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.h.014",
+      "t": "Can anyone stop {driver.last} in the second half?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.h.015",
+      "t": "Second-half preview: is the {league.short} title already decided?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.h.016",
+      "t": "Is {rival.last} ready to strike after the break?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.h.017",
+      "t": "Who will crack in the {league.short} run-in?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.h.018",
+      "t": "Academy report card: {driver.last} leads the class at halfway",
+      "tones": [
+        "neutral"
+      ],
+      "tiers": [
+        4
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "midseason_report.l.001",
+      "t": "With the first half of the season complete, {driver.name} leads the {league.name} by {points.ahead} from {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.l.002",
+      "t": "The {league.name} reaches its midpoint with {driver.name} on top and {rounds.left} still to run.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.l.003",
+      "t": "Halfway through the {year} {league.name}, {driver.name} ({team.name}) holds a lead of {points.ahead} over {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.l.004",
+      "t": "After round {round}, the {league.name} pauses for its midseason break with {driver.name} in front.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.l.005",
+      "t": "The first half of the {league.short} season is in the books, and {driver.name} sits top on {driver.points} points.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "midseason_report.l.006",
+      "t": "{driver.name} has been the story of the first half in the {league.name}, and leads the way into the break.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.l.007",
+      "t": "Unstoppable so far: {driver.name} goes into the {league.short} midseason break {points.ahead} clear.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.l.008",
+      "t": "{driver.name} and {team.name} have set the standard in the {league.name}, leading the standings at halfway.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "midseason_report.l.009",
+      "t": "Half a {league.name} season down. {driver.name} leads, {rival.name} trails by {points.ahead}, and everyone else is consulting a calculator.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.l.010",
+      "t": "The midpoint of the {league.short} season brings a pause, a leader in {driver.name}, and plenty of drivers wishing they could start again.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.l.011",
+      "t": "{driver.name} leads the {league.short} at the break, which means {driver.he} gets to enjoy the next few days more than most.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "midseason_report.l.012",
+      "t": "{driver.name} leads the {league.name} at halfway by {points.ahead}, but with {rounds.left} still to run, is that margin as solid as it looks?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.l.013",
+      "t": "The second half of the {league.short} season starts soon. Will {rival.name} close the gap to {driver.name}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "midseason_report.l.014",
+      "t": "Few would bet against {driver.name} right now, but {rival.name} is lurking {points.ahead} back.",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "midseason_report.d.001",
+      "t": "{rival.last} is the nearest challenger on {rival.points} points."
+    },
+    {
+      "id": "midseason_report.d.002",
+      "t": "The second half of the calendar starts after the break."
+    },
+    {
+      "id": "midseason_report.d.003",
+      "t": "{team.name} has plenty to be pleased about at the halfway stage."
+    },
+    {
+      "id": "midseason_report.d.004",
+      "t": "{driver.last} has {driver.points} points; {rival.last} has {rival.points}."
+    },
+    {
+      "id": "midseason_report.d.005",
+      "t": "The fight for the places behind the leaders remains wide open."
+    },
+    {
+      "id": "midseason_report.d.006",
+      "t": "Form in the second half has decided many a {discipline.lower} title."
+    },
+    {
+      "id": "midseason_report.d.007",
+      "t": "{teammate.last} has played a supporting role in {team.name}'s strong first half."
+    },
+    {
+      "id": "midseason_report.d.008",
+      "t": "Midseason is also when the transfer rumours start to gather pace."
+    },
+    {
+      "id": "midseason_report.d.009",
+      "t": "The {league.short} midseason break offers a brief chance to regroup."
+    }
+  ],
+  "quotes": []
+}

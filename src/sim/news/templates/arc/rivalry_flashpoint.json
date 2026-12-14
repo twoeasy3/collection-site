@@ -1,0 +1,261 @@
+{
+  "event": "rivalry_flashpoint",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "rivalry_flashpoint.h.001",
+      "t": "{driver.last} and {rival.last}: the rivalry boils over at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.002",
+      "t": "Tempers flare between {driver.last} and {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.003",
+      "t": "Flashpoint! {driver.last} versus {rival.last} turns heated",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.004",
+      "t": "Bad blood: {driver.last} and {rival.last} reignite their feud",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.005",
+      "t": "The {league.short}'s fiercest rivalry erupts again",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.006",
+      "t": "{driver.last} and {rival.last} need to cool it, says the paddock",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.007",
+      "t": "Rivalry or recklessness? {driver.last} and {rival.last} go too far",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.008",
+      "t": "The {driver.last}-{rival.last} feud is starting to cost them both",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.009",
+      "t": "Enough is enough: the {driver.last} and {rival.last} saga needs to end",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.010",
+      "t": "{driver.last} and {rival.last} at odds after round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.011",
+      "t": "Tension between {driver.last} and {rival.last} after {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.012",
+      "t": "{driver.last} and {rival.last} rivalry flares up again",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.013",
+      "t": "War of words between {driver.last} and {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.014",
+      "t": "{driver.last} and {rival.last} will not be sharing a table at the prize-giving",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.015",
+      "t": "{driver.last} and {rival.last} continue their friendly rivalry, minus the friendly",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.016",
+      "t": "{driver.last} and {rival.last} agree on one thing: they do not agree",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.h.017",
+      "t": "Not talking: the {driver.last} and {rival.last} show rolls on",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rivalry_flashpoint.l.001",
+      "t": "The rivalry between {driver.name} and {rival.name} flared again in round {round} at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.002",
+      "t": "{driver.name} and {rival.name} left {venue.short} with very different views of what happened in round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.003",
+      "t": "Relations between {driver.name} ({team.name}) and {rival.name} have cooled further after round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.004",
+      "t": "The {league.short} paddock is talking about one thing after {venue.short}: {driver.name} versus {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.005",
+      "t": "It was always going to happen. {driver.name} and {rival.name}, rivals all season, finally boiled over at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.006",
+      "t": "The fiercest rivalry in the {league.name} produced fresh sparks at {venue.short}, where {driver.name} and {rival.name} once again found themselves at odds.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.007",
+      "t": "{driver.name} and {rival.name} have been circling each other all season. At {venue.short}, the tension finally spilled into the open.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.008",
+      "t": "Nobody in the {league.short} paddock will forget round {round} in a hurry. {driver.name} and {rival.name} made sure of that.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.009",
+      "t": "Both {driver.name} and {rival.name} left {venue.short} with questions to answer about how far a rivalry should go.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.010",
+      "t": "The feud between {driver.name} and {rival.name} is starting to overshadow the {league.name} itself, and round {round} did nothing to calm it.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.011",
+      "t": "There are rivalries that raise the level, and there are rivalries that distract. {driver.name} and {rival.name} are sliding toward the second kind.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.012",
+      "t": "{driver.name} and {rival.name} found new ways to disagree at {venue.short}. Neither seemed short of material.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.013",
+      "t": "If {driver.name} and {rival.name} ever become team-mates, someone should sell tickets. For now, they are content to annoy each other at {venue.short}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rivalry_flashpoint.l.014",
+      "t": "Round {round} brought another chapter in the {driver.last} and {rival.last} story, and the plot has not improved anyone's mood.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rivalry_flashpoint.d.001",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings; {rival.last} is {rival.pos.ord}."
+    },
+    {
+      "id": "rivalry_flashpoint.d.002",
+      "t": "{driver.last} has {driver.points} points to {rival.last}'s {rival.points}."
+    },
+    {
+      "id": "rivalry_flashpoint.d.003",
+      "t": "{team.name} has asked its driver to focus on the next round."
+    },
+    {
+      "id": "rivalry_flashpoint.d.004",
+      "t": "Officials are not expected to take further action."
+    },
+    {
+      "id": "rivalry_flashpoint.d.005",
+      "t": "The two will meet again at the next round, and the paddock will be watching."
+    },
+    {
+      "id": "rivalry_flashpoint.d.006",
+      "t": "{rival.last} competes for {rival.team}."
+    },
+    {
+      "id": "rivalry_flashpoint.d.007",
+      "t": "Neither driver was in a mood to apologise afterwards."
+    },
+    {
+      "id": "rivalry_flashpoint.d.008",
+      "t": "The rivalry has added an edge to the {league.short} season."
+    }
+  ],
+  "quotes": []
+}

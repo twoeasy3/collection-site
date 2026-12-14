@@ -1,0 +1,450 @@
+{
+  "event": "buyout",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "buyout.h.001",
+      "t": "[[{to_team.short}|{to_team.name}]] trigger {driver.last} release clause",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.002",
+      "t": "{driver.last} bought out of [[{from_team.short}|{from_team.name}]] contract",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.003",
+      "t": "[[{to_team.short}|{to_team.name}]] pay {fee} for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.004",
+      "t": "{driver.last} joins [[{to_team.short}|{to_team.name}]] in {fee} buy-out",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.005",
+      "t": "Buy-out completed: {driver.last} leaves [[{from_team.short}|{from_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.006",
+      "t": "[[{to_team.short}|{to_team.name}]] splash {fee} on {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.007",
+      "t": "Money talks: [[{to_team.short}|{to_team.name}]] prise {driver.last} away from [[{from_team.short}|{from_team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.008",
+      "t": "{fee} statement: [[{to_team.short}|{to_team.name}]] land {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.009",
+      "t": "Blockbuster buy-out takes {driver.last} to [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.010",
+      "t": "[[{from_team.short}|{from_team.name}]] powerless as [[{to_team.short}|{to_team.name}]] activate {driver.last} clause",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.011",
+      "t": "{driver.last} ripped from [[{from_team.short}|{from_team.name}]] by {fee} buy-out",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.012",
+      "t": "Clause activated: {driver.last} leaves [[{from_team.short}|{from_team.name}]] in shock move",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.013",
+      "t": "[[{from_team.short}|{from_team.name}]] lose {driver.last} to [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.014",
+      "t": "[[{from_team.short}|{from_team.name}]] lose {driver.last}, gain {fee} and a large bouquet of regret",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.015",
+      "t": "[[{to_team.short}|{to_team.name}]] read the small print, then pay it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.016",
+      "t": "{driver.last} leaves [[{from_team.short}|{from_team.name}]]; the accountants at least are smiling",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.017",
+      "t": "Nobody reads release clauses, except [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.018",
+      "t": "[[{to_team.short}|{to_team.name}]] overpay for {driver.last}?",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.019",
+      "t": "{fee} for {driver.last}: a bold or reckless spend?",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.020",
+      "t": "[[{from_team.short}|{from_team.name}]] undone by their own release clause",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.h.021",
+      "t": "Cheap clause, costly loss for [[{from_team.short}|{from_team.name}]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "buyout.l.001",
+      "t": "{to_team.name} have paid {fee} to activate the release clause of {driver.name}, who leaves {from_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.002",
+      "t": "{driver.name} has joined {to_team.name} after the team met the {fee} release clause in {driver.his} {from_team.name} contract.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.003",
+      "t": "A buy-out worth {fee} takes {driver.name} from {from_team.name} to {to_team.name} on a {years}-year deal.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.004",
+      "t": "{from_team.name} have received {fee} after {to_team.name} triggered the release clause of {driver.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.005",
+      "t": "The clause was there to be used, and {to_team.name} used it: {driver.name} joins them for {fee}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.006",
+      "t": "{to_team.name} have made their move, paying {fee} to bring {driver.name} in from {from_team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.007",
+      "t": "One of the boldest moves of the window: {to_team.name} have bought {driver.name} out of {driver.his} {from_team.name} deal for {fee}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.008",
+      "t": "{from_team.name} could do nothing to stop it. {to_team.name} paid the {fee} clause and {driver.name} is gone.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.009",
+      "t": "The clause was activated without warning, and {driver.name} has left {from_team.name} for {to_team.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.010",
+      "t": "{from_team.name} have {fee} more in the bank and one fewer driver, after {to_team.name} triggered the clause of {driver.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.011",
+      "t": "There is a lesson about release clauses in here somewhere. {from_team.name} are learning it, as {driver.name} joins {to_team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.012",
+      "t": "{to_team.name} have spent {fee} on {driver.name}, a fee that will need to be justified by results.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.l.013",
+      "t": "{from_team.name} set {driver.his} release clause at {fee}, and now they have lost {driver.name} for exactly that.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "buyout.d.001",
+      "t": "The {fee} fee goes straight into the {from_team.short} budget.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.002",
+      "t": "{driver.last} signs a {years}-year contract with a salary of {salary}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.003",
+      "t": "Release clauses become active when a richer, more prestigious team comes calling.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.004",
+      "t": "Team principal {from_team.principal} said the team respected the terms of the contract.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.005",
+      "t": "{driver.last} is {driver.age} years old.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.006",
+      "t": "{from_team.name} now need a replacement.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "buyout.d.007",
+      "t": "The deal was completed within a single market day.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

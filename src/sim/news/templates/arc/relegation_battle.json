@@ -1,0 +1,268 @@
+{
+  "event": "relegation_battle",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "relegation_battle.h.001",
+      "t": "{team.name} fights to avoid the {league.short} drop",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.002",
+      "t": "Relegation watch: {team.name} in the danger zone",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.003",
+      "t": "{team.name} {team.pos.ord} in the {league.short} with {rounds.left} to go",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.004",
+      "t": "Bottom of the {league.short} table tightens around {team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.005",
+      "t": "{team.name} in a survival scrap after round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.006",
+      "t": "Survival on the line for {team.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.007",
+      "t": "{team.name} staring at the drop",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.008",
+      "t": "Danger deepens for {team.name} in the {league.short} relegation fight",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.009",
+      "t": "Every point matters now: {team.name} in a fight for {league.short} survival",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.010",
+      "t": "{rounds.left} to go and no margin for error: {team.name} battles on",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.011",
+      "t": "{team.name}'s season heads toward the trapdoor",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.012",
+      "t": "Pressure grows on {team.principal} as {team.name} sinks",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.013",
+      "t": "{team.name} can no longer hide from its relegation problem",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.014",
+      "t": "Another lean round leaves {team.name} in trouble",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.015",
+      "t": "Can {team.name} escape the {league.short} drop?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.016",
+      "t": "Is time running out for {team.name}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.017",
+      "t": "Will {team.name} find the points to survive?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "relegation_battle.h.018",
+      "t": "Survival hopes slipping for {team.name}?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "relegation_battle.l.001",
+      "t": "{team.name} is in the {league.name} relegation places with {rounds.left} still to run.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.002",
+      "t": "After round {round}, {team.name} sits {team.pos.ord} in the {league.name} team standings and in danger of the drop.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.003",
+      "t": "The {league.short} relegation fight is taking shape, and {team.name} is right in the middle of it.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.004",
+      "t": "{team.name} needs points, and soon: the team is on {team.points} points and in the {league.name} drop zone.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.005",
+      "t": "With {rounds.left} still to run, {team.name} faces a battle to stay in the {league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.006",
+      "t": "The trapdoor is open for {team.name}. With {rounds.left} still to run, the team is fighting for its {league.name} future.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.007",
+      "t": "Every round is a final now for {team.name}, whose {league.short} future hangs on the next few results.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.008",
+      "t": "{team.name} cannot afford another quiet weekend. Round {round} left the team {team.pos.ord} in the {league.name} team standings.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.009",
+      "t": "{team.name} has slid into serious trouble in the {league.name}, and round {round} did nothing to help.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.010",
+      "t": "Points have dried up for {team.name}, and the {league.short} relegation zone has closed in.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.011",
+      "t": "{team.principal}'s {team.name} has run out of excuses: it sits in the drop zone with {rounds.left} still to run.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.012",
+      "t": "Can {team.name} still escape? The team is in the {league.name} relegation places with {rounds.left} still to run.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.013",
+      "t": "The {league.short} paddock is wondering whether {team.name} has the pace left to climb clear of the drop zone.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "relegation_battle.l.014",
+      "t": "{team.name}'s survival hopes may rest on how quickly {driver.name} can find form.",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "relegation_battle.d.001",
+      "t": "Only the team standings count when it comes to relegation."
+    },
+    {
+      "id": "relegation_battle.d.002",
+      "t": "The run-in leaves little room for error."
+    },
+    {
+      "id": "relegation_battle.d.003",
+      "t": "{team.name} has {team.points} points so far this season."
+    },
+    {
+      "id": "relegation_battle.d.004",
+      "t": "{driver.last} and {teammate.last} will need to score heavily from here."
+    },
+    {
+      "id": "relegation_battle.d.005",
+      "t": "A drop to the lower tier would likely trigger changes in the line-up."
+    },
+    {
+      "id": "relegation_battle.d.006",
+      "t": "{team.principal} insists the team can still turn things around."
+    },
+    {
+      "id": "relegation_battle.d.007",
+      "t": "The teams around {team.name} are scrapping for every point too."
+    },
+    {
+      "id": "relegation_battle.d.008",
+      "t": "The next round could go a long way toward deciding the team's fate."
+    }
+  ],
+  "quotes": []
+}

@@ -1,0 +1,560 @@
+{
+  "event": "drift_perfect_run",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "drift_perfect_run.h.001",
+      "t": "{driver.last} scores {score} in qualifying at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.002",
+      "t": "Near-perfect run from {driver.last}: {score} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.003",
+      "t": "{driver.last} posts a score of {score} in {venue.short} qualifying",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.004",
+      "t": "Judges award {driver.last} {score} for a standout run",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.005",
+      "t": "{driver.last} drops a [[near-perfect|flawless]] run: {score}!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.006",
+      "t": "{score}! {driver.last} stuns {venue.short} with a run for the ages",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.007",
+      "t": "Wall to wall, full lock: {driver.last} scores {score}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.008",
+      "t": "{driver.last} [[breaks|melts]] the scoreboard with {score}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.009",
+      "t": "Inches from the wall all the way: {driver.last} scores {score}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.010",
+      "t": "{driver.last} risks it all and is rewarded with {score}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.011",
+      "t": "Silence, then a roar: {driver.last} scores {score} at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.012",
+      "t": "One run, no mistakes: {driver.last} hits {score}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.013",
+      "t": "Judges run out of reasons to deduct points from {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.014",
+      "t": "{driver.last} scores {score}; judges reportedly looking for the catch",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.015",
+      "t": "{driver.last} leaves very little for the judges to write on their cards",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.016",
+      "t": "Somewhere a judge is still searching for the flaw in that {driver.last} run",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.017",
+      "t": "After scoring {score}, is {driver.last} the one to beat?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.018",
+      "t": "Can {driver.last} take the {score} form into the battles?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.019",
+      "t": "A score of {score}: the start of something big for {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.020",
+      "t": "Is that the best qualifying run of the {league.short} season?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.021",
+      "t": "Rest of the field left trailing as {driver.last} scores {score}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.022",
+      "t": "{driver.last} scores {score} and shows up a ragged {venue.short} field",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.023",
+      "t": "A score of {score} from {driver.last} makes the rest of qualifying look sloppy",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.024",
+      "t": "Nobody else gets near the {score} posted by {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.025",
+      "t": "{driver.last} scores {score} and quietly gets back to work",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.026",
+      "t": "A near-perfect run, and barely a smile from {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.027",
+      "t": "{driver.last} meets a score of {score} with a modest shrug",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.028",
+      "t": "{driver.last} credits the {team.short} crew after a {venue.short} masterpiece",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "drift_perfect_run.l.001",
+      "t": "{driver.name} produced one of the best qualifying runs of the {league.name} season at the {venue.name}, scoring {score} out of 100.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.002",
+      "t": "The judges at the {venue.name} gave {driver.name} {score} for a qualifying run that barely put a wheel wrong.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.003",
+      "t": "{driver.name} ({team.name}) scored {score} in qualifying at the {venue.name}, a near-perfect blend of line, angle and style.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.004",
+      "t": "Scores above 95 are rare in the {league.short}. {driver.name} posted {score} in qualifying at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.005",
+      "t": "{driver.name} threw the car in at full commitment, held massive angle past every clipping point and kissed the outer wall on the way out. The judges gave it {score}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.006",
+      "t": "The {venue.name} crowd were on their feet before the score went up, and when it did, it read {score} for {driver.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.007",
+      "t": "{driver.name} put together the run of the season at the {venue.name}: fast initiation, deep angle, perfect line and a score of {score}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.008",
+      "t": "Everything had to go right, and for {driver.name} at the {venue.name} everything did. The judges scored the run at {score}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.009",
+      "t": "One small mistake would have cost {driver.name} dearly at the {venue.name}. There wasn't one, and the score was {score}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.010",
+      "t": "The judges at the {venue.name} spent a long time looking for something to mark down in the run from {driver.name}, and settled on {score}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.011",
+      "t": "{driver.name} scored {score} at the {venue.name}, which leaves the rest of the field roughly nowhere to go but the wall.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.012",
+      "t": "A score of {score} at the {venue.name} puts {driver.name} firmly in the spotlight. The bracket will show whether the run was a peak or a new normal.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.013",
+      "t": "If {driver.name} can bring the {score} form from qualifying into the tandems, the rest of the {league.short} field at the {venue.name} has a problem.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.l.014",
+      "t": "{driver.name} scored {score} in qualifying at the {venue.name} and met the number with a modest shrug and a word of thanks to the {team.short} crew.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "drift_perfect_run.d.001",
+      "t": "Judges score each run out of 100, split across line, angle and style.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.002",
+      "t": "Only a handful of qualifying runs each season reach 95 or more.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.003",
+      "t": "The run gives {driver.last} a strong seeding for the bracket at {venue.short}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.004",
+      "t": "{driver.last} is {driver.pos.ord} in the standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.005",
+      "t": "{team.principal} called it the best run {driver.last} has produced in a {team.short} car.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.006",
+      "t": "The {venue.short} crowd watched the replay on the big screen twice before the bracket began.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.007",
+      "t": "Line and angle each make up 35 per cent of the score, with style worth the remaining 30.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.d.008",
+      "t": "It was round {round} of {season.label}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "quotes": []
+}

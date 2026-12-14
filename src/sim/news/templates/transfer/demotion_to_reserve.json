@@ -1,0 +1,484 @@
+{
+  "event": "demotion_to_reserve",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "demotion_to_reserve.h.001",
+      "t": "{driver.last} moved to reserve role at [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.002",
+      "t": "[[{team.short}|{team.name}]] demote {driver.last} to the reserve seat",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.003",
+      "t": "{driver.name} loses race seat at {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.004",
+      "t": "Line-up change at [[{team.short}|{team.name}]]: {driver.last} steps back",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.005",
+      "t": "{driver.last} drops to reserve duty",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.006",
+      "t": "Benched: [[{team.short}|{team.name}]] drop {driver.last} to reserve",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.007",
+      "t": "{driver.last} pays for poor form with {driver.his} race seat",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.008",
+      "t": "Not good enough: {driver.last} demoted by [[{team.short}|{team.name}]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.009",
+      "t": "[[{team.short}|{team.name}]] lose faith in {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.010",
+      "t": "Seat swap shock at [[{team.short}|{team.name}]] as {driver.last} is stood down",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.011",
+      "t": "{driver.last} demoted in mid-season reshuffle",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.012",
+      "t": "Out of the car: {driver.last} relegated to the sidelines",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.013",
+      "t": "[[{team.short}|{team.name}]] pull the trigger on {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.014",
+      "t": "{driver.last} swaps the cockpit for a clipboard",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.015",
+      "t": "{driver.last} gets the best seat in the garage, which is not the one in the car",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.016",
+      "t": "Headset on, helmet off: {driver.last} joins the reserve ranks",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.017",
+      "t": "{driver.last} will be watching the next round from very close up",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.018",
+      "t": "Hard day for {driver.last} as the race seat goes",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.019",
+      "t": "{driver.last} faces a fight to win back {driver.his} seat",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.020",
+      "t": "A painful step back for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.h.021",
+      "t": "{driver.last} left to wait {driver.his} turn again",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "demotion_to_reserve.l.001",
+      "t": "{team.name} have moved {driver.name} from a race seat to the reserve role.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.002",
+      "t": "{driver.name} will act as reserve for {team.name} after the team reshuffled its {league.short} line-up.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.003",
+      "t": "A change in the {team.name} garage: {driver.name} steps down to the reserve seat with immediate effect.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.004",
+      "t": "{driver.name} has lost {driver.his} race seat at {team.name}, though {driver.he} remains with the team in a reserve capacity.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.005",
+      "t": "{team.name} confirmed today that {driver.name}, currently {driver.pos.ord} in the standings, will move to reserve duties.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.006",
+      "t": "{driver.name} makes way at {team.name}, dropping to reserve as {replacement.name} takes the race seat.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.007",
+      "t": "Form has caught up with {driver.name}, demoted by {team.name} to reserve after another underwhelming run.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.008",
+      "t": "{team.name} have taken {driver.name} out of the race car. On recent evidence, few will argue.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.009",
+      "t": "The numbers told the story and {team.name} have acted: {driver.name} is now the reserve.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.010",
+      "t": "In a sudden reshuffle, {team.name} have stood {driver.name} down from the race seat.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.011",
+      "t": "The call came late and it came hard: {driver.name} will spend the coming rounds as {team.name} reserve.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.012",
+      "t": "{driver.name} has been promoted to chief spectator at {team.name}, a role that comes without a steering wheel.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.013",
+      "t": "{driver.name} keeps the team kit, the lanyard and the parking space. The race seat, however, goes elsewhere.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.014",
+      "t": "It is a sobering moment for {driver.name}, who drops to the {team.name} reserve role after losing the race seat.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.l.015",
+      "t": "For {driver.name}, the season has taken a painful turn, with {team.name} moving {driver.him} to the reserve seat.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "demotion_to_reserve.d.001",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.002",
+      "t": "The reserve driver steps up to take the vacant race seat.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.003",
+      "t": "Team principal {team.principal} said the door remains open for a return.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.004",
+      "t": "{driver.His} contract with the team is unaffected by the change.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.005",
+      "t": "{driver.last} has made {starts} starts for the team.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.006",
+      "t": "Reserve drivers stay on hand for injury, illness or another reshuffle.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.007",
+      "t": "The move takes effect from the next round.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "demotion_to_reserve.d.008",
+      "t": "{replacement.name} steps up into the race seat.",
+      "tones": [
+        "neutral",
+        "critical",
+        "dramatic",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

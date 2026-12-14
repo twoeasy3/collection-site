@@ -1,0 +1,275 @@
+{
+  "event": "saga_end_stays",
+  "family": "rumour",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "saga_end_stays.h.001",
+      "t": "Saga over: {driver.name} stays at {from_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.002",
+      "t": "{driver.last} remains with {from_team.short} as {to_team.short} give up",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.003",
+      "t": "{to_team.name} end pursuit of {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.004",
+      "t": "No move for {driver.last} after drawn-out saga",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.005",
+      "t": "{driver.last} stays! {from_team.short} hold firm",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.006",
+      "t": "{from_team.short} win the battle to keep {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.007",
+      "t": "Staying put: {driver.last} commits to {from_team.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.008",
+      "t": "{from_team.name} keep their star as {to_team.short} walk away",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.009",
+      "t": "After all that, {driver.last} is going nowhere",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.010",
+      "t": "The {driver.last} saga ends exactly where it started",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.011",
+      "t": "{to_team.short} close the {driver.last} file; {driver.last} never left the building",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.012",
+      "t": "All that drama for a driver who stays put: the {driver.last} saga ends",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.013",
+      "t": "{to_team.short} come away empty-handed after long {driver.last} chase",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.014",
+      "t": "Wasted window? {to_team.short} fail to land {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.015",
+      "t": "{to_team.short} strategy questioned after {driver.last} saga collapses",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.016",
+      "t": "Nothing to show: {to_team.short} pursuit of {driver.last} ends in failure",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.017",
+      "t": "{driver.last} saga ends with a twist: no move",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.018",
+      "t": "{from_team.short} refuse to budge, and {driver.last} stays",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.019",
+      "t": "Door finally shuts on {to_team.short} in {driver.last} saga",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_stays.h.020",
+      "t": "The last word goes to {from_team.short}: {driver.last} stays",
+      "tones": [
+        "dramatic"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "saga_end_stays.l.001",
+      "t": "{driver.name} will stay at {from_team.name}, after {to_team.name} ended their pursuit.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.002",
+      "t": "The transfer saga around {driver.name} is over, with no move: {driver.he} remains a {from_team.name} driver.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.003",
+      "t": "{to_team.name} have walked away from talks over {driver.name}, closing one of the most closely followed stories of the window.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.004",
+      "t": "Repeated bids from {to_team.name} were not enough. {driver.name} stays with {from_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.005",
+      "t": "{from_team.name} have kept {driver.name}, standing firm through every offer {to_team.name} could make.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.006",
+      "t": "Good news for {from_team.name}: {driver.name} is staying, and the saga is finished.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.007",
+      "t": "After weeks of whispers, offers and counter-offers, {driver.name} will do exactly what {driver.he} was doing before: drive for {from_team.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.008",
+      "t": "The {driver.name} saga has concluded with the most surprising twist of all: nothing happened.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.009",
+      "t": "{to_team.name} spent much of the window chasing {driver.name} and have nothing to show for it.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.010",
+      "t": "The pursuit of {driver.name} has ended in failure for {to_team.name}, who must now look elsewhere with time running short.",
+      "tones": [
+        "critical",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.011",
+      "t": "The standoff is over and {from_team.name} have won it: {driver.name} stays, and {to_team.name} retreat.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.012",
+      "t": "In the end {from_team.name} would not let go. {driver.name} remains with the team after {to_team.name} gave up.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_stays.l.013",
+      "t": "The saga is done: {driver.name} stays at {from_team.name}, and {to_team.name} turn their attention to other targets.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "saga_end_stays.d.001",
+      "t": "{to_team.short} still need to fill a seat before the deadline."
+    },
+    {
+      "id": "saga_end_stays.d.002",
+      "t": "{driver.last} remains under contract with {from_team.short}."
+    },
+    {
+      "id": "saga_end_stays.d.003",
+      "t": "The best offer was reported at {fee}, which proved not to be enough."
+    },
+    {
+      "id": "saga_end_stays.d.004",
+      "t": "{from_team.short} can now plan their season around {driver.last}."
+    },
+    {
+      "id": "saga_end_stays.d.005",
+      "t": "The saga may leave its mark, but both sides insist they are moving on."
+    },
+    {
+      "id": "saga_end_stays.d.006",
+      "t": "Several other teams had been watching, and some may try again next window."
+    },
+    {
+      "id": "saga_end_stays.d.007",
+      "t": "Neither team commented on the outcome."
+    }
+  ],
+  "quotes": []
+}

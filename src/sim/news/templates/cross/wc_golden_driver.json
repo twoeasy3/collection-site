@@ -1,0 +1,213 @@
+{
+  "event": "wc_golden_driver",
+  "family": "cross",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "wc_golden_driver.h.001",
+      "t": "{driver.name} is the Apex World Cup golden driver",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.002",
+      "t": "Golden {driver.last} tops the World Cup driver standings",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.003",
+      "t": "{driver.last} shines brightest at the Apex World Cup",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.004",
+      "t": "Pure gold: {driver.last} wins the World Cup driver award",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.005",
+      "t": "{driver.last} wins the golden-driver award with {points} points",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.006",
+      "t": "Apex World Cup: {driver.last} finishes as top scorer",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.007",
+      "t": "Golden-driver title goes to {driver.name} of {driver.nat}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.008",
+      "t": "{driver.last} named Apex World Cup golden driver",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.009",
+      "t": "{driver.last} beats {rival.last} to golden-driver honours by {gap}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.010",
+      "t": "Golden-driver race goes to the last round, and to {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.011",
+      "t": "{rival.last} denied as {driver.last} takes golden-driver award",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.012",
+      "t": "Final twist hands {driver.last} the golden-driver title",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.013",
+      "t": "{driver.last} is good at everything, which is annoying for everyone else",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.014",
+      "t": "Five disciplines, one name at the top: {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.015",
+      "t": "{driver.last} collects the golden-driver award and the respect of very tired rivals",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.h.016",
+      "t": "The all-rounder's all-rounder: {driver.last} wins golden-driver award",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "wc_golden_driver.l.001",
+      "t": "{driver.name} is the golden driver of the Apex World Cup, topping the individual standings with {points} points.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.002",
+      "t": "Consistency in every discipline has made {driver.name} the standout driver of the Apex World Cup.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.003",
+      "t": "{driver.name} finished the Apex World Cup on {points} points, {gap} clear of {rival.name}, to claim the golden-driver award.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.004",
+      "t": "The golden-driver award at the {cross.edition} Apex World Cup goes to {driver.name}, the {driver.natAdj} {driver.team} driver.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.005",
+      "t": "{driver.name} and {rival.name} went into the Grand Final separated by a handful of points, and {driver.last} came out on top.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.006",
+      "t": "It came down to the final round, but {driver.name} edged {rival.name} by {gap} to become golden driver.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.007",
+      "t": "The Apex World Cup asks drivers to be good at everything. {driver.name} took the request literally and is the golden driver.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.008",
+      "t": "Five trials and a Grand Final later, the driver with the most points is {driver.name}, which is how golden drivers are made.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_golden_driver.l.009",
+      "t": "{driver.name} is the Apex World Cup golden driver, scoring {points} points for {driver.nat}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "wc_golden_driver.d.001",
+      "t": "{rival.last} finished second in the individual standings, {gap} behind."
+    },
+    {
+      "id": "wc_golden_driver.d.002",
+      "t": "{driver.His} points also counted towards the {driver.nat} nations total."
+    },
+    {
+      "id": "wc_golden_driver.d.003",
+      "t": "Points were awarded to the top ten in every trial and in the Grand Final."
+    },
+    {
+      "id": "wc_golden_driver.d.004",
+      "t": "The award goes to the highest individual scorer across all six rounds."
+    },
+    {
+      "id": "wc_golden_driver.d.005",
+      "t": "{driver.last} scored {points} points in total."
+    }
+  ],
+  "quotes": []
+}

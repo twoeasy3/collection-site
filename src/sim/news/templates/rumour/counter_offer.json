@@ -1,0 +1,248 @@
+{
+  "event": "counter_offer",
+  "family": "rumour",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "counter_offer.h.001",
+      "t": "{from_team.short} said to have countered to keep {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.h.002",
+      "t": "Fightback? {from_team.name} reportedly match rival interest in {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.h.003",
+      "t": "Sources: {from_team.short} improve terms for {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.h.004",
+      "t": "{from_team.short} counter could tip {driver.last} decision, insiders say",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.h.005",
+      "t": "{from_team.short} suddenly remember how much they like {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.h.006",
+      "t": "Nothing focuses the mind like a rival bid: {from_team.short} counter for {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.h.007",
+      "t": "{from_team.name} discover their chequebook in the {driver.last} race",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.h.008",
+      "t": "{driver.last} gets a raise, courtesy of {to_team.short}'s interest",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.h.009",
+      "t": "{from_team.name} make counter-offer to {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.h.010",
+      "t": "{from_team.short} respond to {to_team.short} bid with new terms for {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.h.011",
+      "t": "{driver.last} offered improved deal by {from_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.h.012",
+      "t": "{from_team.name} move to keep {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.h.013",
+      "t": "{from_team.short} hit back in battle for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "counter_offer.h.014",
+      "t": "Counter-punch: {from_team.short} fight {to_team.short} for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "counter_offer.h.015",
+      "t": "Bidding war over {driver.last} as {from_team.short} counter",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "counter_offer.h.016",
+      "t": "{driver.last} caught between two offers",
+      "tones": [
+        "dramatic"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "counter_offer.l.001",
+      "t": "{from_team.name} have made a counter-offer to {driver.name} in an attempt to fend off interest from {to_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.l.002",
+      "t": "Faced with a bid from {to_team.name}, {from_team.name} have responded by offering {driver.name} improved terms.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.l.003",
+      "t": "{from_team.name} are fighting to keep {driver.name}, tabling a new {years}-year deal after {to_team.name} made their move.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.l.004",
+      "t": "{driver.name} now has two offers to weigh, after {from_team.name} countered the approach from {to_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.l.005",
+      "t": "Sources suggest {from_team.name} have improved their offer to {driver.name}, hoping to head off a move to {to_team.name}.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.l.006",
+      "t": "It is understood {from_team.name} have put a fresh contract in front of {driver.name}, worth a reported {salary}.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "counter_offer.l.007",
+      "t": "Word is that {from_team.name} have found some extra budget for {driver.name}, which is often what a rival bid does to a team.",
+      "tones": [
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.l.008",
+      "t": "Interest from {to_team.name} has worked wonders for the earning power of {driver.name}: {from_team.name} have countered.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.l.009",
+      "t": "{from_team.name} have decided {driver.name} is worth more than they previously thought. {to_team.name} may take some credit for that.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.l.010",
+      "t": "{from_team.name} have refused to let {driver.name} go quietly, answering the {to_team.name} bid with a counter-offer of their own.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "counter_offer.l.011",
+      "t": "The fight for {driver.name} has become a two-team battle, with {from_team.name} countering the offer from {to_team.name}.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "counter_offer.l.012",
+      "t": "With {to_team.name} circling, {from_team.name} have moved to secure {driver.name} on improved terms.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "counter_offer.l.013",
+      "t": "{from_team.name} have tabled a counter-offer for {driver.name}, adding a year to the deal and raising the salary.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "counter_offer.d.001",
+      "t": "The counter-offer is reportedly a {years}-year deal worth {salary}."
+    },
+    {
+      "id": "counter_offer.d.002",
+      "t": "{driver.last} is expected to decide between the two offers soon."
+    },
+    {
+      "id": "counter_offer.d.003",
+      "t": "{to_team.short} may now need to improve their own terms."
+    },
+    {
+      "id": "counter_offer.d.004",
+      "t": "Counter-offers rarely come cheap, and this one is said to stretch the {from_team.short} budget."
+    },
+    {
+      "id": "counter_offer.d.005",
+      "t": "Loyalty may also play a part: {driver.last} has been with {from_team.short} for some time."
+    },
+    {
+      "id": "counter_offer.d.006",
+      "t": "Neither team has commented."
+    },
+    {
+      "id": "counter_offer.d.007",
+      "t": "A decision could come as early as the next market round."
+    }
+  ],
+  "quotes": []
+}

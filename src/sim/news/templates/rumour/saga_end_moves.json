@@ -1,0 +1,281 @@
+{
+  "event": "saga_end_moves",
+  "family": "rumour",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "saga_end_moves.h.001",
+      "t": "Saga over: {driver.name} joins {to_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.002",
+      "t": "{driver.last} completes move to {to_team.short} after long pursuit",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.003",
+      "t": "{to_team.name} finally sign {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.004",
+      "t": "Done deal: {driver.last} leaves {from_team.short} for {to_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.005",
+      "t": "They got their driver! {to_team.short} land {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.006",
+      "t": "{to_team.name} win the race for {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.007",
+      "t": "Persistence pays: {driver.last} signs for {to_team.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.008",
+      "t": "Saga ends in triumph for {to_team.short} as {driver.last} signs",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.009",
+      "t": "After all that, {driver.last} has signed for {to_team.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.010",
+      "t": "The {driver.last} saga is over. Rumour columnists observe a minute's silence",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.011",
+      "t": "{to_team.short} get {driver.last}; the rest of us get our evenings back",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.012",
+      "t": "Spoiler: the {driver.last} saga ends at {to_team.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.013",
+      "t": "{from_team.short} lose the battle for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.014",
+      "t": "The final twist: {driver.last} heads to {to_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.015",
+      "t": "{driver.last} walks away from {from_team.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.016",
+      "t": "{from_team.short} resistance breaks as {driver.last} joins {to_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.017",
+      "t": "End of an era at {from_team.short} as {driver.last} departs",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.018",
+      "t": "{from_team.short} say goodbye to {driver.last}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.019",
+      "t": "A quiet farewell: {driver.last} leaves {from_team.short} for {to_team.short}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "saga_end_moves.h.020",
+      "t": "Empty seat, heavy hearts: {from_team.short} lose {driver.last}",
+      "tones": [
+        "somber"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "saga_end_moves.l.001",
+      "t": "{driver.name} has joined {to_team.name}, bringing a long-running transfer saga to an end.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.002",
+      "t": "After repeated bids, {to_team.name} have finally completed the signing of {driver.name} from {from_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.003",
+      "t": "The saga is over: {driver.name} has agreed a {years}-year deal with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.004",
+      "t": "{to_team.name} have got their driver. {driver.name} leaves {from_team.name} after weeks of speculation.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.005",
+      "t": "{to_team.name} have landed {driver.name}, rewarding a pursuit that refused to fade.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.006",
+      "t": "It took several attempts, but {to_team.name} have signed {driver.name} in one of the stories of the window.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.007",
+      "t": "In the end, the rumours were right: {driver.name} has signed for {to_team.name}, and the saga is finished.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.008",
+      "t": "The longest-running story of the window has its final chapter. {driver.name} joins {to_team.name}, and the paddock can find something else to talk about.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.009",
+      "t": "{from_team.name} fought to the end, but {driver.name} is leaving for {to_team.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.010",
+      "t": "The tug of war is over. {driver.name} has signed for {to_team.name}, ending {from_team.name}'s hopes of keeping {driver.him}.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.011",
+      "t": "{from_team.name} have lost {driver.name}, who departs for {to_team.name} after a saga the team could not win.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.012",
+      "t": "There was no fairytale ending for {from_team.name}: {driver.name} has completed a move to {to_team.name}.",
+      "tones": [
+        "somber",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.013",
+      "t": "{driver.name} will drive for {to_team.name} next season, after the team's persistence finally paid off.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_end_moves.l.014",
+      "t": "What began as a whisper ended as a signature: {driver.name} has joined {to_team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "saga_end_moves.d.001",
+      "t": "The fee is reported as {fee}."
+    },
+    {
+      "id": "saga_end_moves.d.002",
+      "t": "{driver.last} has signed a {years}-year contract worth {salary}."
+    },
+    {
+      "id": "saga_end_moves.d.003",
+      "t": "{from_team.short} now need to find a replacement."
+    },
+    {
+      "id": "saga_end_moves.d.004",
+      "t": "The move takes {driver.last} from {from_league.name} to {to_league.name}."
+    },
+    {
+      "id": "saga_end_moves.d.005",
+      "t": "{to_team.short} had bid more than once before getting their answer."
+    },
+    {
+      "id": "saga_end_moves.d.006",
+      "t": "{driver.last}, {driver.age}, is expected to be in the car from the first round."
+    },
+    {
+      "id": "saga_end_moves.d.007",
+      "t": "The fee goes some way to softening the blow for {from_team.short}."
+    }
+  ],
+  "quotes": []
+}

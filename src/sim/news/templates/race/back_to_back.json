@@ -1,0 +1,517 @@
+{
+  "event": "back_to_back",
+  "family": "race",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "back_to_back.h.001",
+      "t": "Back-to-back wins for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.002",
+      "t": "{driver.last} follows up with another win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.003",
+      "t": "Two in a row for {driver.last} after round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.004",
+      "t": "{driver.last} makes it consecutive wins in the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.005",
+      "t": "Double up! {driver.last} wins again at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.006",
+      "t": "{driver.last} [[does it again|repeats the trick|strikes twice]]!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.007",
+      "t": "Two from two: {driver.last} is on a roll",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.008",
+      "t": "Same driver, same result: {driver.last} wins again",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.009",
+      "t": "{driver.last} backs it up under pressure at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.010",
+      "t": "{driver.last} resists {rival.last} for a second straight win",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.011",
+      "t": "Momentum building: {driver.last} takes a second win in a row",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.012",
+      "t": "{driver.last} proves last time was no fluke with victory at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.013",
+      "t": "{driver.last} wins again, possibly out of habit",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.014",
+      "t": "Last round's winner is also this round's winner: {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.015",
+      "t": "Déjà vu at the {venue.name}: {driver.last} on the top step",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.016",
+      "t": "{driver.last} wins twice running; the podium crew stop asking for directions",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.017",
+      "t": "Two wins in a row: is {driver.last} the new title favourite?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.018",
+      "t": "Can anyone stop {driver.last} making it three?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.019",
+      "t": "Back-to-back for {driver.last}: is a streak forming?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.020",
+      "t": "Does {driver.last}'s double change the {league.short} title race?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.021",
+      "t": "{driver.last} wins again, and the {league.short} field has gone quiet",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.022",
+      "t": "Two in a row for {driver.last} as rivals keep making the same mistakes",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.023",
+      "t": "{rival.last} beaten again: {driver.last}'s double exposes the chasers",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.024",
+      "t": "Same winner, same problems for the rest: {driver.last} doubles up",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.025",
+      "t": "A second win for {driver.last}, earned the hard way",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.026",
+      "t": "{driver.last} wins again, with little time for celebration",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.027",
+      "t": "Two wins, one quiet smile: {driver.last} keeps {driver.his} head down",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.028",
+      "t": "For {driver.last}, consecutive wins after a long road back",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.029",
+      "t": "{driver.last} takes a second straight Grand Prix win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "back_to_back.h.030",
+      "t": "Second endurance win in a row for {driver.last} and the {team.name} crew",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "back_to_back.h.031",
+      "t": "{driver.last} and {codriver.last} win back-to-back rallies",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "back_to_back.h.032",
+      "t": "Extra ballast, same result: {driver.last} wins again at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "back_to_back.h.033",
+      "t": "Consecutive drift finals won by {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "back_to_back.l.001",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name}, a second win in a row.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "back_to_back.l.002",
+      "t": "Fresh from victory last time out, {driver.name} won again at the {venue.name}, {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "back_to_back.l.003",
+      "t": "{driver.name} made it back-to-back wins with victory in round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "back_to_back.l.004",
+      "t": "For the second race running, {driver.name} was the {league.short} winner, this time at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "back_to_back.l.005",
+      "t": "{driver.name} is flying! A second consecutive win, this one at the {venue.name} by {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "back_to_back.l.006",
+      "t": "Two races, two wins. {driver.name} took round {round} at the {venue.name} and the momentum is all {team.name}'s.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "back_to_back.l.007",
+      "t": "{rival.name} pushed hard at the {venue.name}, but {driver.name} held firm to make it two wins in a row.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "back_to_back.l.008",
+      "t": "With the pressure of a previous win to defend, {driver.name} delivered again at the {venue.name}, {gap} clear.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "back_to_back.l.009",
+      "t": "{driver.name} won at the {venue.name}, which is exactly what {driver.he} did last time too. Some drivers just like routine.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "back_to_back.l.010",
+      "t": "{driver.name} has won two races in a row, and {rival.name} is starting to recognise the view.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "back_to_back.l.011",
+      "t": "{driver.name} has won two in a row. Is this the start of a title surge in the {league.short}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.l.012",
+      "t": "Back-to-back wins at the {venue.name} put {driver.name} firmly in the conversation. Can {driver.he} keep it going?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "back_to_back.d.001",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.002",
+      "t": "{rival.name} finished second, {gap} behind.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.003",
+      "t": "Wins this season for {driver.last}: {driver.wins}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.004",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.005",
+      "t": "{team.name} have now won consecutive rounds with {driver.last}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.006",
+      "t": "Team principal {team.principal} praised the consistency of the whole operation.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "back_to_back.d.007",
+      "t": "Teammate {teammate.name} also contributed to a strong team result.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

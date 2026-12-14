@@ -1,0 +1,1483 @@
+{
+  "event": "dnf_mechanical",
+  "family": "misfortune",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "dnf_mechanical.h.001",
+      "t": "{driver.last} out of round {round} with a mechanical failure",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.002",
+      "t": "Mechanical retirement for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.003",
+      "t": "{team.name} car stops with {driver.last} at the wheel",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.004",
+      "t": "[[Technical|Mechanical]] fault ends {driver.last}'s day early",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.005",
+      "t": "{driver.last} classified as a non-finisher after car trouble",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.006",
+      "t": "Reliability bites at {team.name} as {driver.last} retires",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.007",
+      "t": "No finish for {driver.last} after a [[technical|component]] failure",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.008",
+      "t": "Car trouble forces {driver.last} to park up at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.009",
+      "t": "Heartbreak for {driver.last} as the car gives up",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.010",
+      "t": "So close, then nothing: {driver.last} stopped by a failure",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.011",
+      "t": "{driver.last}'s race unravels in [[a cloud of smoke|a single moment|a matter of seconds]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.012",
+      "t": "Silence from the engine, and {driver.last}'s race is over",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.013",
+      "t": "Fate intervenes at the {venue.name}: {driver.last} out",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.014",
+      "t": "Another failure, another blank: {team.name} reliability under scrutiny",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.015",
+      "t": "{driver.last} let down by fragile {team.name} machinery",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.016",
+      "t": "Questions for {team.name} after {driver.last} breakdown",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.017",
+      "t": "Fragile car costs {driver.last} at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.018",
+      "t": "Hard questions in the {team.name} garage after {driver.last} retirement",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.019",
+      "t": "{driver.last}'s car decides it has seen enough of {venue.short}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.020",
+      "t": "An unexpectedly early finish for {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.021",
+      "t": "Machine 1, {driver.last} 0",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.022",
+      "t": "{driver.last} takes the scenic walk back to the paddock",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.023",
+      "t": "A quiet walk back for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.024",
+      "t": "What might have been: {driver.last} left to wonder",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.025",
+      "t": "Hard day for {team.name} as {driver.last} stops",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.026",
+      "t": "Round {round} ends early and without reward for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.027",
+      "t": "Power unit failure ends {driver.last}'s grand prix",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.028",
+      "t": "Gearbox trouble halts {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.029",
+      "t": "{driver.last} stops on track as {team.name} hydraulics fail",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.030",
+      "t": "Pit wall can only watch as {driver.last} coasts to a halt",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.031",
+      "t": "Reliability woes resurface at {team.name}: {driver.last} out of the grand prix",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.032",
+      "t": "A grand prix of [[slightly|somewhat]] less than full distance for {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.033",
+      "t": "{team.name} car retires with [[gearbox|driveshaft|cooling]] failure",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.034",
+      "t": "Long race ends early for {driver.last} and the {team.name} crew",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.035",
+      "t": "Stricken {team.name} car ends its race in the garage",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.036",
+      "t": "Hours of work undone as the {team.name} car fails",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.037",
+      "t": "Endurance finds the weak point in the {team.name} car",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.038",
+      "t": "The clock keeps running, the {team.name} car does not",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.039",
+      "t": "{driver.last} retires from the {venue.name} with a mechanical problem",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.040",
+      "t": "[[Turbo|Suspension|Transmission]] failure halts {driver.last} mid-rally",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.041",
+      "t": "{driver.last} and {codriver.last} stranded at the roadside",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "codriver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.042",
+      "t": "Rally over for {driver.last} as the car gives out",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.043",
+      "t": "Not even the service park can save {driver.last}'s ailing car",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.044",
+      "t": "Car declines to continue, and {driver.last}'s rally is done",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.045",
+      "t": "{driver.last} pulls off with car trouble at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.046",
+      "t": "Engine failure ends {driver.last}'s touring car race",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.047",
+      "t": "Smoke and silence: {driver.last} out of the pack",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.048",
+      "t": "Driveshaft snaps, and {driver.last}'s scrap at {venue.short} is over",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.049",
+      "t": "Car trouble undoes {driver.last}'s hard work in the pack",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.050",
+      "t": "Mechanical gremlins pick {driver.last} out of a crowded field",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.051",
+      "t": "Driveline failure ends {driver.last}'s run at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.052",
+      "t": "{driver.last} out of the bracket after a mechanical failure",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.053",
+      "t": "Smoke of the wrong kind: {driver.last} retires",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.054",
+      "t": "Axle breaks, and {driver.last}'s drift day is done",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.055",
+      "t": "Broken car denies {driver.last} the next battle",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.h.056",
+      "t": "Forced to watch the battles from the pits: {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "dnf_mechanical.l.001",
+      "t": "{driver.name} retired from round {round} of the {league.name} at the {venue.name} after a mechanical failure on the {team.name} car.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "league",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.002",
+      "t": "A technical problem brought {driver.name}'s race to an early end at the {venue.name}, leaving {team.name} without a result from {driver.his} car.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.003",
+      "t": "{team.name} confirmed a [[component|technical|mechanical]] failure as the cause of {driver.name}'s retirement in round {round}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.004",
+      "t": "There was no finish for {driver.name} at the {venue.name}, where a failure on the {team.name} car forced {driver.him} to stop.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.005",
+      "t": "{driver.name} had been making steady progress when the car developed a fault, and the {team.name} driver had no choice but to retire.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.006",
+      "t": "Round {round} of the {league.name} ended prematurely for {driver.name}, the {driver.natAdj} driver sidelined by a mechanical issue.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "league",
+        "driver",
+        "driver.natAdj"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.007",
+      "t": "Mechanical trouble struck {driver.name} at the {venue.name}, and the {team.name} crew could do nothing to revive the car.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.008",
+      "t": "The {league.short} field lost {driver.name} in round {round}, a mechanical failure ending the {team.name} driver's involvement at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver",
+        "round",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.009",
+      "t": "{driver.name} ({team.name}) did not finish at the {venue.name}. The team traced the retirement to a mechanical fault.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.010",
+      "t": "Round {round} brought disappointment for {driver.name}, the {team.name} car failing before the finish at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.011",
+      "t": "One moment {driver.name} was in the fight, the next {driver.he} was coasting to a halt as the {team.name} machinery failed at the {venue.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.012",
+      "t": "It ended with a puff of smoke and a long walk. {driver.name}'s round {round} challenge was over the instant the car let go.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.013",
+      "t": "{driver.name} could only watch the warning lights flicker as a failure stopped {driver.his} {team.name} car at the {venue.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.014",
+      "t": "There is work to do at {team.name} after a mechanical failure ended {driver.name}'s race at the {venue.name}, the kind of setback no team at this level can afford.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.015",
+      "t": "For the {team.name} engineers, {driver.name}'s retirement in round {round} is an uncomfortable reminder that speed means little without reliability.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "round"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.016",
+      "t": "{driver.name} deserved better than a mechanical retirement at the {venue.name}. The {team.name} car did not last the distance, and the points went elsewhere.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.017",
+      "t": "{driver.name}'s car chose round {round} at the {venue.name} to stop cooperating, bringing a premature end to {driver.his} outing.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.018",
+      "t": "Somewhere in the {team.name} car, a component decided it had done enough, and {driver.name} was left as a spectator at the {venue.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.019",
+      "t": "It was a frustrating day for {driver.name}, whose race at the {venue.name} ended with a mechanical failure and nothing to show for the effort.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.020",
+      "t": "{driver.name} climbed out of the stricken {team.name} car at the {venue.name} and walked back to the garage, a race of promise ended by a failure.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.021",
+      "t": "A [[power unit|gearbox|hydraulics]] failure ended {driver.name}'s grand prix at the {venue.name}, the {team.name} driver pulling off and parking the car safely.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.022",
+      "t": "{driver.name} retired from round {round} after the {team.name} pit wall told {driver.him} to stop the car to prevent further damage.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "gp"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.023",
+      "t": "The {team.name} entry retired from round {round} at the {venue.name} after a failure the crew could not fix in the garage, ending the race for {driver.name} and {driver.his} co-drivers.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "team",
+        "round",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.024",
+      "t": "{driver.name} was mid-stint when the {team.name} car developed a fault, and the long race at the {venue.name} was over for the whole crew.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.025",
+      "t": "{driver.name} retired from the {venue.name} with a mechanical problem, unable to nurse the {team.name} car to the next service.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.026",
+      "t": "A mechanical failure left {driver.name} and co-driver {codriver.name} stranded on the road at the {venue.name}, their rally over.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "codriver",
+        "venue"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.027",
+      "t": "{driver.name} pulled off at the {venue.name} with a mechanical issue, ending a race in which the {team.name} driver had been battling in close company.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.028",
+      "t": "Car trouble ended {driver.name}'s race in round {round} of the {league.name}, a costly blank in a championship where points come thick and fast.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "round",
+        "league"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.029",
+      "t": "A driveline failure ended {driver.name}'s run through the bracket at the {venue.name}, the {team.name} car unable to take part in its next battle.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.l.030",
+      "t": "{driver.name} was forced to withdraw from the battles at the {venue.name} after the {team.name} car suffered a mechanical failure.",
+      "tones": [
+        "neutral",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "team"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "dnf_mechanical.d.001",
+      "t": "The retirement leaves {driver.last} {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos",
+        "driver.points"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.002",
+      "t": "The car will be stripped down to find the cause before the next round.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.003",
+      "t": "Mechanical retirements do not dent a driver's form, but they do cost points, and {driver.last} will feel this one.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.004",
+      "t": "The team said the failure was unrelated to anything {driver.last} did in the car.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.005",
+      "t": "{driver.He} had looked comfortable until the problem appeared.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.006",
+      "t": "Replacement parts are expected to be fitted in time for the next round.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.007",
+      "t": "The {team.name} crew offered no excuses, only a promise to find the root cause.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.008",
+      "t": "{driver.last} took the setback calmly, pointing to the speed the car had shown before it stopped.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.009",
+      "t": "It was the kind of failure no driver can do anything about.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.010",
+      "t": "For {driver.last}, the only consolation is that the pace was there while it lasted.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.011",
+      "t": "Engineers were seen examining the car closely in the garage afterwards.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.012",
+      "t": "According to the team, the failure came without warning.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.013",
+      "t": "Reliability will be top of the agenda in the {team.name} debrief.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "dnf_mechanical.d.014",
+      "t": "In the {league.short} standings, {driver.last} now sits {driver.pos.ord}.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver",
+        "driver.pos"
+      ]
+    }
+  ],
+  "quotes": []
+}

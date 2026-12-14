@@ -1,0 +1,532 @@
+{
+  "event": "rally_power_stage",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "rally_power_stage.h.001",
+      "t": "{driver.last} [[wins|takes|tops]] the power stage at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.002",
+      "t": "Power stage bonus goes to {driver.last} and {codriver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.003",
+      "t": "{driver.name} fastest through the {venue.short} power stage",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.004",
+      "t": "Five bonus points for {driver.last} on the final test at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.005",
+      "t": "{team.short} crew claims power stage honours in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.006",
+      "t": "{driver.last} signs off the {venue.name} with the power stage win",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.007",
+      "t": "{driver.last} [[attacks|flies through|demolishes]] the {venue.short} power stage",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.008",
+      "t": "Flat out to the finish: {driver.last} grabs the power stage bonus",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.009",
+      "t": "{driver.last} saves the best for last at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.010",
+      "t": "No holding back! {driver.last} and {codriver.last} storm the final stage",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.011",
+      "t": "Maximum attack, maximum points: {driver.last} owns the power stage",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.012",
+      "t": "{driver.last} beats {rival.last} by {gap} on a knife-edge power stage",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.013",
+      "t": "Final-stage shootout at {venue.short} goes the way of {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.014",
+      "t": "{driver.last} risks it all on the power stage and it pays off",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.015",
+      "t": "Inches from the trees, seconds from glory: {driver.last} takes the power stage",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.016",
+      "t": "Power stage thriller: {driver.last} snatches the bonus from {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.017",
+      "t": "{rival.last} plays it safe and pays for it as {driver.last} takes the bonus",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.018",
+      "t": "Rivals tiptoe through the final stage; {driver.last} does not",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.019",
+      "t": "Too cautious by half: {driver.last} cashes in on a timid power stage field",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.020",
+      "t": "{driver.last} the only one willing to commit on the {venue.short} power stage",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.021",
+      "t": "{driver.last} remembers the power stage exists, collects five points",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.022",
+      "t": "Last stage, best stage: {driver.last} keeps the good bit for the end",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.023",
+      "t": "{driver.last} turns the final few kilometres into a points shop",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.024",
+      "t": "{codriver.last} reads the notes, {driver.last} ignores the brakes, bonus follows",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.025",
+      "t": "Could the {venue.short} power stage points prove decisive for {driver.last}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.026",
+      "t": "Power stage bonus keeps {driver.last} in the title conversation",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.027",
+      "t": "Is {driver.last} the quickest crew in the {league.short} when it really counts?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.h.028",
+      "t": "{driver.last} power stage win: a sign of things to come?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rally_power_stage.l.001",
+      "t": "{driver.name} and co-driver {codriver.name} won the power stage at {venue.short}, collecting the maximum five bonus points on the final test of the rally.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.002",
+      "t": "{driver.name} set the fastest time on the closing power stage at {venue.short}, beating {rival.name} by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.003",
+      "t": "The power stage at {venue.short} went to the {team.name} crew of {driver.name} and {codriver.name}, who topped the timesheet on the rally's final run.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.004",
+      "t": "{driver.name} picked up five extra points for {team.name} by winning the power stage in round {round} of the {league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.005",
+      "t": "With the overall result largely settled, {driver.name} went for the bonus on the final stage at {venue.short} and came away with the fastest time.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.006",
+      "t": "{driver.name} closed out the rally at {venue.short} by winning the power stage, {gap} up on {rival.name}.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.007",
+      "t": "{driver.name} edged the power stage at {venue.short}, the bonus points adding a useful sum to the crew's weekend total.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.008",
+      "t": "On a stage run among the crews still in the rally, {driver.name} was quickest of all at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.009",
+      "t": "{driver.name} unleashed a spectacular final run at {venue.short}, taking the power stage by {gap} with {codriver.name} calling the notes at full tilt.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.010",
+      "t": "Everything went right for {driver.name} on the power stage at {venue.short}: the lines, the jumps and the timing beam at the finish.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.011",
+      "t": "{driver.name} came alive on the last stage of the rally at {venue.short}, smashing the target time and grabbing the full bonus.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.012",
+      "t": "{driver.name} and {codriver.name} threw caution aside on the {venue.short} power stage and were rewarded with the fastest time of the weekend's final test.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.013",
+      "t": "Just {gap} separated {driver.name} from {rival.name} at the end of the {venue.short} power stage, with the bonus going the way of the {team.short} crew.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.014",
+      "t": "{driver.name} clipped a bank, kept it pointing the right way and still beat everyone through the power stage at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.015",
+      "t": "{rival.name} held the target time until the very last car, but {driver.name} came through the finish {gap} faster to win the power stage at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.016",
+      "t": "A final split that flashed green told the story: {driver.name} had snatched the power stage at {venue.short} from {rival.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.017",
+      "t": "{driver.name} won the power stage at {venue.short}, but the bigger story was how little appetite the rest of the field showed for chasing the bonus.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.018",
+      "t": "Several crews backed off on the final stage at {venue.short}, a choice that handed {driver.name} five points for the taking.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.019",
+      "t": "{rival.name} cruised through the power stage at {venue.short} protecting a result, and {driver.name} made {rival.last} pay for it.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.020",
+      "t": "{driver.name} won the power stage at {venue.short}, proving once again that the last few kilometres of a rally can be worth a surprising amount.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.021",
+      "t": "The rally at {venue.short} was long; the power stage was short; {driver.name} was quick at the short bit.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.022",
+      "t": "{driver.name} took the power stage at {venue.short}, apparently working on the theory that a rally is not over until the last timing beam says so.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.023",
+      "t": "{driver.name} won the power stage at {venue.short}, and those bonus points may yet look very important by the end of the season.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.024",
+      "t": "Is {driver.name} building momentum? A power stage win at {venue.short} suggests the {team.short} crew has found something.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.025",
+      "t": "Bonus points can decide championships, and {driver.name} banked the maximum on the power stage at {venue.short}.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.l.026",
+      "t": "{driver.name} left the {venue.name} with the power stage bonus and a question for the rest of the {league.short} field: who can match that pace?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rally_power_stage.d.001",
+      "t": "Only crews still running at the end of the rally were eligible for power stage points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.002",
+      "t": "{codriver.last} delivered the notes flawlessly through the fastest section of the stage.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.003",
+      "t": "The bonus lifts {driver.last} to {driver.pos.ord} in the drivers' standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.004",
+      "t": "The final stage ran over {venue.surface.lower} roads that had been badly cut up by the earlier passes.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.005",
+      "t": "{driver.last} admitted afterwards that {driver.he} had taken more risk than planned in the closing kilometres.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.006",
+      "t": "{rival.last} was the closest challenger on the stage, {gap} adrift at the finish.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.007",
+      "t": "Power stage points go to the five fastest crews, from five down to one.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.008",
+      "t": "The crew switched to a softer tyre for the final loop, a gamble that paid off on the power stage.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.009",
+      "t": "{driver.last} now has {driver.points} points to {driver.his} name this season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative"
+      ],
+      "needs": [
+        "driver.points"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.010",
+      "t": "Spectators lining the final hairpin saw {driver.last} carry far more speed than any other crew.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.011",
+      "t": "Earlier in the rally, {driver.last} had struggled for rhythm, which made the final-stage turnaround all the more striking.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.012",
+      "t": "With {rounds.left} rounds remaining, every bonus point carries extra weight in the standings.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "dramatic"
+      ],
+      "needs": [
+        "rounds.left"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.013",
+      "t": "The {team.short} engineers reported the car finished the stage without a mark on it.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_power_stage.d.014",
+      "t": "Several crews lost time on the stage to a slippery section near the start, but {driver.last} kept it tidy.",
+      "tones": [
+        "neutral",
+        "critical",
+        "hype"
+      ]
+    }
+  ],
+  "quotes": []
+}

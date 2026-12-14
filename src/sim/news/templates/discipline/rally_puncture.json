@@ -1,0 +1,340 @@
+{
+  "event": "rally_puncture",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "rally_puncture.h.001",
+      "t": "Puncture on stage {stage} costs {driver.last} time at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.002",
+      "t": "{driver.last} recovers to {finish.ord} after a stage {stage} puncture",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.003",
+      "t": "Flat tyre hits {driver.last} and {codriver.last} on the {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.004",
+      "t": "{driver.name} limps through stage {stage} on a deflated tyre",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.005",
+      "t": "Puncture drops {driver.last} from the lead at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.h.006",
+      "t": "Disaster on stage {stage}: {driver.last} [[loses the lead|surrenders the lead|sees the lead vanish]] with a puncture",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.h.007",
+      "t": "{driver.last} fights back from a puncture to snatch {finish.ord} at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.008",
+      "t": "Rim on the road, rally on the line: {driver.last} drags the car home",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.009",
+      "t": "A flat tyre, a roadside wheel change and a desperate chase for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.010",
+      "t": "A rally slips away from {driver.last} on stage {stage}",
+      "tones": [
+        "somber"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.h.011",
+      "t": "Cruel blow for {driver.last} as a puncture undoes a weekend of work",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.012",
+      "t": "{driver.last} left to wonder what might have been at {venue.short}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.013",
+      "t": "One sharp rock, one lost chance: {driver.last} pays a heavy price",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.014",
+      "t": "{driver.last} discovers the one rock on stage {stage} nobody else found",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.015",
+      "t": "{codriver.last} adds \"tyre fitter\" to the job description at {venue.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.016",
+      "t": "{driver.last} and the spare wheel enjoy more time together than planned",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_puncture.h.017",
+      "t": "Round tyres are faster, {driver.last} confirms after stage {stage}",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rally_puncture.l.001",
+      "t": "{driver.name} picked up a puncture on stage {stage} of the {venue.name} but recovered to finish {finish.ord} overall.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.002",
+      "t": "A puncture on stage {stage} cost {driver.name} and co-driver {codriver.name} valuable time at {venue.short}, though the crew still salvaged {finish.ord} place.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.003",
+      "t": "{driver.name} ran over debris on stage {stage} at {venue.short}, losing time to a deflating tyre before the service park could fix the damage.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.004",
+      "t": "{driver.name} was leading the {venue.name} until stage {stage}, when a puncture handed the advantage to {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.l.005",
+      "t": "The {team.name} crew lost the lead at {venue.short} after a puncture on stage {stage}, with {rival.name} the beneficiary.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.l.006",
+      "t": "{driver.name} lost the lead on stage {stage} at {venue.short} when a tyre let go mid-stage, sending the crew tumbling down the order in a matter of kilometres.",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.l.007",
+      "t": "With the tyre in shreds and the rim sparking on the road, {driver.name} somehow kept the {team.short} car going to the end of stage {stage}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.008",
+      "t": "{driver.name} and {codriver.name} changed a wheel by the side of the road on stage {stage}, then drove the rest of the {venue.name} like it was the last rally of their lives, finishing {finish.ord}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.009",
+      "t": "A slow puncture on stage {stage} turned into a fast one, and {driver.name} spent the remaining kilometres wrestling a car that would not turn.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.010",
+      "t": "There was little anyone could do for {driver.name} at {venue.short}, where a puncture on stage {stage} undid a rally that had been going perfectly.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.011",
+      "t": "{driver.name} had done everything right at {venue.short} until stage {stage}, where a single puncture quietly took the rally away.",
+      "tones": [
+        "somber"
+      ],
+      "when": {
+        "wasLeader": [
+          true
+        ]
+      }
+    },
+    {
+      "id": "rally_puncture.l.012",
+      "t": "A heavy-hearted {driver.name} reflected on what might have been after a stage {stage} puncture cost the {team.short} crew dearly at {venue.short}.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.013",
+      "t": "{driver.name} picked up a puncture on stage {stage} at {venue.short}, proving once again that rally tyres are round right up until they are not.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_puncture.l.014",
+      "t": "Every stage of the {venue.name} went to plan for {driver.name}, except stage {stage}, which went to plan for one very sharp stone.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rally_puncture.d.001",
+      "t": "The crew estimated the puncture cost them well over half a minute on the stage.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "somber",
+        "wry"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.002",
+      "t": "{driver.last} chose to drive on rather than stop for a wheel change, a decision that saved time but damaged the suspension.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.003",
+      "t": "Service crews worked flat out at the next regroup to replace the damaged corner.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.004",
+      "t": "The {venue.surface.lower} stages at {venue.short} are notorious for cutting tyres, and several crews suffered similar damage.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.005",
+      "t": "{codriver.last} kept the notes going throughout, despite the car being barely controllable.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.006",
+      "t": "The final margin between {driver.last} and {rival.last} was {gap}.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "somber"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.007",
+      "t": "The result leaves {driver.last} {driver.pos.ord} in the championship.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "somber",
+        "wry"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "rally_puncture.d.008",
+      "t": "The crew carried only one spare, which meant the final loop was driven with no margin for error.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "wry"
+      ]
+    }
+  ],
+  "quotes": []
+}

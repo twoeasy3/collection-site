@@ -1,0 +1,288 @@
+{
+  "event": "promotion_clinched",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "promotion_clinched.h.001",
+      "t": "{team.name} secures promotion to the {to_league.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.002",
+      "t": "Promotion confirmed for {team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.003",
+      "t": "{team.name} will compete in the {to_league.name} next season",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.004",
+      "t": "Up and out of the {from_league.short}: {team.name} earns promotion",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.005",
+      "t": "The {to_league.short} beckons for {team.name} as promotion is sealed",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.006",
+      "t": "{team.name} is going up!",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.007",
+      "t": "Promoted! {team.name} books a place in the {to_league.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.008",
+      "t": "Next stop, the {to_league.short}: {team.name} seals the step up",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.009",
+      "t": "{team.name} powers its way into the {to_league.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.010",
+      "t": "Big stage, here we come: promotion party for {team.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.011",
+      "t": "{team.name} holds its nerve to clinch promotion",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.012",
+      "t": "Promotion dream comes true for {team.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.013",
+      "t": "After a long season of pressure, {team.name} finally seals promotion",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.014",
+      "t": "{team.name} makes the cut for the {to_league.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.015",
+      "t": "{team.name} trades the {from_league.short} for an upgrade",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.016",
+      "t": "{team.name} will need a bigger budget: promotion confirmed",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.017",
+      "t": "Pack the bags, {team.name}: the {to_league.short} awaits",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.018",
+      "t": "The {to_league.short} has a new arrival, and {team.name} would like a bigger garage",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.019",
+      "t": "Academy graduates: {team.name} steps up to the {to_league.name}",
+      "tones": [
+        "hype"
+      ],
+      "tiers": [
+        4
+      ]
+    },
+    {
+      "id": "promotion_clinched.h.020",
+      "t": "{team.name} reaches the top tier: hello, {to_league.name}",
+      "tones": [
+        "hype"
+      ],
+      "tiers": [
+        2
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "promotion_clinched.l.001",
+      "t": "{team.name} has secured promotion from the {from_league.name} to the {to_league.name} {?round: after round {round}}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.002",
+      "t": "Promotion is confirmed for {team.name}, who will move up to the {to_league.name} next season.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.003",
+      "t": "{team.name} has done enough in the {from_league.name} team standings to earn a place in the {to_league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.004",
+      "t": "With {rounds.left} still to run, {team.name} can no longer be caught for a promotion place in the {from_league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.005",
+      "t": "{team.name} will step up to the {to_league.name} next season after clinching a promotion place in the {from_league.short} team standings.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.006",
+      "t": "Team principal {team.principal} will lead {team.name} into the {to_league.name} next season after promotion was confirmed.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.007",
+      "t": "{team.name} is on the way up! A promotion place in the {from_league.name} is locked in, and the {to_league.name} awaits.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.008",
+      "t": "It has been a season to remember for {team.name}, and it ends with the biggest prize: promotion to the {to_league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.009",
+      "t": "{team.principal}'s {team.name} has earned its step up. Next season the team takes on the {to_league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.010",
+      "t": "{driver.name} led the charge as {team.name} sealed promotion to the {to_league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.011",
+      "t": "Nothing came easy for {team.name}, but promotion to the {to_league.name} is finally secure.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.012",
+      "t": "Every point counted for {team.name}, and the last of them carried the team into the {to_league.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.013",
+      "t": "{team.name} has outgrown the {from_league.short}, officially. Next season, the team discovers what life is like in the {to_league.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "promotion_clinched.l.014",
+      "t": "The {from_league.short} will have to manage without {team.name} next year. The team is off to the {to_league.name}.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "promotion_clinched.d.001",
+      "t": "{team.name} moves up from the {from_league.short} to the {to_league.short} for next season."
+    },
+    {
+      "id": "promotion_clinched.d.002",
+      "t": "{team.name} sits {team.pos.ord} in the team standings on {team.points} points."
+    },
+    {
+      "id": "promotion_clinched.d.003",
+      "t": "{team.principal} now faces the task of preparing a squad for a higher level."
+    },
+    {
+      "id": "promotion_clinched.d.004",
+      "t": "Stepping up a tier brings tougher opposition and a brighter spotlight."
+    },
+    {
+      "id": "promotion_clinched.d.005",
+      "t": "{driver.last} has been central to the campaign, sitting {driver.pos.ord} in the drivers' standings."
+    },
+    {
+      "id": "promotion_clinched.d.006",
+      "t": "A seat with {team.name} will now look a lot more attractive in the transfer market."
+    },
+    {
+      "id": "promotion_clinched.d.007",
+      "t": "The {to_league.short} field will look a little different next season."
+    },
+    {
+      "id": "promotion_clinched.d.008",
+      "t": "{team.name} will want to strengthen its line-up before the market closes."
+    }
+  ],
+  "quotes": []
+}

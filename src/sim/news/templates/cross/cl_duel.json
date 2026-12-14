@@ -1,0 +1,366 @@
+{
+  "event": "cl_duel",
+  "family": "cross",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "cl_duel.h.001",
+      "t": "{driver.last} beats {rival.last} in Champions League {cross.discipline.lower} tie",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.002",
+      "t": "{driver.name} advances in the Apex Champions League",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.003",
+      "t": "Champions League: {driver.last} through at the expense of {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.004",
+      "t": "{driver.last} wins {cross.discipline.lower} duel against {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.005",
+      "t": "{rival.last} out of the Champions League as {driver.last} goes through",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.006",
+      "t": "{driver.last} storms past {rival.last} in Champions League",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.007",
+      "t": "Statement win: {driver.last} overpowers {rival.last} in {cross.discipline.lower} duel",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.008",
+      "t": "{driver.last} makes the {cross.discipline.lower} car look like {driver.his} own",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.009",
+      "t": "Unstoppable {driver.last} cruises into the next round",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.010",
+      "t": "{driver.last} rises to the occasion in Champions League tie",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_duel.h.011",
+      "t": "Nail-biter! {driver.last} edges {rival.last} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.012",
+      "t": "{driver.last} survives {rival.last} scare in {cross.discipline.lower} thriller",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.013",
+      "t": "Inches apart: {driver.last} pips {rival.last} in Champions League",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.014",
+      "t": "Heartbreak for {rival.last} as {driver.last} squeezes through",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.015",
+      "t": "Duel of the champions goes to the wire, and to {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.h.016",
+      "t": "{driver.last} handles the {cross.discipline.lower} homework better than {rival.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_duel.h.017",
+      "t": "Different car, same result: {driver.last} wins again",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_duel.h.018",
+      "t": "{rival.last} discovers {cross.discipline.lower} is harder than it looks; {driver.last} goes through",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_duel.h.019",
+      "t": "Champions League lesson for {rival.last}, courtesy of {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_duel.h.020",
+      "t": "{driver.last} into the next round after {cross.round} win over {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.h.021",
+      "t": "The {cross.round} draw said {cross.discipline.lower}; {driver.last} said yes please",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "cl_duel.l.001",
+      "t": "{driver.name} beat {rival.name} by {gap} in a {cross.discipline.lower} tie to advance in the Apex Champions League.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.l.002",
+      "t": "{driver.name} is through to the next round of the Apex Champions League after defeating {rival.name} in the {cross.discipline.lower} duel.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.l.003",
+      "t": "Raced in {cross.discipline.lower} machinery, the tie between {driver.name} and {rival.name} went the way of {driver.last}, who won by {gap}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_duel.l.004",
+      "t": "The Apex Champions League claimed another big name as {rival.name} fell to {driver.name} in a {cross.discipline.lower} duel.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.l.005",
+      "t": "{driver.name} was in a class of {driver.his} own, beating {rival.name} by {gap} in a one-sided {cross.discipline.lower} tie.",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.l.006",
+      "t": "{driver.name} brushed aside {rival.name} by {gap}, looking every inch at home in a {cross.discipline.lower} car.",
+      "tones": [
+        "hype",
+        "neutral"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.l.007",
+      "t": "Only {gap} separated them at the end, but it was {driver.name} who edged {rival.name} in a tense {cross.discipline.lower} duel.",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.l.008",
+      "t": "{driver.name} and {rival.name} could barely be split, and when they were, {driver.last} was ahead by {gap}.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.l.009",
+      "t": "The tie was decided by the narrowest of margins, {gap}, with {driver.name} advancing and {rival.name} left to rue a few tenths.",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_duel.l.010",
+      "t": "Asked to swap disciplines for the day, {driver.name} adapted rather better than {rival.name}, and won the {cross.discipline.lower} tie by {gap}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_duel.l.011",
+      "t": "The Apex Champions League is a test of adaptability, and {driver.name} passed it, beating {rival.name} in {cross.discipline.lower} trim.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_duel.l.012",
+      "t": "{driver.name} won {driver.his} Apex Champions League {cross.round} against {rival.name}, a tie raced in {cross.discipline.lower} machinery.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_duel.l.013",
+      "t": "{driver.name} ({driver.team}) knocked out {rival.name} ({rival.team}) in a {cross.discipline.lower} tie decided by {gap}.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "hype",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "cl_duel.d.001",
+      "t": "{driver.last} now waits to learn the discipline for the next round."
+    },
+    {
+      "id": "cl_duel.d.002",
+      "t": "For {rival.last}, the exit ends a season that brought {rival.him} to the Champions League in the first place."
+    },
+    {
+      "id": "cl_duel.d.003",
+      "t": "The {cross.discipline.lower} setting suited neither driver perfectly, which made the margin all the more telling."
+    },
+    {
+      "id": "cl_duel.d.004",
+      "t": "Drivers racing outside their primary discipline carry an adaptation handicap, and that showed today."
+    },
+    {
+      "id": "cl_duel.d.005",
+      "t": "The winning margin was {gap}."
+    },
+    {
+      "id": "cl_duel.d.006",
+      "t": "{rival.last} goes home; {driver.last} goes on."
+    }
+  ],
+  "quotes": []
+}

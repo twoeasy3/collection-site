@@ -1,0 +1,450 @@
+{
+  "event": "promotion_to_race",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "promotion_to_race.h.001",
+      "t": "{driver.last} promoted to race seat at [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.002",
+      "t": "[[{team.short}|{team.name}]] hand {driver.last} a race drive",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.003",
+      "t": "Reserve {driver.last} steps up at [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.004",
+      "t": "{driver.name} gets {driver.his} chance with {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.005",
+      "t": "{driver.last} moves into the [[{team.short}|{team.name}]] race line-up",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.006",
+      "t": "Big break! {driver.last} earns a race seat at [[{team.short}|{team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.007",
+      "t": "From the garage to the grid: {driver.last} steps up",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.008",
+      "t": "{driver.last}'s patience pays off with [[{team.short}|{team.name}]] promotion",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.009",
+      "t": "Time to shine for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.010",
+      "t": "{driver.last} thrown in at the deep end by [[{team.short}|{team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.011",
+      "t": "Opportunity knocks for {driver.last} after [[{team.short}|{team.name}]] shake-up",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.012",
+      "t": "Reserve no more: {driver.last} takes the wheel",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.013",
+      "t": "Now or never for {driver.last} at [[{team.short}|{team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.014",
+      "t": "{driver.last} finally gets to use the car instead of just looking at it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.015",
+      "t": "{driver.last} trades the headset for a helmet",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.016",
+      "t": "Promotion for {driver.last}, plus a seat that is actually bolted in",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.017",
+      "t": "{driver.last} leaves the pit wall for the starting grid",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.018",
+      "t": "Can {driver.last} make the most of {driver.his} [[{team.short}|{team.name}]] chance?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.019",
+      "t": "Is {driver.last} ready for a race seat?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.020",
+      "t": "{driver.last} step-up: a trial run or a long-term plan?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.h.021",
+      "t": "How long does {driver.last} have to impress [[{team.short}|{team.name}]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "promotion_to_race.l.001",
+      "t": "{driver.name} has been promoted from reserve to race driver at {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.002",
+      "t": "{team.name} have given {driver.name} a race seat in the {league.name}, following a reshuffle of the line-up.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.003",
+      "t": "After a spell on the sidelines, {driver.name} will race for {team.name} from the next round.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.004",
+      "t": "{driver.name}, {driver.age}, steps up from the reserve role to a full race seat at {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.005",
+      "t": "The {team.name} reserve, {driver.name}, will now race, the team confirmed today.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.006",
+      "t": "This is the moment {driver.name} has been waiting for: a race seat with {team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.007",
+      "t": "{team.name} have handed their reserve, {driver.name}, the keys to a race car, and the {driver.natAdj} [[racer|driver]] is ready to go.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.008",
+      "t": "With the line-up shaken up, {team.name} turn to {driver.name}, who goes from reserve to racer in a single day.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.009",
+      "t": "{driver.name} has been handed a race seat at {team.name} with little time to prepare and plenty to prove.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.010",
+      "t": "{driver.name} spent a long time watching the timing screens at {team.name}. Now {driver.he} gets to appear on them.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.011",
+      "t": "After many weekends as the best-dressed spectator in the {team.name} garage, {driver.name} finally gets to race.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.012",
+      "t": "{driver.name} has been promoted at {team.name}, but whether the seat is {driver.his} to keep remains unclear.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.l.013",
+      "t": "{team.name} have promoted {driver.name}. The next few rounds will decide if it is a trial or a turning point.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "promotion_to_race.d.001",
+      "t": "{driver.last} has served as the team's reserve.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.002",
+      "t": "Team principal {team.principal} said {driver.last} had earned the opportunity.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.003",
+      "t": "The team will look to fill the reserve seat from the free-agent pool.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.004",
+      "t": "{driver.last} has {starts} race starts to {driver.his} name so far.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.005",
+      "t": "The {driver.natAdj} [[racer|driver]] now has a run of rounds to make the seat {driver.his} own.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.006",
+      "t": "The change takes effect from the next round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "promotion_to_race.d.007",
+      "t": "The promotion does not change the length of {driver.his} contract.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

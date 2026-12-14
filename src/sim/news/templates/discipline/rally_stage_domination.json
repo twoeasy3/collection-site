@@ -1,0 +1,303 @@
+{
+  "event": "rally_stage_domination",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "rally_stage_domination.h.001",
+      "t": "{driver.last} wins {stages.won} of {venue.stages} stages at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.002",
+      "t": "Stage-win haul for {driver.last} and {codriver.last} on the {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.003",
+      "t": "{driver.name} sets the pace on stage after stage in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.004",
+      "t": "{team.short} crew tops the stage-win count at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.005",
+      "t": "{driver.last} [[sweeps|rules|owns]] the stages at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.006",
+      "t": "{stages.won} fastest times! {driver.last} is in a league of {driver.his} own",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.007",
+      "t": "Untouchable on {venue.surface.lower}: {driver.last} runs riot at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.008",
+      "t": "Fastest again, and again, and again: {driver.last} on fire at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.009",
+      "t": "{driver.last} and {codriver.last} turn the {venue.name} into a masterclass",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.010",
+      "t": "{driver.last} wins {stages.won} stages, but {rival.last} never lets go",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.011",
+      "t": "Stage-by-stage war at {venue.short}, and {driver.last} wins most of the battles",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.012",
+      "t": "{driver.last} hammers in {stages.won} stage wins as the gap swings back and forth",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.013",
+      "t": "Fastest when it hurts most: {driver.last} grinds out stage after stage",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.014",
+      "t": "The rest of the field has no reply to {driver.last} at {venue.short}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.015",
+      "t": "{stages.won} stage wins for {driver.last} expose the field's lack of pace",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.016",
+      "t": "Where were the rivals? {driver.last} unchallenged through the {venue.short} stages",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.h.017",
+      "t": "{driver.last} rampant as the opposition stumbles on the {venue.surface.lower}",
+      "tones": [
+        "critical"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rally_stage_domination.l.001",
+      "t": "{driver.name} and co-driver {codriver.name} won {stages.won} of the {venue.stages} stages on the {venue.name}, comfortably the most of any crew.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.002",
+      "t": "{driver.name} topped the timesheets on {stages.won} stages in round {round} of the {league.name}, setting a rhythm few could follow.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.003",
+      "t": "Few crews have controlled a rally as completely as {driver.name} did at {venue.short}, winning {stages.won} stages along the way.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.004",
+      "t": "The {team.name} crew of {driver.name} and {codriver.name} collected {stages.won} stage wins at {venue.short}, setting the benchmark on almost every loop.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.005",
+      "t": "{driver.name} claimed the fastest time on {stages.won} stages of the {venue.name}, a tally that tells its own story about the crew's pace on {venue.surface.lower}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.006",
+      "t": "{driver.name} was on another level at {venue.short}, winning {stages.won} of {venue.stages} stages with {codriver.name} calling a flawless set of notes.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.007",
+      "t": "The timing screens at {venue.short} kept showing the same name at the top: {driver.name}, who reeled off {stages.won} stage wins.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.008",
+      "t": "Stage after stage fell to {driver.name} at {venue.short}, where the {team.short} car looked perfectly suited to the {venue.surface.lower}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.009",
+      "t": "{driver.name} won {stages.won} stages at {venue.short}, but {rival.name} kept answering back, and the fight for fastest times lasted right to the end.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.010",
+      "t": "Every time {rival.name} looked to have found an edge, {driver.name} struck back, finishing the {venue.name} with {stages.won} stage wins.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.011",
+      "t": "A spin on the second loop could have ended it, yet {driver.name} recovered to win {stages.won} stages at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.012",
+      "t": "{driver.name} won {stages.won} stages at {venue.short} without ever looking stretched, an indictment of a field that rarely pushed {driver.him}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.013",
+      "t": "The rest of the {league.short} field had no answer at {venue.short}, where {driver.name} won {stages.won} stages and made the others look pedestrian.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.l.014",
+      "t": "If anyone was going to challenge {driver.name} at {venue.short}, they forgot to tell the timing beams: {stages.won} stage wins speak for themselves.",
+      "tones": [
+        "critical"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rally_stage_domination.d.001",
+      "t": "{driver.last} won {stages.won} of the {venue.stages} stages, leaving precious little for anyone else to share.",
+      "tones": [
+        "neutral",
+        "hype",
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.002",
+      "t": "The {team.short} car was especially quick through the long, fast sections, where it gained several seconds per stage.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.003",
+      "t": "{codriver.last} was praised for a calm set of notes on the rally's most technical stages.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.004",
+      "t": "{rival.last} was the only other driver to string together more than a couple of fastest times.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.005",
+      "t": "Road position counts on {venue.surface.lower}, and the crew made the most of a favourable start slot.",
+      "tones": [
+        "neutral",
+        "critical"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.006",
+      "t": "The result takes {driver.last} to {driver.pos.ord} in the drivers' standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.007",
+      "t": "Tyre choice was a talking point all weekend, and {driver.last} got every call right.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "rally_stage_domination.d.008",
+      "t": "By the final loop, the only question was how much of a cushion the crew wanted to keep.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    }
+  ],
+  "quotes": []
+}
