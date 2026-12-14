@@ -447,7 +447,7 @@
     },
     {
       "id": "signing.l.002",
-      "t": "{to_team.name} have confirmed the arrival of {driver.name} from {from_team.name}, with the {driver.natAdj} committing to a {years}-year deal.",
+      "t": "{to_team.name} have confirmed the arrival of {driver.name} from {from_team.name}, with the {driver.natAdj} [[racer|driver]] committing to a {years}-year deal.",
       "tones": [
         "neutral"
       ],
@@ -487,7 +487,7 @@
     },
     {
       "id": "signing.l.006",
-      "t": "{to_team.name} completed the signing of {driver.name} today, adding the {driver.natAdj} to their {league.short} line-up.",
+      "t": "{to_team.name} completed the signing of {driver.name} today, adding the {driver.natAdj} [[racer|driver]] to their {league.short} line-up.",
       "tones": [
         "neutral"
       ],
@@ -557,7 +557,7 @@
     },
     {
       "id": "signing.l.013",
-      "t": "{to_team.name} have signed {driver.name} as co-driver, putting the {driver.natAdj} in charge of the pace notes for the {league.short} season.",
+      "t": "{to_team.name} have signed {driver.name} as co-driver, putting the {driver.natAdj} [[racer|driver]] in charge of the pace notes for the {league.short} season.",
       "tones": [
         "neutral"
       ],
@@ -924,7 +924,7 @@
     },
     {
       "id": "signing.d.009",
-      "t": "The {driver.natAdj} brings {starts} career starts to the team.",
+      "t": "The {driver.natAdj} [[racer|driver]] brings {starts} career starts to the team.",
       "tones": [
         "neutral",
         "hype",

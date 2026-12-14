@@ -317,7 +317,7 @@
     },
     {
       "id": "release.l.011",
-      "t": "{team.name} have run out of patience with {driver.name}, releasing the {driver.natAdj} after a campaign that fell short.",
+      "t": "{team.name} have run out of patience with {driver.name}, releasing the {driver.natAdj} [[racer|driver]] after a campaign that fell short.",
       "tones": [
         "critical"
       ],

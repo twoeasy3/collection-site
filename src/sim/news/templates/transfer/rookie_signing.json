@@ -609,7 +609,7 @@
     },
     {
       "id": "rookie_signing.d.006",
-      "t": "The {driver.natAdj} is expected to race from the first round of the new season.",
+      "t": "The {driver.natAdj} [[racer|driver]] is expected to race from the first round of the new season.",
       "tones": [
         "neutral",
         "hype",

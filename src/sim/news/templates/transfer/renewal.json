@@ -377,7 +377,7 @@
     },
     {
       "id": "renewal.l.007",
-      "t": "{team.name} confirmed today that {driver.name} has signed an extension, keeping the {driver.natAdj} at the team.",
+      "t": "{team.name} confirmed today that {driver.name} has signed an extension, keeping the {driver.natAdj} [[racer|driver]] at the team.",
       "tones": [
         "neutral"
       ],

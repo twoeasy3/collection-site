@@ -277,7 +277,7 @@
     },
     {
       "id": "promotion_to_race.l.007",
-      "t": "{team.name} have handed their reserve, {driver.name}, the keys to a race car, and the {driver.natAdj} is ready to go.",
+      "t": "{team.name} have handed their reserve, {driver.name}, the keys to a race car, and the {driver.natAdj} [[racer|driver]] is ready to go.",
       "tones": [
         "hype"
       ],
@@ -405,7 +405,7 @@
     },
     {
       "id": "promotion_to_race.d.005",
-      "t": "The {driver.natAdj} now has a run of rounds to make the seat {driver.his} own.",
+      "t": "The {driver.natAdj} [[racer|driver]] now has a run of rounds to make the seat {driver.his} own.",
       "tones": [
         "neutral",
         "hype",

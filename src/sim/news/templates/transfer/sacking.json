@@ -257,7 +257,7 @@
     },
     {
       "id": "sacking.l.004",
-      "t": "The pressure on {driver.name} had been building for weeks. Today {team.name} acted, dismissing the {driver.natAdj}.",
+      "t": "The pressure on {driver.name} had been building for weeks. Today {team.name} acted, dismissing the {driver.natAdj} driver.",
       "tones": [
         "critical"
       ],

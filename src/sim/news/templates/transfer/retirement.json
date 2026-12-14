@@ -247,7 +247,7 @@
     },
     {
       "id": "retirement.l.004",
-      "t": "{driver.name} will not race again. The {driver.natAdj} confirmed {driver.his} retirement today.",
+      "t": "{driver.name} will not race again. The {driver.natAdj} [[racer|driver]] confirmed {driver.his} retirement today.",
       "tones": [
         "somber"
       ],

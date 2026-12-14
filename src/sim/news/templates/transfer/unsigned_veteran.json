@@ -247,7 +247,7 @@
     },
     {
       "id": "unsigned_veteran.l.004",
-      "t": "{driver.name} remains a free agent, with no team yet willing to offer the {driver.natAdj} a contract.",
+      "t": "{driver.name} remains a free agent, with no team yet willing to offer the {driver.natAdj} [[racer|driver]] a contract.",
       "tones": [
         "neutral"
       ],
