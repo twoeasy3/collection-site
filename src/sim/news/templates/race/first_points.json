@@ -1,0 +1,527 @@
+{
+  "event": "first_points",
+  "family": "race",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "first_points.h.001",
+      "t": "First {league.short} points for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.002",
+      "t": "{driver.last} opens {driver.his} account at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.003",
+      "t": "{team.name} driver {driver.last} scores for the first time",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.004",
+      "t": "Points at last for {driver.last} in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.005",
+      "t": "Off the mark! {driver.last} [[bags|grabs|claims]] first points",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.006",
+      "t": "{driver.last} is a points scorer! Big day at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.007",
+      "t": "Breakthrough for {driver.last}: first points in the bag",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.008",
+      "t": "Points on the board for {driver.last} at last!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.009",
+      "t": "{driver.last} fights to the end for a first points finish",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.010",
+      "t": "Last-gasp effort earns {driver.last} first points at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.011",
+      "t": "{driver.last} holds on through a tense finish to score",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.012",
+      "t": "A long wait ends at the {venue.name} as {driver.last} scores",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.013",
+      "t": "{driver.last} scores points, learns the standings go further than expected",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.014",
+      "t": "The points column for {driver.last} no longer reads zero",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.015",
+      "t": "{driver.last} scores at the {venue.name}; somebody update the spreadsheet",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.016",
+      "t": "Points for {driver.last}; {team.name} remember where they kept the confetti",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.017",
+      "t": "A small reward for a lot of work: {driver.last} scores",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.018",
+      "t": "First points for {driver.last}, and a quiet sense of relief",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.019",
+      "t": "{driver.last}'s patience pays off with a first points finish",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.020",
+      "t": "Hard-won points for {driver.last} at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.021",
+      "t": "First points for {driver.last}, and about time too",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.022",
+      "t": "{driver.last} finally scores after a slow start to life in the {league.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.023",
+      "t": "Points at last, but {driver.last} still has plenty to prove",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.024",
+      "t": "{driver.last} breaks the duck; {team.name} will want more, and soon",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.025",
+      "t": "First points for {driver.last}: the start of a climb?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.026",
+      "t": "Can {driver.last} kick on after scoring at the {venue.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.027",
+      "t": "Is {driver.last}'s first points finish a sign that {team.name} have turned a corner?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.028",
+      "t": "Points on the board: does {driver.last} now have a future at {team.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.029",
+      "t": "First Grand Prix points for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "first_points.h.030",
+      "t": "{driver.last} and crew score first points after {venue.hours} hours at {venue.circuit}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "first_points.h.031",
+      "t": "{driver.last} and {codriver.last} reach the rally points for the first time",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "first_points.h.032",
+      "t": "First touring car points for {driver.last} after a bruising race",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "first_points.h.033",
+      "t": "{driver.last} wins enough battles for first drift points",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "first_points.l.001",
+      "t": "{driver.name} ({team.name}) scored {driver.his} first {league.short} points in round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "first_points.l.002",
+      "t": "On {driver.his} {starts.ord} start, {driver.name} is off the mark, finishing in the points at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "first_points.l.003",
+      "t": "Round {round} at the {venue.name} brought a milestone for {driver.name}: a first points finish.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "first_points.l.004",
+      "t": "{driver.name} picked up first championship points for {team.name} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "first_points.l.005",
+      "t": "At last! {driver.name} scored at the {venue.name}, and {team.name} celebrated like it was a win.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "first_points.l.006",
+      "t": "{driver.name} has points on the board after a spirited drive at the {venue.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "first_points.l.007",
+      "t": "Holding off a late challenge, {driver.name} crossed the line inside the points at the {venue.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "first_points.l.008",
+      "t": "It came down to the last moments, but {driver.name} hung on to score {driver.his} first points in round {round}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "first_points.l.009",
+      "t": "{driver.name} scored at the {venue.name}, meaning {team.name} can finally stop explaining the zero.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "first_points.l.010",
+      "t": "The {league.short} standings have a new entry with a number other than zero next to it: {driver.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "first_points.l.011",
+      "t": "{driver.name} scored first points at the {venue.name}, a modest result that meant a great deal to {driver.him}.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "first_points.l.012",
+      "t": "There was no fanfare, but {driver.name}'s first points at the {venue.name} were the product of long, patient work.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "first_points.l.013",
+      "t": "{driver.name} won enough battles in the bracket at the {venue.name} to earn first championship points.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "first_points.d.001",
+      "t": "Points scored on the day: {points}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.002",
+      "t": "{driver.last} now sits {driver.pos.ord} in the standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.003",
+      "t": "{driver.last} broke the duck on {driver.his} {starts.ord} start.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.004",
+      "t": "{driver.name} is {driver.age} and races for {team.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.005",
+      "t": "Teammate {teammate.name} finished elsewhere in the order.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.006",
+      "t": "Team principal {team.principal} was quick to praise the result.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "first_points.d.007",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

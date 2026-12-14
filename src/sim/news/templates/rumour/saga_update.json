@@ -1,0 +1,466 @@
+{
+  "event": "saga_update",
+  "family": "rumour",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "saga_update.h.001",
+      "t": "{driver.last} saga: {to_team.short} said to be preparing a fresh offer",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.002",
+      "t": "Latest on {driver.last}: talks with {to_team.short} reportedly continue",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.003",
+      "t": "Is the {driver.last} saga nearing an end? Sources are split",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.004",
+      "t": "{to_team.name} not giving up on {driver.last}, insiders suggest",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.005",
+      "t": "New twist rumoured in {driver.last} transfer saga",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.006",
+      "t": "{to_team.short} return to the table for {driver.last}, according to reports",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.007",
+      "t": "Second thoughts? {driver.last} said to be reconsidering {to_team.short}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.h.008",
+      "t": "Day whatever of the {driver.last} saga: still no ending",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.h.009",
+      "t": "{to_team.short} try again for {driver.last}. And again",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.h.010",
+      "t": "The {driver.last} saga now has more episodes than some seasons have rounds",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.h.011",
+      "t": "Persistence, thy name is {to_team.name}: another {driver.last} bid",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.h.012",
+      "t": "{driver.last} saga rolls on, to the delight of rumour columnists everywhere",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.h.013",
+      "t": "{driver.last} saga: {to_team.name} make improved offer",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.014",
+      "t": "{to_team.name} raise bid for {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.015",
+      "t": "Talks continue between {to_team.short} and {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.016",
+      "t": "{driver.last} saga: {to_team.short} offer now {fee}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.017",
+      "t": "Update: {to_team.short} still chasing {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.018",
+      "t": "No resolution yet in {driver.last} saga",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.h.019",
+      "t": "{driver.last} saga takes another turn",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.h.020",
+      "t": "Tug of war: {from_team.short} and {to_team.short} battle over {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.h.021",
+      "t": "{to_team.name} up the stakes in {driver.last} chase",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.h.022",
+      "t": "Showdown looms in {driver.last} saga",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.h.023",
+      "t": "{from_team.short} dig in as {to_team.short} come back for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.h.024",
+      "t": "{driver.last} saga drags on with no end in sight",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.h.025",
+      "t": "Enough is enough? {driver.last} saga tests everyone's patience",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.h.026",
+      "t": "{to_team.short} keep raising the price for {driver.last}. Is anyone counting?",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.h.027",
+      "t": "Uncertainty over {driver.last} starts to hurt {from_team.short}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.h.028",
+      "t": "{to_team.name} refuse to quit on {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_update.h.029",
+      "t": "All in: {to_team.short} raise their offer for {driver.last} again",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_update.h.030",
+      "t": "The chase is on! {to_team.short} back with a bigger {driver.last} bid",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_update.h.031",
+      "t": "Bigger, bolder bid from {to_team.short} in {driver.last} pursuit",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "saga_update.l.001",
+      "t": "{to_team.name} have returned with an improved offer for {driver.name}, the latest chapter in a saga that has run through the window.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.002",
+      "t": "The pursuit of {driver.name} by {to_team.name} continues, with a revised bid now on the table.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.003",
+      "t": "{to_team.name} have raised their offer for {driver.name}, after an earlier approach was turned down.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.004",
+      "t": "There is still no agreement between {to_team.name} and {driver.name}, but the two sides remain in contact.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.l.005",
+      "t": "The {driver.name} saga moved on again today, as {to_team.name} lodged a fresh bid worth a reported {fee}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.006",
+      "t": "{from_team.name} are holding firm on {driver.name}, while {to_team.name} have yet to walk away.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.l.007",
+      "t": "Sources suggest {to_team.name} are close to tabling their final offer for {driver.name}, and that this one will be hard to turn down.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.l.008",
+      "t": "Insiders indicate the {driver.name} saga is approaching a decisive moment, with {to_team.name} said to be losing patience.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.l.009",
+      "t": "Paddock chatter suggests {driver.name} is warming to a move to {to_team.name}, though nothing has been signed.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "saga_update.l.010",
+      "t": "It is understood that {to_team.name} have improved their terms for {driver.name}, and that {from_team.name} are weighing their response.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.011",
+      "t": "If the latest reports are right, {to_team.name} have come back for {driver.name} with a bigger offer and a shorter temper.",
+      "tones": [
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.l.012",
+      "t": "The {driver.name} saga continues, and the paddock has started placing bets on which ends first: the saga or the window.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.l.013",
+      "t": "{to_team.name} have bid for {driver.name} again. The definition of persistence is being rewritten in real time.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.l.014",
+      "t": "Fresh paperwork, familiar names: {to_team.name} are back with another offer for {driver.name}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.l.015",
+      "t": "The tug of war over {driver.name} intensified today, as {to_team.name} came back with a bigger bid.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.l.016",
+      "t": "{from_team.name} and {to_team.name} are locked in a standoff over {driver.name}, and neither side appears ready to blink.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.017",
+      "t": "Every day of this window seems to bring a new twist in the {driver.name} saga, and today was no exception.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "saga_update.l.018",
+      "t": "The {driver.name} saga is starting to wear thin. {to_team.name} have raised their offer again, and still there is no decision.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.l.019",
+      "t": "Questions are being asked about how long {from_team.name} can live with the uncertainty around {driver.name}.",
+      "tones": [
+        "critical",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.020",
+      "t": "{to_team.name} have now bid repeatedly for {driver.name}, and some in the paddock wonder whether the price still makes sense.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "saga_update.l.021",
+      "t": "{to_team.name} are not taking no for an answer: a fresh and bigger offer for {driver.name} has arrived.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "saga_update.l.022",
+      "t": "The race for {driver.name} is heating up, with {to_team.name} pushing harder than ever.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.023",
+      "t": "Another day, another development: {to_team.name} have renewed their attempt to sign {driver.name}.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "saga_update.l.024",
+      "t": "Negotiations over the future of {driver.name} rolled on, with {to_team.name} still pressing for a deal.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "saga_update.l.025",
+      "t": "The saga surrounding {driver.name} remains unresolved, with {to_team.name} still pressing and {from_team.name} still resisting.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "saga_update.d.001",
+      "t": "The revised offer is understood to be worth {fee}."
+    },
+    {
+      "id": "saga_update.d.002",
+      "t": "Salary terms have reportedly risen to {salary}."
+    },
+    {
+      "id": "saga_update.d.003",
+      "t": "Teams can come back with improved terms up to three times, so the clock is ticking."
+    },
+    {
+      "id": "saga_update.d.004",
+      "t": "{from_team.short} are thought to value {driver.last} well above the current offer."
+    },
+    {
+      "id": "saga_update.d.005",
+      "t": "{driver.last} is said to be keeping {driver.his} options open."
+    },
+    {
+      "id": "saga_update.d.006",
+      "t": "The saga has run since early in the window."
+    },
+    {
+      "id": "saga_update.d.007",
+      "t": "A decision is expected in the next market round."
+    },
+    {
+      "id": "saga_update.d.008",
+      "t": "{driver.last}, {driver.age}, would be one of the biggest signings of the window if it happens."
+    },
+    {
+      "id": "saga_update.d.009",
+      "t": "Other teams are reportedly watching closely in case the deal collapses."
+    },
+    {
+      "id": "saga_update.d.010",
+      "t": "Neither team would comment on the talks."
+    },
+    {
+      "id": "saga_update.d.011",
+      "t": "The deal on the table is a {years}-year contract."
+    },
+    {
+      "id": "saga_update.d.012",
+      "t": "Deadline day is approaching, and with it the end of any room for manoeuvre."
+    },
+    {
+      "id": "saga_update.d.013",
+      "t": "For {to_team.short}, the question is how much is too much."
+    }
+  ],
+  "quotes": []
+}

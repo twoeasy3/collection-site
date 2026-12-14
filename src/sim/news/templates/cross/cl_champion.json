@@ -1,0 +1,251 @@
+{
+  "event": "cl_champion",
+  "family": "cross",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "cl_champion.h.001",
+      "t": "{driver.name} conquers the Apex Champions League",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.h.002",
+      "t": "Champion of champions: {driver.last} wins the Apex Champions League",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.h.003",
+      "t": "{driver.last} beats {rival.last} to claim Champions League glory",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.h.004",
+      "t": "Master of every discipline? {driver.last} lifts the Champions League crown",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.h.005",
+      "t": "{driver.last} is the best of the best",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.h.006",
+      "t": "{driver.name} wins the Apex Champions League",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.h.007",
+      "t": "Champions League final: {driver.last} beats {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.h.008",
+      "t": "{driver.last} takes Champions League title in {cross.discipline.lower} final",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.h.009",
+      "t": "{driver.last} crowned Apex Champions League winner for {year}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.h.010",
+      "t": "{driver.last} wins Champions League final by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_champion.h.011",
+      "t": "Final to remember: {driver.last} edges {rival.last} for the crown",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_champion.h.012",
+      "t": "{rival.last} denied at the last as {driver.last} wins the Champions League",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_champion.h.013",
+      "t": "Glory for {driver.last}, heartbreak for {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_champion.h.014",
+      "t": "{driver.last} wins the event where nobody gets to drive their own car",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_champion.h.015",
+      "t": "Different car, different rules, same winner: {driver.last} takes the Champions League",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_champion.h.016",
+      "t": "{driver.last} adds a {cross.discipline.lower} trophy to the cabinet, which may need rearranging",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_champion.h.017",
+      "t": "Champions League goes to {driver.last}, who apparently drives anything",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "cl_champion.l.001",
+      "t": "{driver.name} is the Apex Champions League winner, beating {rival.name} by {gap} in a final raced in {cross.discipline.lower} machinery.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.l.002",
+      "t": "Three days, three ties and three wins: {driver.name} has conquered the Apex Champions League, seeing off {rival.name} in the final.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.l.003",
+      "t": "{driver.name} has proved {driver.himself} the most complete driver in the universe, beating {rival.name} to win the Apex Champions League.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_champion.l.004",
+      "t": "{driver.name} ({driver.team}) won the Apex Champions League final, defeating {rival.name} in a {cross.discipline.lower} duel decided by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.l.005",
+      "t": "The Apex Champions League title belongs to {driver.name}, who beat {rival.name} in the final.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.l.006",
+      "t": "Only {gap} separated them after a tense {cross.discipline.lower} final, but it was {driver.name} who took the Apex Champions League from {rival.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "cl_champion.l.007",
+      "t": "{rival.name} came within touching distance of the title, but {driver.name} held on to win the Apex Champions League.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.l.008",
+      "t": "The Apex Champions League exists to take drivers out of their comfort zones. {driver.name} seems not to have one, and has won it.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_champion.l.009",
+      "t": "Handed a {cross.discipline.lower} car for the final, {driver.name} beat {rival.name} by {gap} and took the Apex Champions League home.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_champion.l.010",
+      "t": "{driver.name} is the {cross.edition} Apex Champions League winner after beating {rival.name} in the final.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "cl_champion.d.001",
+      "t": "The final was raced in {cross.discipline.lower} trim, drawn ahead of the event."
+    },
+    {
+      "id": "cl_champion.d.002",
+      "t": "{driver.last} gives {driver.nat} a Champions League winner in an event that rewards adaptability above all."
+    },
+    {
+      "id": "cl_champion.d.003",
+      "t": "{rival.last} can take some consolation from a run to the final."
+    },
+    {
+      "id": "cl_champion.d.004",
+      "t": "{driver.last} won three ties on the way to the title."
+    },
+    {
+      "id": "cl_champion.d.005",
+      "t": "The winning margin in the final was {gap}."
+    }
+  ],
+  "quotes": []
+}

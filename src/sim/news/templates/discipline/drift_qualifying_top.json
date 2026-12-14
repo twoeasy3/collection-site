@@ -1,0 +1,790 @@
+{
+  "event": "drift_qualifying_top",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "drift_qualifying_top.h.001",
+      "t": "{driver.last} tops qualifying at {venue.short} with a score of {score}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.002",
+      "t": "{driver.last} takes the top seed at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.003",
+      "t": "A score of {score} puts {driver.last} first in {venue.short} qualifying",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.004",
+      "t": "{driver.last} leads solo qualifying ahead of {rival.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.005",
+      "t": "{driver.last} [[lights up|owns]] qualifying with a score of {score}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.006",
+      "t": "Top seed for {driver.last} as a {venue.short} special sets the standard",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.007",
+      "t": "Line, angle, style: {driver.last} [[nails|aces]] all three to top qualifying",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.008",
+      "t": "{driver.last} [[sets the pace|sets the bar]] with a smoking qualifying run",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.009",
+      "t": "{driver.last} pips {rival.last} to the top qualifying spot by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.010",
+      "t": "{driver.last} holds {driver.his} nerve to top qualifying at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.011",
+      "t": "Tense solo runs end with {driver.last} on top at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.012",
+      "t": "{driver.last} and {rival.last} split by {gap} at the top of qualifying",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.013",
+      "t": "Rivals fall short as {driver.last} tops qualifying",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.014",
+      "t": "Scrappy qualifying at {venue.short} ends with {driver.last} on top",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.015",
+      "t": "Big names misfire and {driver.last} takes the top seed",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.016",
+      "t": "{rival.last} left to rue a [[loose|ragged]] run as {driver.last} tops qualifying",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.017",
+      "t": "{driver.last} tops qualifying, collects three points, keeps a straight face",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.018",
+      "t": "Judges like what they see from {driver.last}; so does the scoreboard",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.019",
+      "t": "{driver.last} qualifies first, earns the honour of facing the bottom seed",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.020",
+      "t": "{driver.last} sets the top score; everyone else sets about catching up",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.021",
+      "t": "A [[subdued|low-key]] {driver.last} takes the top seed at {venue.short}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.022",
+      "t": "No celebration from {driver.last} after topping qualifying",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.023",
+      "t": "{driver.last} tops qualifying and talks only about the work still to do",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.024",
+      "t": "Top seed for {driver.last}, but the battles are what count",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.025",
+      "t": "Top seed {driver.last}: can {driver.he} convert it?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.026",
+      "t": "Does a score of {score} make {driver.last} the favourite at {venue.short}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.027",
+      "t": "{driver.last} tops qualifying. Is a breakthrough weekend coming?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.h.028",
+      "t": "Will the top seed hold up for {driver.last} at {venue.short}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "drift_qualifying_top.l.001",
+      "t": "{driver.name} topped solo qualifying at the {venue.name} with a score of {score}, earning the top seed for the {league.name} bracket.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.002",
+      "t": "With a best run of {score}, {driver.name} ({team.name}) qualified first at the {venue.name}, {gap} clear of {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.003",
+      "t": "{driver.name} will start the bracket at the {venue.name} as the top seed after a qualifying score of {score}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.004",
+      "t": "Qualifying for round {round} of the {league.name} went to {driver.name}, whose best run scored {score}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.005",
+      "t": "{rival.name} came closest, but nobody matched the {score} posted by {driver.name} in qualifying at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.006",
+      "t": "{driver.name} put together the cleanest combination of line, angle and style in qualifying at the {venue.name}, scoring {score} to take the top seed.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.007",
+      "t": "{driver.name} took the top qualifying spot at the {venue.name} with a score of {score}, a tidy, controlled run that kept {driver.him} clear of the walls and the trouble.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.008",
+      "t": "{driver.name} was simply on another level in qualifying at the {venue.name}, hitting every clipping point, holding huge angle and scoring {score}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.009",
+      "t": "Full commitment from initiation to the last zone: {driver.name} topped qualifying at the {venue.name} with {score} and sent a message to the whole {league.short} field.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.010",
+      "t": "The smoke had barely cleared when the score of {score} went up for {driver.name}, and nobody at the {venue.name} came close to it after that.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.011",
+      "t": "{driver.name} and {rival.name} traded the top spot through qualifying at the {venue.name} before {driver.last} settled it, {gap} ahead.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.012",
+      "t": "With the top seed on the line, {driver.name} kept it inches from the outer wall and scored {score}, enough to edge {rival.name} at the {venue.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.013",
+      "t": "Qualifying at the {venue.name} came down to the final few runs, and {driver.name} produced {driver.his} best when it mattered, scoring {score}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.014",
+      "t": "Several big names failed to put a clean run together in qualifying at the {venue.name}, and {driver.name} made them pay with a score of {score}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.015",
+      "t": "A session full of spins and short-cut lines at the {venue.name} ended with {driver.name} on top, the only driver to string together two convincing runs.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.016",
+      "t": "{rival.name} was {gap} short of {driver.name} in qualifying at the {venue.name}, the cost of a run that drifted off the ideal line.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.017",
+      "t": "{driver.name} topped qualifying at the {venue.name} with {score}, earning three bonus points and the dubious privilege of everyone in the paddock studying {driver.his} onboard footage.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.018",
+      "t": "The judges at the {venue.name} handed out their best score of the day to {driver.name}, who took it with the air of someone who had been expecting it.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.019",
+      "t": "{driver.name} topped qualifying at the {venue.name} but was in no mood to celebrate, pointing out that nobody wins a round on solo runs alone.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.020",
+      "t": "There was a quiet nod from {driver.name} and little else after a qualifying score of {score} at the {venue.name} earned {driver.him} the top seed.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.021",
+      "t": "{driver.name} has the top seed at the {venue.name} after scoring {score}. Whether that turns into a win is the question for the bracket.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.022",
+      "t": "A qualifying score of {score} makes {driver.name} the driver to beat at the {venue.name}, though top seeds have a habit of finding trouble in the tandems.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.023",
+      "t": "Solo qualifying at the {venue.name} is the one part of a {league.short} weekend where nobody else can get in the way, and {driver.name} made the most of it with {score}.",
+      "tones": [
+        "neutral",
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.024",
+      "t": "The top seed at the {venue.name} belongs to {driver.name}, who beat {rival.name} by {gap} in qualifying.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.025",
+      "t": "Two runs, no margin for error: {driver.name} delivered {driver.his} best on the day to top qualifying at the {venue.name} with {score}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.l.026",
+      "t": "Qualifying at the {venue.name} went the way of {driver.name}, and with it a first-round battle against the bottom seed and a clear path through the top half of the bracket.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "drift_qualifying_top.d.001",
+      "t": "Every driver gets two solo runs in qualifying, and only the better one counts.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.002",
+      "t": "The top three qualifiers earn bonus points: three, two and one.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.003",
+      "t": "Judges score each run on line, angle and style, with line and angle weighted slightly more.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.004",
+      "t": "As top seed, {driver.last} meets the sixteenth qualifier in the opening round of the bracket.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.005",
+      "t": "{rival.name} qualified second, {gap} behind.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.006",
+      "t": "{driver.last} is {driver.pos.ord} in the standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.007",
+      "t": "A spin in qualifying usually means a score under 30, which is why most drivers bank a safe first run.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.008",
+      "t": "{team.principal} said the {team.short} car had been on the pace since the first practice runs.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.009",
+      "t": "Top seeds do not always win the round, but they get the easiest-looking path through the bracket.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.010",
+      "t": "Onboard footage of the run from {driver.last} was being passed around the paddock within minutes.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.011",
+      "t": "The {venue.short} layout rewards drivers who carry speed into the first transition, and {driver.last} did exactly that.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.012",
+      "t": "The {venue.style} layout at {venue.short} suited the {team.short} car, and {driver.last} made full use of it.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.013",
+      "t": "The bracket begins after qualifying, with eight battles in the opening round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.014",
+      "t": "Several drivers touched the outer wall in qualifying, costing them style points.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.015",
+      "t": "It was round {round} of {season.label}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "quotes": []
+}

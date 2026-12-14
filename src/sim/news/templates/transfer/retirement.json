@@ -1,0 +1,460 @@
+{
+  "event": "retirement",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "retirement.h.001",
+      "t": "{driver.name} announces retirement",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.002",
+      "t": "{driver.last} calls time on {driver.his} career",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.003",
+      "t": "The final chapter: {driver.last} retires",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.004",
+      "t": "Farewell, {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.005",
+      "t": "{driver.last} hangs up the helmet",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.006",
+      "t": "{driver.name} to retire from racing",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.007",
+      "t": "{driver.last}, {driver.age}, retires",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.008",
+      "t": "Retirement confirmed for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.009",
+      "t": "{driver.last} steps away from the sport",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.010",
+      "t": "A career to remember: {driver.last} bows out",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.011",
+      "t": "Thank you, {driver.last}: a true great retires",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.012",
+      "t": "{driver.last} retires after {starts} starts",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.013",
+      "t": "Legend {driver.last} signs off",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.014",
+      "t": "{driver.last} retires and will finally see a weekend from the sofa",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.015",
+      "t": "{driver.last} swaps race strategy for garden planning",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.016",
+      "t": "{driver.last} retires; the timing screens will look emptier",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.017",
+      "t": "{driver.last} decides {starts} starts is a nice round number",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.018",
+      "t": "End of an era as {driver.last} retires",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.019",
+      "t": "{driver.last} walks away from racing",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.020",
+      "t": "Shock retirement: {driver.last} quits the sport",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.h.021",
+      "t": "No more laps: {driver.last} says goodbye",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "retirement.l.001",
+      "t": "{driver.name} has announced {driver.his} retirement from racing at the age of {driver.age}.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.002",
+      "t": "After {starts} starts, {driver.name} has decided it is time to step away from the sport.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.003",
+      "t": "The paddock is saying goodbye to {driver.name}, who has called time on a career spanning {starts} starts.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.004",
+      "t": "{driver.name} will not race again. The {driver.natAdj} [[racer|driver]] confirmed {driver.his} retirement today.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.005",
+      "t": "{driver.name}, {driver.age}, has retired from professional racing.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.006",
+      "t": "{driver.name} has confirmed {driver.his} retirement, ending a career that took in {starts} starts.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.007",
+      "t": "The {driver.natAdj} driver {driver.name} has announced {driver.he} will not seek a new contract and is retiring.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.008",
+      "t": "Retirement beckons for {driver.name}, who leaves the sport with a win tally of {wins}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.009",
+      "t": "One of the familiar faces of the paddock is bowing out: {driver.name} retires with {starts} starts behind {driver.him}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.010",
+      "t": "{driver.name} leaves the sport having given fans plenty to cheer, with a win tally of {wins}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.011",
+      "t": "{driver.name} has retired, citing a desire to spend more time with people who do not talk about tyre pressures.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.012",
+      "t": "After {starts} starts, {driver.name} has decided the next adventure will involve fewer helmets.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.013",
+      "t": "Few saw it coming: {driver.name} has announced {driver.his} retirement, effective at the end of the season.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.l.014",
+      "t": "An era closes as {driver.name} confirms {driver.he} is walking away from racing.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "retirement.d.001",
+      "t": "{driver.last} made {starts} starts in {driver.his} career.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.002",
+      "t": "{driver.His} win tally stands at {wins}.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.003",
+      "t": "{driver.last} last raced for {team.name}.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.004",
+      "t": "{driver.He} is {driver.age} years old.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.005",
+      "t": "The retirement takes effect at the end of the season.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.006",
+      "t": "{driver.last} has not ruled out a future role in the paddock.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "retirement.d.007",
+      "t": "Tributes from rivals and former teammates followed the announcement.",
+      "tones": [
+        "somber",
+        "neutral",
+        "hype",
+        "wry",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

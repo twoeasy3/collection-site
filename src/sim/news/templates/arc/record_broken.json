@@ -1,0 +1,208 @@
+{
+  "event": "record_broken",
+  "family": "arc",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "record_broken.h.001",
+      "t": "Record breaker! {driver.last} rewrites the {league.short} history books",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.002",
+      "t": "{driver.last} goes where nobody in the {league.short} has gone before",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.003",
+      "t": "History made: {driver.last} sets a new mark for {record}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.004",
+      "t": "New benchmark: {driver.last} raises the {league.short} bar",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.005",
+      "t": "{driver.last}'s record run lights up the {league.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.006",
+      "t": "{streak} in a row: {driver.last} sets a new {league.short} benchmark",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.h.007",
+      "t": "{driver.last} sets a {league.short} record for {record}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.h.008",
+      "t": "{league.short} record falls to {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.h.009",
+      "t": "{team.name}'s {driver.last} breaks a {league.short} record",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.h.010",
+      "t": "Record confirmed for {driver.last} after round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.h.011",
+      "t": "The {league.short} record book needs a new page, courtesy of {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "record_broken.h.012",
+      "t": "Statisticians, sharpen your pencils: {driver.last} has broken a record",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "record_broken.h.013",
+      "t": "{driver.last} breaks the record for {record}; the previous holder probably saw it coming",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "record_broken.h.014",
+      "t": "Another line in the archive for {driver.last}, and another rewrite for the statisticians",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "record_broken.l.001",
+      "t": "{driver.name} has set a new {league.name} record for {record} after round {round} at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.l.002",
+      "t": "{driver.name} of {team.name} is now the {league.short} record holder for {record}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.l.003",
+      "t": "A {league.name} record has fallen. {driver.name} set the new mark at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.l.004",
+      "t": "{driver.name} has written {driver.his} name into the {league.name} record books {?record: with a new best for {record}}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.l.005",
+      "t": "The {league.short} record book has a new entry: {driver.name}, {driver.age}, set the mark in round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "record_broken.l.006",
+      "t": "Remarkable. {driver.name} has broken a {league.name} record and shows no sign of slowing down.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.l.007",
+      "t": "{driver.name} keeps raising the bar. After round {round}, the {league.short} record for {record} belongs to the {team.name} driver.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.l.008",
+      "t": "{driver.name} has now strung together {streak} in a row, a run no one in the {league.name} has matched.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "record_broken.l.009",
+      "t": "Records are made to be broken, and {driver.name} took that literally at {venue.short}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "record_broken.l.010",
+      "t": "Anyone holding an old {league.short} record should check on it. {driver.name} just took the one for {record}.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "record_broken.d.001",
+      "t": "The record was confirmed after round {round}."
+    },
+    {
+      "id": "record_broken.d.002",
+      "t": "{driver.last} has {driver.points} points this season."
+    },
+    {
+      "id": "record_broken.d.003",
+      "t": "At {driver.age}, {driver.last} still has time to extend it."
+    },
+    {
+      "id": "record_broken.d.004",
+      "t": "The streak now stands at {streak}."
+    },
+    {
+      "id": "record_broken.d.005",
+      "t": "{team.name} will be keen to frame the result sheet."
+    },
+    {
+      "id": "record_broken.d.006",
+      "t": "Records like this tend to stand for a long time in {discipline.lower}."
+    },
+    {
+      "id": "record_broken.d.007",
+      "t": "Rivals across the {league.short} paddock were quick to acknowledge the feat."
+    }
+  ],
+  "quotes": []
+}

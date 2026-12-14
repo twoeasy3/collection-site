@@ -1,0 +1,612 @@
+{
+  "event": "touring_double",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "touring_double.h.001",
+      "t": "{driver.last} wins both races at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.002",
+      "t": "Double victory for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.003",
+      "t": "{driver.last} sweeps round {round} of the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.004",
+      "t": "{team.short} driver {driver.last} takes a weekend double at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.005",
+      "t": "Perfect weekend: {driver.last} [[wins twice|does the double]] at {venue.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.006",
+      "t": "{driver.last} owns {venue.short}: two races, two wins",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.007",
+      "t": "Double trouble for the field as {driver.last} wins both at {venue.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.008",
+      "t": "{driver.last} [[dominates|rules]] {venue.short} with a clean sweep",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.009",
+      "t": "{driver.last} wins Race 1, then [[fights|battles]] back through the reverse grid to complete the double",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.010",
+      "t": "Double at {venue.short} as {driver.last} survives reverse-grid chaos",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.011",
+      "t": "Twice the pressure, twice the reward: {driver.last} completes the {venue.short} double",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.012",
+      "t": "Nobody could stop {driver.last} at {venue.short}, not even the reverse grid",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.013",
+      "t": "{driver.last} wins at {venue.short}. Then does it again, for emphasis",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.014",
+      "t": "One win was not enough for {driver.last} at {venue.short}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.015",
+      "t": "{driver.last} makes it a two-trophy weekend; cabinet space now an issue",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.016",
+      "t": "Reverse grid tries to stop {driver.last}, reverse grid fails",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.017",
+      "t": "Double at {venue.short}: is {driver.last} now the {league.short} favourite?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.018",
+      "t": "Does the {venue.short} double change the title picture for {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.019",
+      "t": "Two wins in a weekend: how far can {driver.last} go?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.020",
+      "t": "After a double at {venue.short}, who can stop {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.021",
+      "t": "{driver.last} sweeps a soaking weekend at {venue.short}",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.h.022",
+      "t": "Two wet races, two wins: {driver.last} is the {venue.short} rain master",
+      "tones": [
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.h.023",
+      "t": "Rivals [[found wanting|outclassed]] twice as {driver.last} sweeps {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.024",
+      "t": "Nobody else shows up: {driver.last} wins both races at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.025",
+      "t": "Two chances, two misses for the {league.short} field against {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.026",
+      "t": "Reverse grid does nothing to slow {driver.last} as rivals fade",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.027",
+      "t": "{driver.last} takes both wins and keeps the celebrations quiet",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.028",
+      "t": "A double for {driver.last}, delivered without a hint of fuss",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.029",
+      "t": "{driver.last} completes the double and thanks the {team.short} crew first",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.030",
+      "t": "Two wins at {venue.short}, and a measured response from {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "touring_double.l.001",
+      "t": "{driver.name} won both races of round {round} at the {venue.name}, taking a full haul of points for {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.002",
+      "t": "{driver.name} completed a weekend double at the {venue.name}, winning Race 1 and then coming back through the inverted grid to take Race 2.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.003",
+      "t": "Round {round} of the {league.name} belonged to {driver.name}, who won both races at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.004",
+      "t": "A clean sweep at the {venue.name} for {driver.name}: victory in Race 1, and another in the reverse-grid Race 2.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.005",
+      "t": "{driver.name} was untouchable at the {venue.name}, winning Race 1 and then slicing back through the reverse grid to make it two from two.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.006",
+      "t": "Two races, two wins and a garage full of grinning mechanics: {driver.name} and {team.name} had the perfect weekend at the {venue.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.007",
+      "t": "Winning Race 1 put {driver.name} on the back of the inverted top eight for Race 2 at the {venue.name}. {driver.He} fought through every one of them to complete the double.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.008",
+      "t": "Race 2 at the {venue.name} tested {driver.name} with contact, pressure and a crowded grid, and {driver.he} still came out on top to add to {driver.his} Race 1 win.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.009",
+      "t": "{driver.name} won Race 1 at the {venue.name}, was sent to the back of the inverted top eight as a reward, and won Race 2 anyway.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.010",
+      "t": "The {league.short} format makes winning twice in a weekend deliberately hard. Nobody seems to have told {driver.name}, who did it at the {venue.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.011",
+      "t": "A double at the {venue.name} has made {driver.name} the driver everyone in the {league.short} is talking about, and the obvious question is whether {driver.he} can keep it up.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.012",
+      "t": "Is this the weekend the {league.short} title swung toward {driver.name}? Two wins at the {venue.name} certainly make the case.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.013",
+      "t": "The rest of the {league.short} field had two chances at the {venue.name} to beat {driver.name} and wasted both of them.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.l.014",
+      "t": "{driver.name} was the master of the conditions at a wet {venue.name}, winning both races while others aquaplaned into the gravel.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.l.015",
+      "t": "{driver.name} took both wins at the {venue.name} with a minimum of fuss and an almost serious expression, saying only that the team had earned it.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "touring_double.d.001",
+      "t": "{driver.last} now has {driver.points} points and sits {driver.pos.ord} in the standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.002",
+      "t": "Winning Race 1 means starting Race 2 from the back of the inverted top eight, which is why doubles are rare in the {league.short}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.003",
+      "t": "The double also brings maximum success ballast at the next round for {driver.last}, should {driver.he} lead the standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.004",
+      "t": "{rival.name} was the closest challenger in Race 2, {gap} behind at the flag.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.005",
+      "t": "{team.principal} called it the best weekend for {team.name} so far.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.006",
+      "t": "The {team.short} crew had little to do between races beyond fresh tyres and a quick look at the bodywork.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.d.007",
+      "t": "{driver.last} heads to the next round {driver.pos.ord} in the standings, {points.behind} points off the lead.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "isLeader": [
+          false
+        ]
+      }
+    },
+    {
+      "id": "touring_double.d.008",
+      "t": "Doubles are worth up to 40 points before bonuses, the biggest haul available on a {league.short} weekend.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    }
+  ],
+  "quotes": []
+}

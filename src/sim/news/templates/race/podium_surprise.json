@@ -1,0 +1,965 @@
+{
+  "event": "podium_surprise",
+  "family": "race",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "podium_surprise.h.001",
+      "t": "Surprise podium for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.002",
+      "t": "{driver.name} takes an unexpected podium in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.003",
+      "t": "{team.name} celebrate a podium as {driver.last} beats the odds",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.004",
+      "t": "{driver.last} finishes in the top three at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.005",
+      "t": "Who saw that coming? {driver.last} [[crashes the party|gatecrashes the podium|storms the podium]] at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.006",
+      "t": "{driver.last} [[shocks|stuns|wows]] the {league.short} with a podium at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.007",
+      "t": "Champagne for {driver.last}! Underdog on the podium in round {round}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.008",
+      "t": "Big day for {team.name}: {driver.last} is on the podium",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.009",
+      "t": "Against all expectation, {driver.last} climbs the podium at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.010",
+      "t": "{driver.last} defies the form book to finish in the top three",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.011",
+      "t": "From nowhere to the podium: {driver.last} stuns the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.012",
+      "t": "{driver.last} fends off the favourites for a podium in round {round}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.013",
+      "t": "Favourites embarrassed as {driver.last} grabs a podium at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.014",
+      "t": "{driver.last} on the podium; big teams left with awkward questions",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.015",
+      "t": "An outsider on the podium exposes the favourites at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.016",
+      "t": "{driver.last} takes a podium that the frontrunners simply gave away",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.017",
+      "t": "{driver.last} on the podium at the {venue.name}; {team.name} check the results twice",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.018",
+      "t": "{team.name} hastily clear shelf space after {driver.last}'s podium",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.019",
+      "t": "{driver.last} finishes on the podium, frightening several team bosses",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.020",
+      "t": "{team.name} pack a podium trophy; somebody find a bigger box",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.021",
+      "t": "Unexpected guest on the podium at the {venue.name}: {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.022",
+      "t": "A podium years in the making for {driver.last} at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.023",
+      "t": "Quiet tears at {team.name} as {driver.last} reaches the podium",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.024",
+      "t": "{driver.last}'s long, patient work pays off with a podium",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.025",
+      "t": "For {driver.last}, a podium that will stay in the memory",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.026",
+      "t": "Is {driver.last}'s podium at the {venue.name} a sign of things to come?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.027",
+      "t": "One-off or breakthrough? {driver.last} on the podium in round {round}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.028",
+      "t": "Will a podium at the {venue.name} put {driver.last} on bigger teams' radar?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.029",
+      "t": "After a podium, can {team.name} keep {driver.last} at the sharp end?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.030",
+      "t": "{driver.last} charges from {grid.ord} on the grid to the podium",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.031",
+      "t": "Smart strategy puts {driver.last} on the podium at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.032",
+      "t": "{driver.last} holds off the big teams in the final laps for a podium",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.033",
+      "t": "Perfectly timed pit stop lifts {driver.last} onto the podium",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.034",
+      "t": "Slipstream, late lunge, podium! {driver.last} stars at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.035",
+      "t": "{driver.last} on the Grand Prix podium; the big teams look at their shoes",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.036",
+      "t": "Underdog crew on the podium after {venue.hours} hours at {venue.circuit}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.037",
+      "t": "Steady stints bring {team.name} a surprise podium at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.038",
+      "t": "{team.name} survive the night and finish on the podium",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.039",
+      "t": "{driver.last} and crew take an unexpected podium at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.040",
+      "t": "Flawless driver changes earn {team.name} a podium",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.041",
+      "t": "Slow and steady takes the podium: {team.name} outlast the favourites",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.042",
+      "t": "{driver.last} and {codriver.last} grab a surprise rally podium",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.043",
+      "t": "Clean run through {venue.stages} stages lifts {driver.last} to the podium",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.044",
+      "t": "As others crash out, {driver.last} keeps it tidy for a podium",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.045",
+      "t": "{driver.last} rises up the order on the final stages at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.046",
+      "t": "Stage times tumble and {driver.last} is on the podium at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.047",
+      "t": "{driver.last} keeps all four wheels on the road and gets a podium for it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.048",
+      "t": "{driver.last} dodges the chaos and lands on the podium at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.049",
+      "t": "Surprise touring car podium for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.050",
+      "t": "{driver.last} survives the elbows-out scrum for a podium",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.051",
+      "t": "Reverse grid gamble pays off as {driver.last} makes the podium",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.052",
+      "t": "Door-to-door and onto the podium: {driver.last} stars at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.053",
+      "t": "{driver.last} stays out of trouble and is rewarded with a podium",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.054",
+      "t": "{driver.last} storms through the bracket to the podium at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.055",
+      "t": "Surprise run to the final four for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.056",
+      "t": "{driver.last} knocks out the favourites on the way to the podium",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.057",
+      "t": "Judges reward {driver.last}'s line and angle with a podium finish",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.058",
+      "t": "Tyre smoke and a top-three finish for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.h.059",
+      "t": "Drift podium for {driver.last}; the bracket predictions go straight in the bin",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "podium_surprise.l.001",
+      "t": "{driver.name} ({team.name}) finished on the podium in round {round} of the {league.name} at the {venue.name}, a result few predicted.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.002",
+      "t": "An unexpected podium went to {driver.name} at the {venue.name}, giving {team.name} one of their best results of the season.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.003",
+      "t": "{driver.name} of {team.name} beat several faster cars to a top-three finish in round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.004",
+      "t": "Round {round} of the {league.short} produced a surprise name in the top three, with {driver.name} on the podium at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.005",
+      "t": "Not many tipped {driver.name} for the podium at the {venue.name}, but the {team.name} driver delivered.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.006",
+      "t": "What a moment for {driver.name}! The {team.name} driver bounced onto the podium at the {venue.name} and the team garage went wild.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.007",
+      "t": "{driver.name} gave the {league.short} favourites a fright at the {venue.name}, finishing in the top three with a drive full of fight.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.008",
+      "t": "Fairy tales do happen: {driver.name} took a podium for {team.name} at the {venue.name}, and nobody earned it more.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.009",
+      "t": "With the big names circling, {driver.name} refused to give way at the {venue.name} and claimed a podium for {team.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.010",
+      "t": "Every lap brought new pressure, yet {driver.name} held on at the {venue.name} to finish in the top three.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.011",
+      "t": "The form book said otherwise, but {driver.name} took a podium in round {round} after a drive of real resolve.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.012",
+      "t": "{driver.name}'s podium at the {venue.name} was well taken, but it also exposed a set of favourites who failed to deliver.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.013",
+      "t": "When a {team.name} car finishes in the top three, the bigger teams have some explaining to do. {driver.name} did just that at the {venue.name}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.014",
+      "t": "{driver.name} finished on the podium at the {venue.name}, and {team.name} are reportedly still looking for the champagne.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.015",
+      "t": "Round {round} had a podium nobody predicted, which means it was a good day for {driver.name} and a bad day for bookmakers.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.016",
+      "t": "{driver.name} took a podium at the {venue.name}, a sentence the {team.name} press office has been waiting to type for some time.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.017",
+      "t": "There were quiet, emotional scenes at {team.name} after {driver.name} reached the podium at the {venue.name}.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.018",
+      "t": "After seasons of hard work away from the spotlight, {driver.name} stood on the podium at the {venue.name}.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.019",
+      "t": "{driver.name} took a podium at the {venue.name}. The question now is whether {team.name} can do it again, or whether a bigger team will come calling.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.020",
+      "t": "A podium at the {venue.name} for {driver.name} raises the question of whether this is a breakthrough or a happy accident.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.021",
+      "t": "{driver.name} and {codriver.name} kept out of trouble over {venue.stages} stages at the {venue.name} to take a surprise rally podium.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.022",
+      "t": "After {venue.hours} hours at {venue.circuit}, the {team.name} crew including {driver.name} finished in the top three, well above expectations.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.023",
+      "t": "{driver.name} battled through the bracket at the {venue.name} to reach the top three, beating higher-seeded drivers along the way.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "podium_surprise.l.024",
+      "t": "{driver.name} climbed from {grid.ord} on the grid to a podium in round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp",
+        "touring"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "podium_surprise.d.001",
+      "t": "The result lifts {driver.last} to {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.002",
+      "t": "{team.name} came into the round with modest expectations.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.003",
+      "t": "{driver.name} is {driver.age} and races car number {driver.number}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.004",
+      "t": "Team principal {team.principal} called it one of the team's best days.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.005",
+      "t": "Teammate {teammate.name} finished further down the order.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.006",
+      "t": "Starts for {driver.last} in the {league.short} so far: {starts}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.007",
+      "t": "The {driver.natAdj} driver kept a clean sheet of incidents all day.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.008",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.009",
+      "t": "Several faster cars finished behind {driver.last} on the day.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.010",
+      "t": "Grid position at the start: {grid.ord}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "gp",
+        "touring"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.011",
+      "t": "The crew made no mistakes in the driver changes across the race.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.012",
+      "t": "{codriver.name} called the notes flawlessly through {venue.stages} stages.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "podium_surprise.d.013",
+      "t": "{driver.last} won battles against higher-qualified drivers on the way through the bracket.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "quotes": []
+}

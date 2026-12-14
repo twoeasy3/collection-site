@@ -1,0 +1,535 @@
+{
+  "event": "reserve_debut",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "reserve_debut.h.001",
+      "t": "Reserve {driver.last} steps up at {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.002",
+      "t": "{driver.last} makes race debut for {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.003",
+      "t": "Promotion from reserve for {driver.last} at {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.004",
+      "t": "{driver.last} gets the nod from the reserve bench",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.005",
+      "t": "The moment has arrived for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.006",
+      "t": "Long wait over: {driver.last} finally races",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.007",
+      "t": "Reserve no more: {driver.last} lines up for {team.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.008",
+      "t": "Race-seat chance for {driver.last}, and {driver.he} is ready",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.009",
+      "t": "Can reserve {driver.last} make the seat {driver.his} own?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.010",
+      "t": "One-off or the start of something? {driver.last} debuts",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.011",
+      "t": "Reserve call-up puts {driver.last} in the shop window",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.012",
+      "t": "Is {driver.last} the future at {team.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.013",
+      "t": "Thrown in at the deep end: {driver.last} debuts",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.014",
+      "t": "No time to prepare as {driver.last} races for {team.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.015",
+      "t": "From the garage to the race seat for {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.h.016",
+      "t": "Chance of a lifetime handed to {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "reserve_debut.l.001",
+      "t": "{team.name} reserve {driver.name} will make a race debut in the coming round, stepping in for a sidelined regular.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.002",
+      "t": "{driver.name} moves up from the reserve role at {team.name} to fill a race seat for the next round of the {league.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "league"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.003",
+      "t": "After waiting in the wings, {driver.name} gets the call from {team.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.004",
+      "t": "The {team.name} reserve, {driver.name}, gets a race start with the regular driver unavailable.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.005",
+      "t": "{driver.name} will line up for {team.name} as a race driver, promoted from the reserve role at short notice.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.006",
+      "t": "{driver.name}, {driver.age}, steps up from reserve duties at {team.name} for the coming round, a chance born of a team-mate's absence.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.007",
+      "t": "{driver.name} has waited patiently for this. The {team.name} reserve is in the car for the next round and eager to prove {driver.he} belongs.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.008",
+      "t": "Reserve duty is over, at least for now: {driver.name} takes a race seat at {team.name} for the next round.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.009",
+      "t": "{driver.name}'s reserve call-up at {team.name} is billed as temporary, but a strong run could give the team plenty to think about.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.010",
+      "t": "The {league.short} paddock gets its first proper look at {driver.name}, and early impressions could count for a lot.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.011",
+      "t": "No warning and little preparation: {driver.name} has been called up from the {team.name} reserve role and goes straight into the next round.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.012",
+      "t": "{driver.name} moves from reserve to race driver in the {team.name} crew for the next endurance round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "reserve_debut.l.013",
+      "t": "{driver.name} graduates from reserve to the bracket, taking a {team.name} car into the next drift round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "reserve_debut.d.001",
+      "t": "{driver.last} knows the team well from {driver.his} time in the reserve role.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.002",
+      "t": "The team expects to return to its usual line-up once the regular driver is available.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.003",
+      "t": "{driver.He} has been preparing in the background for exactly this kind of call.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.004",
+      "t": "Reserves rarely get a second chance to make a first impression.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.005",
+      "t": "No targets have been set beyond a clean, steady debut.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.006",
+      "t": "{driver.last} carries number {driver.number} for the outing.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.number"
+      ]
+    },
+    {
+      "id": "reserve_debut.d.007",
+      "t": "The team described the decision as straightforward.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

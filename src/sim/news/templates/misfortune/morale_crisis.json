@@ -1,0 +1,541 @@
+{
+  "event": "morale_crisis",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "morale_crisis.h.001",
+      "t": "Confidence at a low ebb for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.002",
+      "t": "Tough times for {driver.last} at {team.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.003",
+      "t": "{driver.last} cuts a frustrated figure",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.004",
+      "t": "The smile has gone for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.005",
+      "t": "Unhappy {driver.last} adds to {team.name} troubles",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.006",
+      "t": "The {driver.last} situation needs fixing at {team.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.007",
+      "t": "Discontent grows around {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.008",
+      "t": "Frustration mounts for {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.009",
+      "t": "Ready to walk away? {driver.last} unsettled at {team.name}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.010",
+      "t": "{driver.last} morale crisis: what happens next?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.011",
+      "t": "Could {driver.last} seek a fresh start elsewhere?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.012",
+      "t": "Rift at {team.name}? {driver.last} said to be unhappy",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.013",
+      "t": "{driver.last}'s morale hits a low",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.014",
+      "t": "Unsettled times for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.015",
+      "t": "Low spirits in the {driver.last} camp",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.h.016",
+      "t": "Difficult spell weighs on {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "morale_crisis.l.001",
+      "t": "{driver.name} is going through a difficult period at {team.name}, with morale said to be at its lowest point of the season.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.002",
+      "t": "All is not well in the {driver.name} camp. The {team.name} driver has cut a frustrated figure in recent rounds.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.003",
+      "t": "{driver.name}'s confidence has taken a battering, and those close to the {team.name} driver say {driver.he} is struggling to enjoy racing right now.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.004",
+      "t": "Morale has slumped for {driver.name}, the {driver.natAdj} driver visibly downbeat after a run of setbacks at {team.name}.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.natAdj",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.005",
+      "t": "{team.name} faces a delicate task: lifting the spirits of {driver.name}, whose morale has dropped sharply.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.006",
+      "t": "{driver.name} admitted to a difficult few weeks at {team.name}, though {driver.he} insists the commitment remains.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.007",
+      "t": "Low morale is weighing on {driver.name}, who sits {driver.pos.ord} in the {league.name} standings after a tough spell.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos",
+        "league"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.008",
+      "t": "{driver.name}, {driver.age}, is in a difficult place, with a string of disappointments sapping {driver.his} confidence at {team.name}.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.009",
+      "t": "Unhappy drivers rarely deliver their best, and {team.name} will know that {driver.name}'s current state of mind is a problem it needs to solve.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.010",
+      "t": "Something has gone wrong between {driver.name} and {team.name}. Results, mood and body language all point the same way.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.011",
+      "t": "{driver.name}'s unhappiness has sparked speculation that the {team.name} driver could look for a move when the transfer window opens.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.012",
+      "t": "Paddock talk suggests {driver.name} is questioning {driver.his} future at {team.name} after a bruising run.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "morale_crisis.l.013",
+      "t": "The strain is starting to show. {driver.name} has struggled through recent rounds, and the joy seems to have drained from {driver.his} racing.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "morale_crisis.d.001",
+      "t": "The team says it is giving {driver.last} its full support.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.002",
+      "t": "Senior figures at {team.name} have reportedly held talks with {driver.him}.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.003",
+      "t": "A good result would go a long way to lifting the mood.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.004",
+      "t": "{team.principal} is understood to be keeping a close eye on the situation.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "team.principal"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.005",
+      "t": "Low morale can turn into poor results, and poor results into a question mark over the seat.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.006",
+      "t": "{driver.He} has not commented publicly.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "morale_crisis.d.007",
+      "t": "Those close to {driver.last} say a change of scenery has not been ruled out.",
+      "tones": [
+        "neutral",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "quotes": []
+}

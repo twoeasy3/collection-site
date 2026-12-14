@@ -1,0 +1,465 @@
+{
+  "event": "rumour_linked",
+  "family": "rumour",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "rumour_linked.h.001",
+      "t": "{to_team.name} [[eyeing|circling|keeping tabs on]] {driver.name}, sources say",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.002",
+      "t": "Paddock talk links {driver.last} with {to_team.short}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.003",
+      "t": "Is {driver.last} bound for {to_team.name}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.004",
+      "t": "Whispers grow over {to_team.name} interest in {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.005",
+      "t": "{driver.last} to {to_team.short}? The [[murmurs|rumblings|whispers]] are getting louder",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.006",
+      "t": "Unconfirmed: {to_team.name} said to have sounded out {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.007",
+      "t": "{from_team.short} could face a fight to keep {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.008",
+      "t": "Sources hint at {to_team.short} move for {driver.natAdj} {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.009",
+      "t": "{driver.name} reportedly on the {to_team.name} shortlist",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.010",
+      "t": "{driver.last} spotted near the {to_team.short} motorhome, possibly just lost",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.011",
+      "t": "Everyone wants {driver.last}, apparently. Today it is {to_team.name}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.012",
+      "t": "The rumour mill turns again, and this time it grinds out {driver.last} to {to_team.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.013",
+      "t": "{to_team.name} and {driver.last}: a love story told entirely by anonymous sources",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.014",
+      "t": "Nothing signed, nothing denied: {driver.last} and the {to_team.short} chatter",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.015",
+      "t": "A coffee, a handshake, a rumour: {driver.last} linked with {to_team.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.016",
+      "t": "Report: {to_team.name} interested in {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.017",
+      "t": "{driver.name} linked with move to {to_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.018",
+      "t": "{to_team.name} named as possible destination for {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.019",
+      "t": "Market watch: {driver.last} attracting interest from {to_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.020",
+      "t": "{driver.last} the latest name tied to {to_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.021",
+      "t": "Shock link: {to_team.name} target {from_team.short} star {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.022",
+      "t": "Could {driver.last} really walk away from {from_team.name}?",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.023",
+      "t": "Storm clouds over {from_team.short} as {driver.last} is tied to {to_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.024",
+      "t": "{driver.last} at a crossroads as {to_team.name} [[come calling|enter the picture|make their interest known]]",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.025",
+      "t": "Dream ticket? {to_team.name} reportedly chasing {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.026",
+      "t": "Blockbuster in the making: {driver.last} linked with {to_team.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.027",
+      "t": "{to_team.name} reportedly aiming high with {driver.last} pursuit",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "rumour_linked.h.028",
+      "t": "Big-name hunt: {to_team.short} said to want {driver.name}",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rumour_linked.l.001",
+      "t": "{to_team.name} are understood to be weighing a move for {driver.name}, according to several people in the paddock, though no approach has been confirmed.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.002",
+      "t": "The name of {driver.name} has started to circulate around the {to_team.name} garage, with sources suggesting the team views the {driver.age}-year-old as a serious option.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.003",
+      "t": "Paddock whispers this week link {driver.name} with {to_team.name}. Neither side has commented, and the talk may yet come to nothing.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.004",
+      "t": "Word around the paddock is that {to_team.name} have asked about {driver.name}, currently of {from_team.name}.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.005",
+      "t": "According to people close to the team, {to_team.name} have added {driver.name} to a shortlist for next season.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.006",
+      "t": "It is far from a done deal, but {to_team.name} are said to have made early enquiries about {driver.name}.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.007",
+      "t": "{driver.name} is the latest driver to be linked with {to_team.name}, in a market that seems to produce a new rumour by the hour.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.008",
+      "t": "Rumours rarely need much fuel, and the suggestion that {to_team.name} want {driver.name} has spread quickly.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.009",
+      "t": "Sources indicate that {to_team.name} have been studying {driver.name} closely, though nothing suggests talks have begun.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.010",
+      "t": "A possible move for {driver.name} to {to_team.name} is being discussed in the paddock, but those involved are keeping quiet.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.011",
+      "t": "{driver.name} has been linked with {to_team.name}. Nobody involved is confirming it, which in this market is practically a press release.",
+      "tones": [
+        "speculative",
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.012",
+      "t": "If paddock gossip were currency, {driver.name} would already be wearing {to_team.name} colours.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.013",
+      "t": "Another day, another rumour: {to_team.name} are said to fancy {driver.name}, and nobody is saying otherwise.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.014",
+      "t": "{to_team.name} have been linked with {driver.name}, who drives for {from_team.name} in the {league.name}.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.015",
+      "t": "The {driver.natAdj} driver {driver.name} has emerged as a possible target for {to_team.name}, according to market sources.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.016",
+      "t": "Reports suggest {driver.name} is under consideration at {to_team.name} ahead of the transfer window.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.017",
+      "t": "{driver.name}, {driver.age}, is understood to be among the names on the {to_team.name} wishlist.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.018",
+      "t": "{from_team.name} may have a fight on their hands: {driver.name} is reportedly attracting serious interest from {to_team.name}.",
+      "tones": [
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.019",
+      "t": "The future of {driver.name} at {from_team.name} has been thrown into question by talk of an approach from {to_team.name}.",
+      "tones": [
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.020",
+      "t": "A quiet week in the market was disturbed by suggestions that {to_team.name} want {driver.name}, one of the most closely watched drivers in the {league.short}.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.021",
+      "t": "{to_team.name} are said to be dreaming big, with {driver.name} reportedly at the top of their wishlist.",
+      "tones": [
+        "hype",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.022",
+      "t": "One of the most eye-catching rumours of the window has {driver.name} heading for {to_team.name}, though nothing is agreed yet.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.023",
+      "t": "If the whispers are right, {to_team.name} could be about to land one of the most talked-about drivers on the grid in {driver.name}.",
+      "tones": [
+        "hype",
+        "speculative"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.024",
+      "t": "Market chatter has put {driver.name} and {to_team.name} in the same sentence, and the paddock has not stopped talking since.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "rumour_linked.l.025",
+      "t": "Interest from {to_team.name} in {driver.name} is said to be genuine, though how far it goes remains unclear.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rumour_linked.d.001",
+      "t": "No formal bid has been reported, and {to_team.short} may simply be keeping their options open."
+    },
+    {
+      "id": "rumour_linked.d.002",
+      "t": "{driver.last} currently sits {driver.pos.ord} in the {league.short} standings on {driver.points} points."
+    },
+    {
+      "id": "rumour_linked.d.003",
+      "t": "At {driver.age}, {driver.last} would represent a long-term option for {to_team.short}."
+    },
+    {
+      "id": "rumour_linked.d.004",
+      "t": "Neither {driver.last} nor {to_team.name} has responded to the reports."
+    },
+    {
+      "id": "rumour_linked.d.005",
+      "t": "Not every rumour this time of year leads to a bid, and this one may fade as quickly as it appeared."
+    },
+    {
+      "id": "rumour_linked.d.006",
+      "t": "The window still has days to run, which leaves plenty of time for interest to turn into an offer, or to vanish."
+    },
+    {
+      "id": "rumour_linked.d.007",
+      "t": "Any deal would likely require {to_team.short} to free up a seat first."
+    },
+    {
+      "id": "rumour_linked.d.008",
+      "t": "{driver.His} current deal with {from_team.short} is understood to be a key factor in whether anything develops."
+    },
+    {
+      "id": "rumour_linked.d.009",
+      "t": "Those close to {driver.last} describe {driver.him} as focused on racing rather than the rumours."
+    },
+    {
+      "id": "rumour_linked.d.010",
+      "t": "{to_team.short} have been linked with several drivers this window, so the list may be longer than it looks."
+    },
+    {
+      "id": "rumour_linked.d.011",
+      "t": "A move would take {driver.last} from {from_league.name} to {to_league.name}."
+    },
+    {
+      "id": "rumour_linked.d.012",
+      "t": "Any fee would be expected to be in the region of {fee}, if a bid materialises at all."
+    },
+    {
+      "id": "rumour_linked.d.013",
+      "t": "Watch this space, but do not hold your breath."
+    }
+  ],
+  "quotes": []
+}

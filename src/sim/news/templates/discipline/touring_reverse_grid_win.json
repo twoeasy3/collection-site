@@ -1,0 +1,906 @@
+{
+  "event": "touring_reverse_grid_win",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "touring_reverse_grid_win.h.001",
+      "t": "{driver.last} wins the reverse-grid race from {grid.ord} at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.002",
+      "t": "From {grid.ord} on the grid, {driver.last} takes Race 2 at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.003",
+      "t": "{driver.last} [[converts|turns]] {grid.ord} on the grid into Race 2 victory",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.004",
+      "t": "Race 2 at {venue.short} goes to {driver.last} after a climb from {grid.ord}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.005",
+      "t": "{driver.last} [[carves|slices|scythes]] through from {grid.ord} to win Race 2",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.006",
+      "t": "Reverse grid, no problem: {driver.last} storms to {venue.short} win",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.007",
+      "t": "Elbows out, {driver.last} fights from {grid.ord} to Race 2 glory",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.008",
+      "t": "{team.short} ace {driver.last} [[lights up|electrifies]] {venue.short} with reverse-grid charge",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.009",
+      "t": "{driver.last} survives the reverse-grid melee to win at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.010",
+      "t": "Late lunge hands {driver.last} Race 2 [[from|after starting]] {grid.ord}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.011",
+      "t": "Chaos in Race 2 as {driver.last} [[emerges|comes through]] from {grid.ord} to win",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.012",
+      "t": "{driver.last} edges {rival.last} in a frantic reverse-grid finish",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.013",
+      "t": "Inverted front row [[squanders|throws away]] Race 2 and {driver.last} pounces",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.014",
+      "t": "Messy Race 2 at {venue.short} ends with {driver.last} on top and the stewards busy",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.015",
+      "t": "Questions for the front-runners after {driver.last} wins from {grid.ord}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.016",
+      "t": "Clumsy start up front gifts {driver.last} the reverse-grid race",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.017",
+      "t": "{driver.last} treats the reverse grid as a mild inconvenience, wins anyway",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.018",
+      "t": "Starting {grid.ord}? {driver.last} barely noticed",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.019",
+      "t": "The reverse grid was meant to shake things up. {driver.last} had other plans",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.020",
+      "t": "{driver.last} takes the scenic route from {grid.ord} to the top step",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.021",
+      "t": "No wild celebrations as {driver.last} quietly wins from {grid.ord}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.022",
+      "t": "A long, grinding Race 2 at {venue.short} ends with {driver.last} on top",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.023",
+      "t": "{driver.last} wins a grey, attritional reverse-grid race at {venue.short}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.024",
+      "t": "A measured Race 2 win for {driver.last}, and little fuss about it",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.025",
+      "t": "Is {driver.last} the reverse-grid specialist [[the field fears|nobody saw coming]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.026",
+      "t": "Could a win from {grid.ord} spark a {driver.last} title push?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.027",
+      "t": "{driver.last} wins from {grid.ord}: fluke or the start of something?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.028",
+      "t": "What does Race 2 at {venue.short} tell us about {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.029",
+      "t": "{driver.last} masters the spray to win wet Race 2 from {grid.ord}",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.h.030",
+      "t": "Rain, a reverse grid and {driver.last} on top at {venue.short}",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.h.031",
+      "t": "{driver.last} finds the dry line nobody else could see",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    }
+  ],
+  "ledes": [
+    {
+      "id": "touring_reverse_grid_win.l.001",
+      "t": "{driver.name} won the reverse-grid Race 2 at the {venue.name} from {grid.ord} on the grid, giving {team.name} victory in round {round} of the {league.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.002",
+      "t": "Starting {grid.ord} after the Race 1 top eight was inverted, {driver.name} worked through the pack to win the second race of round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.003",
+      "t": "{driver.name} made the reverse grid work in {driver.his} favour at the {venue.name}, climbing from {grid.ord} to take Race 2 for {team.name}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.004",
+      "t": "The second {league.short} race at the {venue.name} went to {driver.name}, who started {grid.ord} and crossed the line {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.005",
+      "t": "Round {round} of the {league.name} ended with {driver.name} on top in the reverse-grid race, a recovery from {grid.ord} on the grid at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.006",
+      "t": "{team.name} took the second race at the {venue.name} as {driver.name} turned {grid.ord} on the grid into a win.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.007",
+      "t": "{driver.name} ({team.short}) won Race 2 at the {venue.name} from {grid.ord} on the grid, a tidy drive that stayed clear of the trouble around {driver.him}.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.008",
+      "t": "{driver.name} started Race 2 at the {venue.name} in {grid.ord} and finished it in first, which is very much the right way round.",
+      "tones": [
+        "neutral",
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.009",
+      "t": "{driver.name} was in irresistible form in Race 2 at the {venue.name}, picking off car after car from {grid.ord} on the grid before taking the flag for {team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.010",
+      "t": "Bumpers, elbows and a lot of nerve: {driver.name} picked {driver.his} way through from {grid.ord} to win the reverse-grid race at the {venue.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.011",
+      "t": "Lap after lap {driver.name} found a gap where there seemed to be none, and by the flag {driver.he} had turned {grid.ord} on the grid into victory at the {venue.name}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.012",
+      "t": "{driver.name} was the star of round {round}: a scything reverse-grid drive from {grid.ord} that had the whole {team.name} garage celebrating at the {venue.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.013",
+      "t": "Race 2 at the {venue.name} was a [[brawl|scramble|free-for-all]] from the first corner, and {driver.name} came out of it in front after starting {grid.ord}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.014",
+      "t": "{driver.name} held off a late charge from {rival.name} to win Race 2 at the {venue.name} by {gap}, completing a climb from {grid.ord} on the reverse grid.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.015",
+      "t": "Three-wide into the first braking zone, contact through the opening sequence, a scramble for every inch: Race 2 at the {venue.name} had it all, and {driver.name} came through from {grid.ord} to win.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.016",
+      "t": "The reverse grid did exactly what it was designed to do at the {venue.name}, and the cars at the front made a mess of it, leaving {driver.name} to win Race 2 from {grid.ord}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.017",
+      "t": "{driver.name} won Race 2 at the {venue.name} from {grid.ord}, though the result owed as much to clumsy driving ahead as to {driver.his} own pace.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.018",
+      "t": "Race 2 at the {venue.name} featured more [[bent panels|door rubbing|bodywork damage]] than clean passing, and {driver.name}, from {grid.ord}, was the one left standing.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.019",
+      "t": "Inverting the grid is supposed to make life hard for the quick drivers. {driver.name} won Race 2 at the {venue.name} from {grid.ord} anyway.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.020",
+      "t": "{driver.name} spent Race 2 at the {venue.name} politely declining to stay where the reverse grid had put {driver.him}, and finished it on the top step.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.021",
+      "t": "In a subdued paddock at the {venue.name}, {driver.name} took a measured Race 2 victory from {grid.ord} on the grid for {team.name}.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.022",
+      "t": "There was little celebration from {driver.name} after Race 2 at the {venue.name}, a long and attritional win from {grid.ord} that {driver.he} called simply a job done.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.023",
+      "t": "The win from {grid.ord} by {driver.name} in Race 2 at the {venue.name} has the {league.short} paddock wondering whether {team.name} has found something.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.024",
+      "t": "Was it the reverse grid, or is {driver.name} simply getting faster? {driver.He} won Race 2 at the {venue.name} from {grid.ord}, and that question will follow {driver.him} to the next round.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.025",
+      "t": "If {driver.name} can win from {grid.ord} at the {venue.name}, the rest of the {league.short} field may need to rethink what counts as a safe lead.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.026",
+      "t": "With the top eight inverted for Race 2, {driver.name} lined up {grid.ord} at the {venue.name} and came away with the win.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.027",
+      "t": "Standing water, a crowded inverted grid and almost no visibility in the spray: {driver.name} came through all of it from {grid.ord} to win Race 2 at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.l.028",
+      "t": "A wet Race 2 at the {venue.name} caught out several of the front-row starters, and {driver.name} picked through the wreckage from {grid.ord} to win.",
+      "tones": [
+        "neutral",
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": "touring_reverse_grid_win.d.001",
+      "t": "{driver.last} now has {driver.points} points and sits {driver.pos.ord} in the {league.short} standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.002",
+      "t": "{rival.name} finished second, {gap} behind.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.003",
+      "t": "The {league.short} inverts the Race 1 top eight for every second race, a rule designed to give the midfield a shot at the front.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.004",
+      "t": "Race 2 pays the same points as Race 1, so a reverse-grid win counts in full toward the title.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.005",
+      "t": "Championship position sets next round's success ballast, so the points come with a little extra weight for {driver.last}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.006",
+      "t": "{driver.last} took the lead from {rival.last} [[in the closing laps|with a handful of laps to go|around half distance]].",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.007",
+      "t": "{team.principal} credited the {team.short} engineers for a car that was kind to its tyres over a long run.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.008",
+      "t": "Most reverse-grid races are decided on the first lap, and {driver.last} came through it without a mark on the car.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.009",
+      "t": "Race 1 had gone the way of the front-runners, but the inverted grid turned the second race into a different contest.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.010",
+      "t": "{driver.last} heads to the next round {driver.pos.ord} in the standings, {points.behind} points off the lead.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "isLeader": [
+          false
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.d.011",
+      "t": "{driver.natAdj} flags were out in force at {venue.short} as {driver.last} moved forward.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.012",
+      "t": "The next round of the {league.name} brings fresh ballast and another inverted grid.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.013",
+      "t": "A safety-car period [[bunched the field|wiped out the gaps]] at half distance, but {driver.last} kept {driver.his} nerve at the restart.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.014",
+      "t": "Pole in qualifying earns a bonus point, but the Race 2 grid is set by the Race 1 result, not by lap time.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.015",
+      "t": "Stewards reviewed several contact incidents after the race, and time penalties could still reshuffle the minor places.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.016",
+      "t": "Rain made tyre choice a gamble before the start, and {driver.last} and {team.short} called it right.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.d.017",
+      "t": "Contact in the opening laps put several front-row starters on the back foot, and the race never settled back into its original order.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    }
+  ],
+  "quotes": []
+}

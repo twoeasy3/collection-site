@@ -1,0 +1,295 @@
+{
+  "event": "endurance_crew_hero",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "endurance_crew_hero.h.001",
+      "t": "{driver.last} the standout as {team.short} shines at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.002",
+      "t": "{driver.name} carries the {team.short} car through {venue.hours} hours",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.003",
+      "t": "Long stints from {driver.last} lift {team.name} at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.004",
+      "t": "{driver.last} anchors the {team.short} crew in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.005",
+      "t": "Iron stint! {driver.last} [[drags|hauls|powers]] {team.short} to the front",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.006",
+      "t": "{driver.last} delivers a stint masterclass at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.007",
+      "t": "One driver, endless laps: {driver.last} is the hero of the {venue.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.008",
+      "t": "Stint after stint, {driver.last} never blinks",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.009",
+      "t": "{driver.last} rescues the {team.short} race after a nightmare start",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.010",
+      "t": "With the crew stretched thin, {driver.last} digs deep at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.011",
+      "t": "{driver.last} takes back the time {team.short} lost in the pits",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.012",
+      "t": "Through traffic and trouble, {driver.last} keeps {team.short} alive",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.013",
+      "t": "{driver.last} drives so much that {teammate.last} briefly forgets the car",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.014",
+      "t": "{team.short} meant to share the driving; {driver.last} had other ideas",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.015",
+      "t": "{driver.last} logs more laps than some crews at {venue.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.h.016",
+      "t": "The {team.short} stint plan, as rewritten by {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "endurance_crew_hero.l.001",
+      "t": "{driver.name} was the driving force behind the {team.name} result at {venue.short}, completing the lion's share of the laps across {venue.hours} hours.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.002",
+      "t": "Few drivers did more at {venue.short} than {driver.name}, who took on extra stints for {team.name} and kept the lap times remarkably consistent.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.003",
+      "t": "{driver.name} handled the opening stint, the toughest middle phase and the run to the flag as {team.name} completed round {round} of the {league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.004",
+      "t": "The {team.short} car owed much of its result at {venue.short} to {driver.name}, the crew member the team turned to whenever the race got difficult.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.005",
+      "t": "Asked to run longer than planned, {driver.name} responded with the most consistent stints of anyone in {driver.his} class at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.006",
+      "t": "{driver.name} put in a heroic shift for {team.name} at {venue.short}, triple-stinting the tyres and still lapping faster at the end than at the start.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.007",
+      "t": "It was a drive that will be talked about for seasons: {driver.name} carried {team.name} at {venue.short}, and the timing sheets prove it.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.008",
+      "t": "{driver.name} was untouchable in every stint {driver.he} drove at {venue.short}, turning a solid {team.short} car into a genuine contender.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.009",
+      "t": "When the {team.short} car dropped down the order after an early spin, it was {driver.name} who climbed back into the seat and dragged it forward again.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.010",
+      "t": "Running short of fresh legs and with the rain closing in, {team.name} sent {driver.name} out for another stint, and {driver.he} delivered at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.011",
+      "t": "A slow driver change and a damaged nose had {team.name} on the back foot at {venue.short}, until {driver.name} took over and clawed the deficit back.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.012",
+      "t": "{driver.name} drove so many of the {team.short} laps at {venue.short} that {teammate.name} could have been forgiven for checking whether {driver.he} was still on the entry list.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.013",
+      "t": "{team.name} arrived at {venue.short} with a carefully balanced stint plan and left with one that mostly said \"{driver.last}\".",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.l.014",
+      "t": "Endurance racing is a team sport, {team.name} insists, though at {venue.short} it looked a lot like a {driver.last} solo project.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "endurance_crew_hero.d.001",
+      "t": "{driver.last} spent more time in the car than any of {driver.his} crewmates.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.002",
+      "t": "{teammate.last} praised the effort, saying the car had rarely been in safer hands.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.003",
+      "t": "The crew's data showed {driver.last} within a few tenths of {driver.his} own best lap even deep into a third consecutive stint.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.004",
+      "t": "Short-crewed cars carry a time penalty over a long race, which makes the performance all the more impressive.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.005",
+      "t": "{driver.last} also took the car through the worst of the rain, when several rivals pitted for safety.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.006",
+      "t": "Every member of the crew receives the same points, but nobody at {team.short} doubts who earned the biggest share.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.007",
+      "t": "The effort moves {driver.last} to {driver.pos.ord} in the drivers' standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "endurance_crew_hero.d.008",
+      "t": "{driver.last} described the closing stint as the hardest {driver.he} has driven in {driver.his} career.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    }
+  ],
+  "quotes": []
+}

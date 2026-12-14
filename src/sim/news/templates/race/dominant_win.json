@@ -1,0 +1,1001 @@
+{
+  "event": "dominant_win",
+  "family": "race",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "dominant_win.h.001",
+      "t": "{driver.last} wins by {gap} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.002",
+      "t": "Commanding victory for {driver.name} in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.003",
+      "t": "{driver.last} leads from start to finish at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.004",
+      "t": "{team.name} driver {driver.last} dominates round {round} of the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.005",
+      "t": "In a league of {driver.his} own: {driver.last} [[crushes|demolishes|annihilates]] the field at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.006",
+      "t": "{gap}! {driver.last} [[romps|rockets|cruises]] to a crushing win",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.007",
+      "t": "Total control: {driver.last} makes the {venue.name} look easy",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.008",
+      "t": "Nobody could live with {driver.last} at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.009",
+      "t": "{driver.last} turns round {round} into a one-car show",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.010",
+      "t": "{driver.last} leaves {rival.last} in the dust at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.011",
+      "t": "The gap kept growing: {driver.last} wins round {round} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.012",
+      "t": "{driver.last} sends a thunderous message to the {league.short} at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.013",
+      "t": "A statement at the {venue.name}: {driver.last} by a distance",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.014",
+      "t": "{driver.last} wins by {gap} and exposes a field with no answers",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.015",
+      "t": "Rivals humbled as {driver.last} wins at the {venue.name} by {gap}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.016",
+      "t": "{rival.last} nowhere near as {driver.last} romps clear at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.017",
+      "t": "Something has to change: {driver.last} wins round {round} at a canter",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.018",
+      "t": "{driver.last} wins at the {venue.name}; the others are still arriving",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.019",
+      "t": "Spotted at the {venue.name}: {driver.last}, alone, as usual",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.020",
+      "t": "{driver.last} wins by {gap}, finds time for a coffee",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.021",
+      "t": "Round {round} was a race for second, and {rival.last} won it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.022",
+      "t": "{driver.last} wins by {gap}, and the field can only watch",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.023",
+      "t": "A lonely afternoon at the front for {driver.last} at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.024",
+      "t": "For the rest of the field, round {round} was a long, sobering lesson",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.025",
+      "t": "{driver.last} rolls on, and the gap to the others grows harder to ignore",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.026",
+      "t": "Can anyone touch {driver.last} after a {gap} win at the {venue.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.027",
+      "t": "Is the {league.short} already over? {driver.last} wins by {gap}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.028",
+      "t": "{driver.last}'s rout at the {venue.name} has rivals asking what they are missing",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.029",
+      "t": "Domination at the {venue.name}: how long can {driver.last} keep this up?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "dominant_win.h.030",
+      "t": "{driver.last} leads every lap at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.031",
+      "t": "Pole, every lap and the win: {driver.last} dominates at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.032",
+      "t": "{driver.last} laps the backmarkers and leaves {rival.last} {gap} behind",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.033",
+      "t": "{driver.last} never even needed the boost zones at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.034",
+      "t": "{driver.last} owns the {venue.name} by {gap}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.035",
+      "t": "{driver.last} wins at the {venue.name}; mirrors reported unused",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.h.036",
+      "t": "{driver.last} and crew win by {gap} after {venue.hours} hours at {venue.circuit}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.037",
+      "t": "Stint after stint, {team.name} pull clear at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.038",
+      "t": "{team.name} crew lap the field on the way to victory at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.039",
+      "t": "Night falls, gap grows: {driver.last} dominates at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.040",
+      "t": "No driver change could slow {team.name} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.041",
+      "t": "{driver.last} and crew win at the {venue.name}, and nobody else was even close",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.h.042",
+      "t": "{driver.last} wins at the {venue.name} by {gap} across {venue.stages} stages",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.043",
+      "t": "{driver.last} and {codriver.last} top stage after stage at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.044",
+      "t": "Fastest everywhere: {driver.last} leaves the {venue.name} in pieces",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.045",
+      "t": "{driver.last} turns the stages at the {venue.name} into a solo run",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.046",
+      "t": "{driver.last} cruises through the final stages with {gap} in hand",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.047",
+      "t": "Pace notes optional: {driver.last} wins at the {venue.name} by {gap}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.h.048",
+      "t": "No paint swapped: {driver.last} runs away with it at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.049",
+      "t": "{driver.last} escapes the scrum and wins at the {venue.name} by {gap}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.050",
+      "t": "While the pack brawled, {driver.last} disappeared up the road at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.051",
+      "t": "{driver.last} is untouchable on the touring car grid at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.052",
+      "t": "Clean air all race for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.053",
+      "t": "The only car at the {venue.name} without a scratch belongs to the winner, {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.h.054",
+      "t": "Perfect angle, perfect line: {driver.last} dominates at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.h.055",
+      "t": "{driver.last} wins every battle on the way to victory at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.h.056",
+      "t": "{driver.last} leaves the judges no choice at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.h.057",
+      "t": "Smoke show! {driver.last} sweeps the bracket at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.h.058",
+      "t": "{driver.last} beats {rival.last} by {gap} in a one-sided final",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.h.059",
+      "t": "{driver.last} wins at the {venue.name}; the judges barely needed to confer",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "dominant_win.l.001",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name} by {gap}, the biggest margin of the day.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "dominant_win.l.002",
+      "t": "{driver.name} led from the opening moments at the {venue.name} and was {gap} clear of {rival.name} at the finish.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "dominant_win.l.003",
+      "t": "There was no stopping {driver.name} at the {venue.name}, where the {team.name} driver won round {round} by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "dominant_win.l.004",
+      "t": "Round {round} of the {league.short} at the {venue.name} was won by {driver.name}, who finished {gap} ahead of the nearest challenger, {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "dominant_win.l.005",
+      "t": "With a winning margin of {gap}, {driver.name} delivered one of the clearest results of the {league.short} season at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "dominant_win.l.006",
+      "t": "{driver.name} was in a different postcode at the {venue.name}, winning by {gap} and making it look effortless.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "dominant_win.l.007",
+      "t": "Mighty, mighty {driver.name}: the {team.name} star crushed round {round} at the {venue.name}, {gap} up the road from {rival.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "dominant_win.l.008",
+      "t": "If anyone doubted {driver.name}, the {venue.name} settled it: a {gap} victory and not a single moment of trouble.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "dominant_win.l.009",
+      "t": "Pure domination. {driver.name} owned the {venue.name} from the first moment, and {rival.name} could only watch the gap grow to {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "dominant_win.l.010",
+      "t": "By halfway the result was obvious, and by the finish {driver.name} was {gap} clear of {rival.name} at the {venue.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "dominant_win.l.011",
+      "t": "The {league.short} chasing pack threw everything at {driver.name} at the {venue.name}, and none of it landed. The margin: {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "dominant_win.l.012",
+      "t": "{driver.name} broke {rival.name} early at the {venue.name} and kept pulling away to win round {round} by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "dominant_win.l.013",
+      "t": "A {gap} margin at the {venue.name} says as much about the field as it does about {driver.name}, who won round {round} at a stroll.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "dominant_win.l.014",
+      "t": "{driver.name} was excellent at the {venue.name}. The opposition, led by a distant {rival.name}, was not.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "dominant_win.l.015",
+      "t": "Rivals will need more than excuses after {driver.name} beat them by {gap} at the {venue.name}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "dominant_win.l.016",
+      "t": "{driver.name} won at the {venue.name} by {gap}, which in some sports would count as a different event.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "dominant_win.l.017",
+      "t": "{rival.name} finished second at the {venue.name}, technically in the same race as winner {driver.name}, who was {gap} ahead.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "dominant_win.l.018",
+      "t": "Broadcasters at the {venue.name} ran out of ways to show {driver.name} alone at the front; the final margin was {gap}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "dominant_win.l.019",
+      "t": "For everyone but {driver.name}, round {round} at the {venue.name} was a long, humbling day; the winner was {gap} clear.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "dominant_win.l.020",
+      "t": "{driver.name} won quietly and completely at the {venue.name}, leaving the rest of the {league.short} to reflect on a {gap} deficit.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "dominant_win.l.021",
+      "t": "{driver.name} won at the {venue.name} by {gap}, and the question is no longer who wins the {league.short} but whether anyone can make it close.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.l.022",
+      "t": "A {gap} win at the {venue.name} for {driver.name} will have rival teams poring over data, and perhaps reconsidering their plans.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.l.023",
+      "t": "{driver.name} and {codriver.name} won at the {venue.name} by {gap}, topping the times on stage after stage.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.l.024",
+      "t": "The {team.name} crew of {driver.name} controlled the {venue.name} and won by {gap}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.l.025",
+      "t": "{driver.name} won every battle in the bracket at the {venue.name}, beating {rival.name} by {gap} in the final.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "dominant_win.l.026",
+      "t": "{driver.name} won the {venue.name} by {gap}, leading from the first corner to the flag.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "dominant_win.l.027",
+      "t": "{driver.name} escaped the usual touring car chaos at the {venue.name} to win by {gap}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "dominant_win.d.001",
+      "t": "The winning margin was {gap}, with {rival.name} the best of the rest.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.002",
+      "t": "{driver.last} now sits {driver.pos.ord} in the standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.003",
+      "t": "It is a result that will lift spirits at {team.name}, where {team.principal} has asked for exactly this.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.004",
+      "t": "Wins this season for {driver.last}: {driver.wins}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.005",
+      "t": "Rounds still to run in {season.label}: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.006",
+      "t": "{driver.name} is {driver.age} and drives car number {driver.number}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.007",
+      "t": "Teammate {teammate.name} could only watch the winning car disappear like everyone else.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.008",
+      "t": "{rival.last} is {rival.pos.ord} in the championship after the round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.009",
+      "t": "{driver.last} spent the closing stages managing the car rather than racing anyone.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.010",
+      "t": "Margins like this have been rare in the {league.short}, which makes the result stand out.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "dominant_win.d.011",
+      "t": "From {grid.ord} on the grid, {driver.last} was leading inside the opening lap.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "gp",
+        "touring"
+      ]
+    },
+    {
+      "id": "dominant_win.d.012",
+      "t": "All {venue.stages} stages were completed, with {codriver.last} reading clean notes throughout.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "dominant_win.d.013",
+      "t": "Each driver in the crew put in a faultless stint, and the car never missed a beat.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "dominant_win.d.014",
+      "t": "Judges scored {driver.last} ahead on line, angle and style in every head-to-head.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "quotes": []
+}

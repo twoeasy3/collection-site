@@ -1,0 +1,236 @@
+{
+  "event": "title_decider_preview",
+  "family": "arc",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "title_decider_preview.h.001",
+      "t": "Title decider: {driver.last} leads {rival.last} by {points.ahead} into the final round",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.002",
+      "t": "{venue.name} will crown the {league.short} champion",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.003",
+      "t": "{league.short} finale preview: {driver.last} versus {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.004",
+      "t": "Just {points.ahead} between {driver.last} and {rival.last} with one round left",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.005",
+      "t": "All on the line at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.006",
+      "t": "One round, two contenders, one {league.short} crown",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.007",
+      "t": "Showdown at {venue.short}: {driver.last} and {rival.last} go for the title",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.008",
+      "t": "{rival.last} needs something special at {venue.short} to overturn the deficit",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.009",
+      "t": "Everything comes down to {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.010",
+      "t": "Can {rival.last} overturn a deficit of {points.ahead} at {venue.short}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.011",
+      "t": "Will nerves decide the {league.short} title?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.012",
+      "t": "Has {driver.last} done enough? The {league.short} finale will tell",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.013",
+      "t": "Who blinks first at {venue.short}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.014",
+      "t": "Finale fever: the {league.short} title race goes the distance",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.015",
+      "t": "Box office: {driver.last} and {rival.last} take the title fight to the wire",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.016",
+      "t": "The {league.short} saved its best for last",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_decider_preview.h.017",
+      "t": "Title-race thriller heads for a grand finale at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "title_decider_preview.l.001",
+      "t": "The {league.name} title will be settled at {venue.short}, where {driver.name} arrives {points.ahead} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.002",
+      "t": "{driver.name} leads the {league.name} by {points.ahead} going into the final round, with {rival.name} the closest challenger.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.003",
+      "t": "Round {round} at {venue.short} is the last of the season, and the {league.short} title is still open: {driver.name} leads {rival.name} by {points.ahead}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.004",
+      "t": "A long {league.name} season comes down to a single round at {venue.short}, with {driver.name} and {rival.name} separated by {points.ahead}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.005",
+      "t": "{team.name}'s {driver.name} heads to the {league.short} finale at {venue.short} holding a lead of {points.ahead} over {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.006",
+      "t": "One more round. {driver.name} has a lead of {points.ahead}; {rival.name} has nothing left to lose. {venue.name} decides it.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.007",
+      "t": "The equation is simple and brutal. {driver.name} leads by {points.ahead}, and at {venue.short} {rival.name} must take everything on offer.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.008",
+      "t": "{driver.name} and {rival.name} have traded blows all season. At {venue.short}, only one of them leaves as {league.short} champion.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.009",
+      "t": "Is a lead of {points.ahead} enough? {driver.name} will find out at {venue.short}, with {rival.name} ready to pounce on any slip.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.010",
+      "t": "The paddock is split on whether {rival.name} can overturn a deficit of {points.ahead} in the {league.name} finale at {venue.short}.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "title_decider_preview.l.011",
+      "t": "The {league.name} could not have scripted it better: {driver.name} against {rival.name}, one round, winner takes the title.",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "title_decider_preview.d.001",
+      "t": "{driver.last} has {driver.points} points; {rival.last} has {rival.points}."
+    },
+    {
+      "id": "title_decider_preview.d.002",
+      "t": "{venue.name} hosts the final round of the {year} {league.short} season."
+    },
+    {
+      "id": "title_decider_preview.d.003",
+      "t": "{driver.last} can afford a measured approach; {rival.last} cannot."
+    },
+    {
+      "id": "title_decider_preview.d.004",
+      "t": "{rival.last}'s {rival.team} camp will be pushing for maximum points."
+    },
+    {
+      "id": "title_decider_preview.d.005",
+      "t": "{team.principal} will want {team.name} to keep things calm heading into the decider."
+    },
+    {
+      "id": "title_decider_preview.d.006",
+      "t": "A single retirement for either contender could settle the matter."
+    },
+    {
+      "id": "title_decider_preview.d.007",
+      "t": "Whatever happens, the {league.short} will crown its champion at {venue.short}."
+    }
+  ],
+  "quotes": []
+}

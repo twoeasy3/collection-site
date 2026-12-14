@@ -1,0 +1,787 @@
+{
+  "event": "renewal",
+  "family": "transfer",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "renewal.h.001",
+      "t": "{driver.last} extends with [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.002",
+      "t": "{driver.name} [[signs a new deal|renews|commits {driver.his} future]] at {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.003",
+      "t": "[[{team.short}|{team.name}]] keep {driver.last} for {years} more [[years|seasons]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.004",
+      "t": "New contract for {driver.last} at [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.005",
+      "t": "{driver.last} stays put: {years}-year renewal at [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.006",
+      "t": "Contract extension confirmed for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.007",
+      "t": "{team.name} tie down {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.008",
+      "t": "{driver.last} and [[{team.short}|{team.name}]] agree fresh terms",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.009",
+      "t": "{driver.last} remains a [[{team.short}|{team.name}]] driver",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.010",
+      "t": "Renewal: {driver.last} committed to [[{team.short}|{team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.011",
+      "t": "[[{team.short}|{team.name}]] lock in {driver.last}, and the future looks bright",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.012",
+      "t": "Huge news for [[{team.short}|{team.name}]] as {driver.last} commits long term",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.013",
+      "t": "{driver.last} pledges {driver.his} future to [[{team.short}|{team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.014",
+      "t": "Staying power! {driver.last} renews with [[{team.short}|{team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.015",
+      "t": "{driver.last} renews, the moving boxes go back in the loft",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.016",
+      "t": "{driver.last} decides the grass at [[{team.short}|{team.name}]] is green enough",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.017",
+      "t": "Rival teams sigh as {driver.last} signs on again at [[{team.short}|{team.name}]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.018",
+      "t": "{driver.last} extends at [[{team.short}|{team.name}]]; the rumour mill files for overtime",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.019",
+      "t": "No change of address for {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.020",
+      "t": "Is {driver.last}'s new [[{team.short}|{team.name}]] deal a sign of things to come?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.021",
+      "t": "{driver.last} renewal: loyalty, or lack of offers?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.022",
+      "t": "What does {driver.last}'s extension mean for the [[{team.short}|{team.name}]] line-up?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.023",
+      "t": "{driver.last} stays, but for how long?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.024",
+      "t": "[[{team.short}|{team.name}]] reward {driver.last} with a new deal. Was it earned?",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.025",
+      "t": "{driver.last} renewal looks generous on current form",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.026",
+      "t": "[[{team.short}|{team.name}]] stick with {driver.last} despite a patchy campaign",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.027",
+      "t": "Safe choice, small ambition: [[{team.short}|{team.name}]] renew {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.028",
+      "t": "Rival bids rebuffed: {driver.last} commits to [[{team.short}|{team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.029",
+      "t": "{driver.last} turns down the market and stays with [[{team.short}|{team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.030",
+      "t": "Just in time: [[{team.short}|{team.name}]] secure {driver.last} before the window bites",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.h.031",
+      "t": "{driver.last} chooses home: a new deal at [[{team.short}|{team.name}]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "renewal.l.001",
+      "t": "{driver.name} has agreed a new {years}-year contract with {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.002",
+      "t": "{team.name} have extended the deal of {driver.name}, who was entering the final stage of {driver.his} previous contract.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.003",
+      "t": "{driver.name} will remain with {team.name} after both parties agreed a {years}-year renewal worth {salary}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.004",
+      "t": "Contract talks between {driver.name} and {team.name} ended in agreement today, with a {years}-year extension signed.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.005",
+      "t": "The {league.name} line-up at {team.name} stays settled after {driver.name} renewed for {years} [[years|seasons]].",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.006",
+      "t": "With {driver.his} previous deal due to expire, {driver.name} has committed to {team.name} on fresh terms.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.007",
+      "t": "{team.name} confirmed today that {driver.name} has signed an extension, keeping the {driver.natAdj} [[racer|driver]] at the team.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.008",
+      "t": "{driver.name}, {driver.age}, has renewed with {team.name} on a {years}-year deal.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.009",
+      "t": "Team principal {team.principal} has secured a new {years}-year contract for {driver.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.010",
+      "t": "{driver.name} has signed an extension at {team.name}, ending any talk of a move this window.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.011",
+      "t": "A new deal for {driver.name} at {team.name} runs for {years} [[years|seasons]] at a salary of {salary}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.012",
+      "t": "{team.name} moved to keep {driver.name} before rival teams could make their pitch.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.013",
+      "t": "{team.name} have secured one of their key assets, with {driver.name} signing a {years}-year extension.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.014",
+      "t": "It is the news {team.name} supporters wanted: {driver.name} is staying, on a {years}-year deal.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.015",
+      "t": "{driver.name} has backed the {team.name} project with a new contract, and the team are building around {driver.him}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.016",
+      "t": "After weeks of everyone else speculating about {driver.his} future, {driver.name} has quietly signed a new deal at {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.017",
+      "t": "{driver.name} considered the wider market, glanced at the alternatives, and then renewed with {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.018",
+      "t": "The rumour-mongers can stand down: {driver.name} has extended {driver.his} stay at {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.019",
+      "t": "{driver.name} has renewed with {team.name}, though the length of the deal has some wondering about a release clause.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.020",
+      "t": "A {years}-year extension keeps {driver.name} at {team.name}, for now. The market rarely stays quiet for long.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.021",
+      "t": "{driver.name} has signed on again at {team.name}. The real question is whether the team can give {driver.him} a winning car.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.022",
+      "t": "{team.name} have renewed {driver.name} on {salary}, a sum that looks generous measured against recent results.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.023",
+      "t": "Re-signing {driver.name} was the easy option for {team.name}. Whether it was the right one is another matter.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.024",
+      "t": "{driver.name} gets a new {years}-year deal at {team.name}, despite a campaign that rarely threatened the front.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.025",
+      "t": "With rival interest growing, {team.name} acted just in time: {driver.name} has signed a {years}-year extension.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.026",
+      "t": "The decision came late, but it came: {driver.name} is staying at {team.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.l.027",
+      "t": "{driver.name} had options elsewhere. In the end, {driver.he} chose {team.name} once more.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "renewal.d.001",
+      "t": "The new contract is worth {salary} and runs for {years} [[years|seasons]].",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.002",
+      "t": "{driver.last} has made {starts} starts for the team so far.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.003",
+      "t": "{driver.He} currently sits {driver.pos.ord} in the {league.short} standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.004",
+      "t": "Team principal {team.principal} described the renewal as a priority.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.005",
+      "t": "Rival teams had been monitoring {driver.his} situation.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.006",
+      "t": "The extension keeps the {team.short} line-up unchanged for now.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.007",
+      "t": "At {driver.age}, {driver.last} is entering what should be {driver.his} peak years.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.008",
+      "t": "The deal includes a release clause, though its value was not made public.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.009",
+      "t": "{driver.last} has {wins} wins to {driver.his} name in the series.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.010",
+      "t": "Terms were agreed before the market reached its final days.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.011",
+      "t": "Neither party disclosed performance bonuses.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.012",
+      "t": "{team.name} race in the {league.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "renewal.d.013",
+      "t": "The renewal was one of several the team is believed to be working on.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical",
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

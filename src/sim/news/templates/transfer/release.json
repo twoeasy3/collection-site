@@ -1,0 +1,460 @@
+{
+  "event": "release",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "release.h.001",
+      "t": "[[{team.short}|{team.name}]] release {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.002",
+      "t": "{driver.name} leaves {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.003",
+      "t": "{driver.last} and [[{team.short}|{team.name}]] part ways",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.004",
+      "t": "{driver.last} becomes a free agent after [[{team.short}|{team.name}]] exit",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.005",
+      "t": "{team.name} confirm {driver.last} departure",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.006",
+      "t": "{driver.last} is now available, as they say, for parties and functions",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.007",
+      "t": "[[{team.short}|{team.name}]] return {driver.last} to the market, receipt not included",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.008",
+      "t": "{driver.last} gets the gentle handshake from [[{team.short}|{team.name}]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.009",
+      "t": "{driver.last} clears the locker at [[{team.short}|{team.name}]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.010",
+      "t": "End of the road at [[{team.short}|{team.name}]] for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.011",
+      "t": "Quiet farewell as {driver.last} leaves [[{team.short}|{team.name}]]",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.012",
+      "t": "{driver.last} faces an uncertain future after [[{team.short}|{team.name}]] release",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.013",
+      "t": "No new deal for {driver.last} at [[{team.short}|{team.name}]]",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.014",
+      "t": "[[{team.short}|{team.name}]] cut {driver.last} loose",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.015",
+      "t": "{driver.last} pays the price for a lean season",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.016",
+      "t": "[[{team.short}|{team.name}]] show {driver.last} the door",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.017",
+      "t": "Not good enough: [[{team.short}|{team.name}]] drop {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.018",
+      "t": "Where next for released {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.019",
+      "t": "{driver.last} released, and the vultures are circling",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.020",
+      "t": "Free agent {driver.last}: who makes the first call?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.h.021",
+      "t": "{driver.last} on the open market. Bargain or warning sign?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "release.l.001",
+      "t": "{team.name} have released {driver.name}, who becomes a free agent with immediate effect.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.002",
+      "t": "{driver.name} has left {team.name} after the team decided not to continue the contract.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.003",
+      "t": "The {league.name} outfit {team.name} confirmed today that {driver.name} will not be part of their plans.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.004",
+      "t": "{driver.name}, {driver.age}, is on the market after {driver.his} release by {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.005",
+      "t": "{team.name} and {driver.name} have parted company, freeing a seat in the {league.short} line-up.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.006",
+      "t": "A seat has opened at {team.name} following the release of {driver.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.007",
+      "t": "{team.name} have decided they can manage without {driver.name}, who is now free to prove them wrong elsewhere.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.008",
+      "t": "{driver.name} has been handed back to the free-agent pool by {team.name}, with thanks and a firm handshake.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.009",
+      "t": "It is a difficult day for {driver.name}, released by {team.name} and now facing an anxious wait for a new seat.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.010",
+      "t": "{driver.name} leaves {team.name} without a farewell lap, the release confirmed in a brief statement.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.011",
+      "t": "{team.name} have run out of patience with {driver.name}, releasing the {driver.natAdj} [[racer|driver]] after a campaign that fell short.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.012",
+      "t": "Results did not come, and neither did a new contract: {team.name} have released {driver.name}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.013",
+      "t": "{driver.name} has been released by {team.name}, and several teams are understood to be weighing an approach.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.l.014",
+      "t": "Now a free agent, {driver.name} could become one of the cheaper options on the market.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "release.d.001",
+      "t": "{driver.last} made {starts} starts during {driver.his} time with the team.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.002",
+      "t": "{driver.He} leaves with {wins} wins to {driver.his} name in the series.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.003",
+      "t": "The team did not name a replacement.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.004",
+      "t": "Team principal {team.principal} thanked {driver.last} for {driver.his} efforts.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.005",
+      "t": "{driver.last} is free to negotiate with any team.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.006",
+      "t": "The release takes effect immediately.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "release.d.007",
+      "t": "Free agents unsigned for three windows usually drift into retirement.",
+      "tones": [
+        "neutral",
+        "wry",
+        "somber",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

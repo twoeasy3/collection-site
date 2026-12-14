@@ -1,0 +1,550 @@
+{
+  "event": "illness",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "illness.h.001",
+      "t": "{driver.last} withdrawn through illness",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.002",
+      "t": "Illness rules {driver.last} out of the next round",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.003",
+      "t": "Unwell {driver.last} misses out",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.004",
+      "t": "Medical advice keeps {driver.last} out of the car",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.005",
+      "t": "{team.name} without {driver.last} after illness",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.006",
+      "t": "Next round off for {driver.last} as illness strikes",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.007",
+      "t": "Bad timing: illness sidelines {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.008",
+      "t": "Forced to miss out: {driver.last} falls ill",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.009",
+      "t": "Frustration for {driver.last} after a bout of illness",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.010",
+      "t": "From the sidelines, an unwell {driver.last} watches on",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.011",
+      "t": "Rest ordered for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.012",
+      "t": "{driver.last} beaten by a bug, not a rival",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.013",
+      "t": "The one opponent {driver.last} could not outpace: a [[stomach bug|virus|heavy cold]]",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.014",
+      "t": "Race seat swapped for rest and fluids: {driver.last} unwell",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.015",
+      "t": "Germs 1, {driver.last} 0",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.h.016",
+      "t": "Told to rest up, not race: {driver.last} benched by a bug",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "illness.l.001",
+      "t": "{driver.name} has been withdrawn from the next round of the {league.name} through illness, {team.name} confirmed.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.002",
+      "t": "Illness has ruled {driver.name} out of the coming round, with the {team.name} driver advised to rest and recover.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.003",
+      "t": "{driver.name} will not race in the next round after falling ill, and is expected back once fully recovered.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.l.004",
+      "t": "A [[virus|stomach bug|bout of illness]] has kept {driver.name} out of the {team.name} car for the coming round.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.005",
+      "t": "Doctors advised {driver.name} against racing after the {team.name} driver reported feeling unwell.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.006",
+      "t": "{driver.name} is unwell and will miss the next round. The team expects the {driver.natAdj} driver back soon.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.natAdj"
+      ]
+    },
+    {
+      "id": "illness.l.007",
+      "t": "It is a precautionary decision: {driver.name} is under the weather, and {team.name} has opted to keep {driver.him} out of the car.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.008",
+      "t": "{driver.name}'s season takes an unwelcome pause after illness forced the {team.name} driver to withdraw.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.009",
+      "t": "Illness has struck the {team.name} camp, with {driver.name} forced to step aside for the coming round.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.l.010",
+      "t": "{driver.name} will rest rather than race, leaving {team.name} to call on cover for the next round.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.011",
+      "t": "Frustrated but sensible, {driver.name} has accepted medical advice to sit out the next round while recovering from illness.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.l.012",
+      "t": "{driver.name} has spent the season dodging rivals; dodging a [[virus|bug]] proved harder. The {team.name} driver will miss the next round.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "illness.l.013",
+      "t": "The thermometer had the final say. {driver.name} is unwell and out of the next round for {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "illness.d.001",
+      "t": "The team said the illness is not thought to be serious.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "illness.d.002",
+      "t": "{driver.last} will be assessed day by day.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.d.003",
+      "t": "Cover for the seat will be confirmed before the round begins.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "illness.d.004",
+      "t": "{driver.He} sent a message thanking fans for their support.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.d.005",
+      "t": "Rest and fluids are the prescription, according to the team.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "illness.d.006",
+      "t": "Missing a round costs {driver.last} the chance to add to a tally of {driver.points} points.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.points"
+      ]
+    },
+    {
+      "id": "illness.d.007",
+      "t": "Team-mates and rivals alike wished {driver.last} a quick recovery.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "illness.d.008",
+      "t": "Only one round should be missed, according to the team.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "when": {
+        "rounds.out": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "illness.d.009",
+      "t": "{driver.last} is expected to be out for {rounds.out} rounds.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "rounds.out"
+      ],
+      "when": {
+        "rounds.out": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ],
+  "quotes": []
+}
