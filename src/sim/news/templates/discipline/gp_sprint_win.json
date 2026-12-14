@@ -1,0 +1,313 @@
+{
+  "event": "gp_sprint_win",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "gp_sprint_win.h.001",
+      "t": "{driver.last} [[wins|takes|claims]] the sprint at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.002",
+      "t": "Sprint victory for {driver.last} at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.003",
+      "t": "{driver.name} heads the {league.short} sprint field in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.004",
+      "t": "{team.short} driver {driver.last} first home in the {venue.short} sprint",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.005",
+      "t": "{driver.last} banks eight sprint points ahead of the main event",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.006",
+      "t": "{venue.short} sprint goes to {driver.last}, {rival.last} second",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.007",
+      "t": "{driver.last} [[lights up|tears up|owns]] the {venue.short} sprint",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.008",
+      "t": "Lights out, game over: {driver.last} storms the sprint",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.009",
+      "t": "Pure pace! {driver.last} leaves the sprint field in {driver.his} mirrors",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.010",
+      "t": "{driver.last} turns the {venue.short} sprint into a solo show",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.011",
+      "t": "{driver.last} holds off {rival.last} in a frantic {venue.short} sprint",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.012",
+      "t": "Last-lap lunge hands {driver.last} the sprint at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.013",
+      "t": "Wheel to wheel to the flag: {driver.last} edges {rival.last} by {gap}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.014",
+      "t": "Chaos at the start, calm at the finish: {driver.last} takes the sprint",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.015",
+      "t": "{driver.last} wins the race that was supposed to be a warm-up",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.016",
+      "t": "Short race, short odds: {driver.last} does the predictable thing at {venue.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.017",
+      "t": "{driver.last} treats the sprint as a sprint, which is more than some managed",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.h.018",
+      "t": "The appetiser goes to {driver.last}; {rival.last} still waiting for the menu",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "gp_sprint_win.l.001",
+      "t": "{driver.name} won the sprint race at {venue.short}, crossing the line {gap} ahead of {rival.name} to collect eight points.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.002",
+      "t": "{driver.name} ({team.name}) converted grid slot {grid} into a sprint win in round {round} of the {league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.003",
+      "t": "A clean launch and a tidy opening lap were all {driver.name} needed to win the {venue.short} sprint for {team.name}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.004",
+      "t": "The short-format race at {venue.short} went to {driver.name}, who led {rival.name} home by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.005",
+      "t": "{driver.name} took sprint honours at {venue.short}, with {rival.last} the closest challenger at the flag.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.006",
+      "t": "With no pit stop to play with, {driver.name} built the {venue.short} sprint win on tyre management, finishing {gap} clear.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.007",
+      "t": "{driver.name} picked up the maximum sprint haul in round {round}, beating {rival.name} to the line at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.008",
+      "t": "From the moment the lights went out, the {venue.short} sprint belonged to {driver.name}, who was never headed on the way to victory by {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.009",
+      "t": "{driver.name} produced a ferocious sprint at {venue.short}, pulling clear of {rival.name} at a rate the pit wall could barely log.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.010",
+      "t": "{driver.name} survived a three-wide first corner and a late charge from {rival.name} to win the {venue.short} sprint by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.011",
+      "t": "It came down to the final braking zone at {venue.short}, where {driver.name} kept the door shut on {rival.name} to win the sprint.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.012",
+      "t": "Bumped, boxed in and briefly fourth on lap one, {driver.name} still found a way to win the {venue.short} sprint.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.013",
+      "t": "{driver.name} won the sprint at {venue.short}, a race the paddock keeps calling a rehearsal right up until somebody wins it.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.l.014",
+      "t": "The {venue.short} sprint was short enough to forget and long enough for {driver.name} to win it, {gap} ahead of {rival.last}.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "gp_sprint_win.d.001",
+      "t": "{driver.last} started the sprint from {grid.ord} on the grid.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.002",
+      "t": "Most of the field stayed on the harder compound; {driver.last} gambled on the softer tyre and made it last.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.003",
+      "t": "The result lifts {driver.last} to {driver.pos.ord} in the standings ahead of the main race.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.004",
+      "t": "{rival.last} spent the final laps inside the tow but never found the run needed to attempt a pass.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.005",
+      "t": "Eight points is no small return for a race that lasted barely a third of a full Grand Prix distance.",
+      "tones": [
+        "neutral",
+        "wry"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.006",
+      "t": "{team.name} will now turn its attention to the main event, where {driver.last} will hope to repeat the trick.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.007",
+      "t": "A brief safety car bunched the field mid-race, but {driver.last} timed the restart perfectly.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "gp_sprint_win.d.008",
+      "t": "{driver.last} now sits {points.behind} points off the championship lead.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ],
+      "needs": [
+        "points.behind"
+      ]
+    }
+  ],
+  "quotes": []
+}

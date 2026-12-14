@@ -1,0 +1,536 @@
+{
+  "event": "endurance_class_win",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "endurance_class_win.h.001",
+      "t": "{team.name} [[wins|takes|claims]] {cls} honours at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.002",
+      "t": "{cls} class victory for {driver.last} and {teammate.last} at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.003",
+      "t": "{team.short} crew tops its class in the {venue.hours}-hour race at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.004",
+      "t": "{driver.last}, {teammate.last} share class win in round {round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.005",
+      "t": "{venue.name}: {team.name} first in {cls} class after {venue.hours} hours",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.006",
+      "t": "{cls} win goes to the {team.short} car at the {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.007",
+      "t": "{team.short} [[dominates|controls|commands]] its class from the first hour at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.008",
+      "t": "Flawless! {driver.last} and crew run away with the class at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.009",
+      "t": "Every stint on target: {team.name} cruises to class glory",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.010",
+      "t": "{driver.last} and {teammate.last} put on a clinic at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.011",
+      "t": "{venue.hours} hours, zero mistakes: {team.short} storms its class",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.012",
+      "t": "{team.short} snatches the class lead in the final hour at {venue.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.013",
+      "t": "Class win decided by {gap} after {venue.hours} hours of racing",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.014",
+      "t": "Down a lap, then on top: {team.name} fights back for class victory",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.015",
+      "t": "Late-race splash-and-dash drama hands {team.short} the class win",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.016",
+      "t": "{driver.last} holds off a fading {rival.last} through traffic to win the class",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.017",
+      "t": "Class favourites stumble, and {team.short} picks up the pieces at {venue.short}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.018",
+      "t": "Pit errors cost the class leaders dear as {team.name} takes the win",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.019",
+      "t": "{rival.last} left to rue a messy final stint as {team.short} wins the class",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.020",
+      "t": "A class win built on everyone else's mistakes, but {team.short} will take it",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.021",
+      "t": "{team.short} wins its class, presumably to the surprise of its own strategists",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.022",
+      "t": "{venue.hours} hours of racing, one coffee machine, and a class win for {team.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.023",
+      "t": "{driver.last} and company discover the secret of endurance racing: keep driving",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.024",
+      "t": "Not the fastest car, just the one still running: {team.short} takes the class",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.025",
+      "t": "Is {team.name} now the {cls} team to beat?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.026",
+      "t": "{team.short} class win at {venue.short} reshapes the title picture",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.027",
+      "t": "After {venue.short}, could {driver.last} and crew go all the way this season?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.h.028",
+      "t": "Class win puts {team.short} in the frame, but can the car hold together?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "endurance_class_win.l.001",
+      "t": "{team.name} won the {cls} class at the {venue.name}, with {driver.name} and {teammate.name} sharing the driving{?codriver.name: alongside {codriver.name}}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.002",
+      "t": "The {team.short} crew of {driver.last} and {teammate.last} took class victory in round {round} of the {league.name}, finishing {gap} clear of the nearest rival car.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.003",
+      "t": "After {venue.hours} hours of racing at {venue.short}, the {team.name} car was first past the flag in the {cls} class.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.004",
+      "t": "{driver.name} brought the {team.short} car home to take the class win at {venue.short}, completing a stint plan that ran almost exactly to script.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.005",
+      "t": "Class honours at {venue.short} went to {team.name}, whose crew finished {gap} up on the car of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.006",
+      "t": "{team.name} collected maximum class points at {venue.short} after a measured run that avoided the trouble catching others.",
+      "tones": [
+        "neutral",
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.007",
+      "t": "Consistent lap times, quick driver changes and no unscheduled stops: that was the recipe for {team.name} at {venue.short}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.008",
+      "t": "{driver.name} took the final stint and the chequered flag as {team.name} won its class at {venue.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.009",
+      "t": "{team.name} won the {cls} class in round {round}, the crew of {driver.last} and {teammate.last} keeping the car out of trouble for {venue.hours} hours.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.010",
+      "t": "The class win at {venue.short} went to {team.name}, which led for long spells and controlled the gap through the final round of pit stops.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.011",
+      "t": "{team.name} was simply untouchable in class at {venue.short}, leading from the first lap and never giving the chasing pack a sniff.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.012",
+      "t": "Every driver, every stint, every stop: {team.name} got it all right at {venue.short} and won the {cls} class by {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.013",
+      "t": "{driver.name} set the pace in the opening stint and {teammate.name} kept it there, handing {team.name} a commanding class win.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.014",
+      "t": "The {team.short} car swapped the class lead three times in the final hour before {driver.name} made the decisive move through backmarkers at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.015",
+      "t": "A late full-course yellow erased a lead built over hours, but {team.name} kept its nerve to win the class by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.016",
+      "t": "{driver.name} nursed a car with failing brakes through the closing laps at {venue.short}, holding on to win the class by just {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.017",
+      "t": "A drive-through penalty in the third hour looked to have ended the challenge of {team.name}, yet the crew clawed back every second to take the class.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.018",
+      "t": "{team.name} won its class at {venue.short}, though the class leaders did much of the work for it with a botched refuelling stop.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.019",
+      "t": "Questions will be asked of the {rival.last} crew after a sloppy final hour handed {team.name} the class victory at {venue.short}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.020",
+      "t": "{team.name} took a class win at {venue.short} that owed as much to rivals' untidy pit work as to its own pace.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.021",
+      "t": "{team.name} won its class at {venue.short} the traditional way: by finishing, which proved beyond several faster cars.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.022",
+      "t": "The class result at {venue.short} reads {team.name} first, which will please its crew and confuse anyone who watched the first two hours.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.023",
+      "t": "Somewhere between the fourth fuel stop and the second set of brake pads, {team.name} quietly won its class at {venue.short}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.024",
+      "t": "{team.name} won its class at {venue.short}, and the timing screens suggest a crew that may finally have found its rhythm.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.025",
+      "t": "Is a title push on? The {team.short} car won its class at {venue.short} and now has the momentum, if not yet the points lead.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.l.026",
+      "t": "A class win at {venue.short} has the paddock wondering whether {team.name} has turned a corner or simply enjoyed a kind day.",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "endurance_class_win.d.001",
+      "t": "Driver changes were completed without incident, with each crew member handing over within the planned window.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.002",
+      "t": "The crew opted for a triple stint on the final set of tyres, saving a stop that proved decisive.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.003",
+      "t": "{driver.last} completed the longest single stint of the race for the {team.short} car.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.004",
+      "t": "Traffic from the other class cost the leaders several seconds a lap in the closing stages.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.005",
+      "t": "The class runner-up, {rival.name}, finished {gap} behind after a late push.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.006",
+      "t": "A rain shower in the middle hours split strategies, and the {team.short} crew timed its switch to wet tyres well.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.007",
+      "t": "Every member of the crew collects the full class points, as the regulations require.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.008",
+      "t": "The result moves {driver.last} to {driver.pos.ord} in the drivers' standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.009",
+      "t": "{driver.last} moves on to {driver.points} points in the drivers' standings, with {teammate.last} collecting the same class haul.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative"
+      ],
+      "needs": [
+        "driver.points"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.010",
+      "t": "The pit crew turned the car around in the fastest times of any team in the class during the final round of stops.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.011",
+      "t": "A safety car period mid-race wiped out a sizeable lead, forcing the crew to rebuild the gap from scratch.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.012",
+      "t": "With {rounds.left} rounds left, the {cls} standings remain finely poised.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "speculative"
+      ],
+      "needs": [
+        "rounds.left"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.013",
+      "t": "Brake temperatures were a concern for most of the field, but the {team.short} car ran cool throughout.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry"
+      ]
+    },
+    {
+      "id": "endurance_class_win.d.014",
+      "t": "The crew spent the closing stints lapping within a tenth of each other, a sign of a well-balanced line-up.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

@@ -1,0 +1,440 @@
+{
+  "event": "unsigned_veteran",
+  "family": "transfer",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "unsigned_veteran.h.001",
+      "t": "No seat for {driver.last} as the market moves on",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.002",
+      "t": "Veteran {driver.last} left waiting by the phone",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.003",
+      "t": "{driver.last}, {driver.age}, still without a team",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.004",
+      "t": "Is the end near for {driver.last}?",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.005",
+      "t": "{driver.name} remains unsigned",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.006",
+      "t": "Veteran {driver.last} still a free agent",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.007",
+      "t": "{driver.last} yet to find a seat",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.008",
+      "t": "No offers yet for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.009",
+      "t": "{driver.last} remains in the free-agent pool",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.010",
+      "t": "Will anyone take a chance on {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.011",
+      "t": "{driver.last}: bargain experience or yesterday's driver?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.012",
+      "t": "Is retirement next for unsigned {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.013",
+      "t": "Which team could use {driver.last}'s experience?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.014",
+      "t": "{driver.last} has {starts} starts of experience and an unexpectedly quiet phone",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.015",
+      "t": "{driver.last} available: one careful owner, high mileage",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.016",
+      "t": "Experience going cheap: {driver.last} still unsigned",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.017",
+      "t": "{driver.last} refreshes {driver.his} inbox again",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.018",
+      "t": "Market turns its back on {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.019",
+      "t": "Teams pass over veteran {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.020",
+      "t": "Youth over experience leaves {driver.last} stranded",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.h.021",
+      "t": "{driver.last} pays the price for a fading season",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "unsigned_veteran.l.001",
+      "t": "{driver.name}, {driver.age}, is still without a seat as the market enters its later stages.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.002",
+      "t": "For {driver.name}, the calls have dried up. The veteran remains unsigned.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.003",
+      "t": "A career of {starts} starts may be nearing its end, with {driver.name} still searching for a team.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.004",
+      "t": "{driver.name} remains a free agent, with no team yet willing to offer the {driver.natAdj} a contract.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.005",
+      "t": "Veteran {driver.name} has yet to secure a seat for next season.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.006",
+      "t": "Despite {starts} career starts, {driver.name} is still waiting for an offer.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.007",
+      "t": "{driver.name} is one of the most experienced names in the free-agent pool, and still unsigned.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.008",
+      "t": "{driver.name} is still on the market. A late call from a team in need could yet change that.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.009",
+      "t": "With youth in fashion, {driver.name} may need to lower {driver.his} expectations to find a seat.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.010",
+      "t": "{driver.name} has plenty of experience, a well-kept helmet and, as yet, nowhere to wear it.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.011",
+      "t": "Teams keep saying they want experience. {driver.name} has {starts} starts of it and no contract.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.l.012",
+      "t": "Teams have looked at {driver.name} and moved on, a sign of how quickly the market forgets.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "unsigned_veteran.d.001",
+      "t": "{driver.last} has made {starts} starts in {driver.his} career.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.002",
+      "t": "{driver.His} career win tally stands at {wins}.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.003",
+      "t": "{driver.last} last raced for {from_team.name}.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.004",
+      "t": "Free agents unsigned for three windows usually retire.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.005",
+      "t": "{driver.He} is {driver.age} years old.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.006",
+      "t": "Teams can still sign free agents during the season.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "unsigned_veteran.d.007",
+      "t": "A deadline-day call remains possible if a seat falls vacant.",
+      "tones": [
+        "somber",
+        "neutral",
+        "speculative",
+        "wry",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

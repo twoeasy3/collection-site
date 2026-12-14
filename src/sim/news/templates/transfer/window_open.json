@@ -1,0 +1,360 @@
+{
+  "event": "window_open",
+  "family": "transfer",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "window_open.h.001",
+      "t": "Transfer window opens across all five disciplines",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.002",
+      "t": "The market is open: teams free to sign from today",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.003",
+      "t": "TAF opens the {year} transfer window",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.004",
+      "t": "Contracts, bids and rumours: the window is open",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.005",
+      "t": "Transfer window now open for every tier",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.006",
+      "t": "Let the shopping begin! The transfer window is open",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.007",
+      "t": "Market madness starts now",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.008",
+      "t": "The window is open and the big names are in play",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.009",
+      "t": "Ten days to reshape a grid: the market opens",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.010",
+      "t": "Window opens: who moves first?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.011",
+      "t": "Which stars will change colours this window?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.012",
+      "t": "The market opens with plenty of seats in doubt",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.013",
+      "t": "Big budgets, short lists: what to expect from the window",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.014",
+      "t": "Window opens; team principals switch phones to loud",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.015",
+      "t": "The transfer window is open, and so is every rumour channel",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.016",
+      "t": "Market opens, sleep schedules close",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.h.017",
+      "t": "Transfer season begins; the paddock coffee machine braces itself",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "window_open.l.001",
+      "t": "The transfer window has opened, allowing teams in every discipline and tier to make offers for drivers until deadline day.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.002",
+      "t": "The Apex Federation has declared the market open. Contracts expiring this season can now be renewed or replaced.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.003",
+      "t": "From today, teams across the five disciplines can bid for free agents and contracted drivers alike, release clauses permitting.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.004",
+      "t": "With the racing season complete, attention turns to the market, which opened this morning.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.005",
+      "t": "It is the most frantic stretch of the calendar, and it starts now: the transfer window is open.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.006",
+      "t": "Every team has a wish list, and from today they can act on it. The market is open.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.007",
+      "t": "The window is open, and the questions are many: who renews, who moves, and who is left without a seat?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.008",
+      "t": "As the market opens, several of the most talked-about contracts are into their final weeks.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.009",
+      "t": "The transfer window has opened, which means every polite paddock conversation now carries a hidden agenda.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.l.010",
+      "t": "Market season is here. Expect handshakes, denials, and at least one driver photographed near the wrong motorhome.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "window_open.d.001",
+      "t": "The window runs until deadline day, when any vacant race seats must be filled.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.d.002",
+      "t": "This year's rookie intake joins the free-agent pool when the window opens.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.d.003",
+      "t": "Renewal talks for expiring contracts take priority in the opening days.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.d.004",
+      "t": "Teams may make one bid per day, with an extra bid allowed on deadline day.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.d.005",
+      "t": "Release clauses can be triggered by teams with enough budget and prestige.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "window_open.d.006",
+      "t": "Free agents left unsigned for three windows usually retire.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

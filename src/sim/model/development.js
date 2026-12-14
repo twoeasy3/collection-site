@@ -7,7 +7,7 @@ import { clamp } from '../engines/common.js';
 import { age, similarity } from './rating.js';
 
 export const DEV = Object.freeze({
-  GROW_RATE: [[21, 0.25], [25, 0.15], [28, 0.05]],          // age ≤ k ⇒ skill += rate·(potential − skill) + N(0, 1.5)
+  GROW_RATE: [[21, 0.20], [25, 0.12], [28, 0.05]],          // tuned from §3.6 [.25,.15,.05] (T6 acceptance); age ≤ k ⇒ skill += rate·(potential − skill) + N(0, 1.5)
   GROW_NOISE: 1.5,
   DECLINE: [[33, [0, 1.5]], [36, [1, 2.5]], [99, [2, 4]]],    // age > 30: subtract U(lo, hi) by band (31–33, 34–36, 37+)
   DECLINE_FROM: 30,

@@ -1,0 +1,33 @@
+{
+  "event": "_fallback",
+  "note": "Last-resort templates used when an event type has no eligible template (DESIGN.md §4.5 step 1). Keep them generic; every event can reach them. Owned by T11.",
+  "headlines": [
+    { "id": "_fallback.h.001", "t": "{driver.name} [[makes headlines|in the spotlight|in focus]] in the {league.short}", "tones": ["neutral"] },
+    { "id": "_fallback.h.002", "t": "{team.name} [[in the news|in focus|making headlines]]", "tones": ["neutral"] },
+    { "id": "_fallback.h.003", "t": "{league.name}: [[the latest|news from the paddock|today's talking point]]", "tones": ["neutral"] },
+    { "id": "_fallback.h.004", "t": "{discipline.noun} [[notebook|briefing|paddock notes]]", "tones": ["neutral"] },
+    { "id": "_fallback.h.005", "t": "[[Paddock notebook|From the paddock|Around the paddock]]", "tones": ["neutral"] }
+  ],
+  "ledes": [
+    { "id": "_fallback.l.001", "t": "{driver.name} {?team.name: of {team.name}} was the name on everyone's lips in the {league.name} {?round: after round {round}}.", "tones": ["neutral"] },
+    { "id": "_fallback.l.002", "t": "{team.name} [[gave the paddock plenty to discuss|were at the centre of attention]] in the {league.name}.", "tones": ["neutral"] },
+    { "id": "_fallback.l.003", "t": "There was plenty to talk about in the {league.name} {?venue.name: at {venue.name}}.", "tones": ["neutral"] },
+    { "id": "_fallback.l.004", "t": "The {discipline.lower} paddock had [[plenty|no shortage of things]] to talk about today.", "tones": ["neutral"] },
+    { "id": "_fallback.l.005", "t": "The paddock had [[plenty|no shortage of things]] to talk about today.", "tones": ["neutral"] }
+  ],
+  "details": [
+    { "id": "_fallback.d.001", "t": "{driver.last} sits {driver.pos.ord} in the standings on {driver.points} points.", "tones": ["neutral"] },
+    { "id": "_fallback.d.002", "t": "{?rounds.left: With {rounds.left} rounds left, }there is still plenty to play for in the {league.short}.", "tones": ["neutral"], "needs": ["league.short"] },
+    { "id": "_fallback.d.003", "t": "The {season.label} campaign rolls on.", "tones": ["neutral"] }
+  ],
+  "quotes": [
+    { "id": "_fallback.q.001", "t": "We take it one day at a time and keep working", "sentiment": "diplomatic" },
+    { "id": "_fallback.q.002", "t": "There is a lot to learn from today, and we will", "sentiment": "diplomatic" },
+    { "id": "_fallback.q.003", "t": "That is exactly what we came here to do", "sentiment": "satisfied" },
+    { "id": "_fallback.q.004", "t": "I am proud of everyone involved", "sentiment": "elated" },
+    { "id": "_fallback.q.005", "t": "It hurts, but we will come back stronger", "sentiment": "gutted" },
+    { "id": "_fallback.q.006", "t": "Nobody is giving up on this season", "sentiment": "defiant" },
+    { "id": "_fallback.q.007", "t": "We expected more, and we have to look at why", "sentiment": "frustrated" },
+    { "id": "_fallback.q.008", "t": "Everyone in the paddock knows what comes next", "sentiment": "ominous" }
+  ]
+}

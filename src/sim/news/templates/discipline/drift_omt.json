@@ -1,0 +1,1031 @@
+{
+  "event": "drift_omt",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "drift_omt.h.001",
+      "t": "{driver.last} edges {rival.last} after one more time at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.h.002",
+      "t": "Judges call OMT, and {driver.last} wins the rerun against {rival.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.003",
+      "t": "{driver.last} beats {rival.last} at the second attempt in a one-more-time battle",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.004",
+      "t": "One more time at {venue.short}: {driver.last} [[advances|moves on]] past {rival.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.005",
+      "t": "{driver.last} and {rival.last} go again, and {driver.last} [[delivers|brings the smoke]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.006",
+      "t": "OMT thriller! {driver.last} [[outguns|outsmokes]] {rival.last} in the rerun",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.007",
+      "t": "Door to door, twice over: {driver.last} wins the {venue.short} OMT epic",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.h.008",
+      "t": "{driver.last} saves the best for the rerun to see off {rival.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.009",
+      "t": "Too close to call, so they ran it again: {driver.last} [[survives|outlasts]] {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.010",
+      "t": "Judges split, rerun called, {driver.last} through by the narrowest margin",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.011",
+      "t": "Nerves of steel: {driver.last} wins the OMT against {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.012",
+      "t": "Four runs, one winner: {driver.last} beats {rival.last} in a {venue.short} classic",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.h.013",
+      "t": "{rival.last} lets the OMT slip with a [[wide|scrappy|hesitant]] chase run",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.014",
+      "t": "{driver.last} through, but a messy first tandem forced the rerun",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.015",
+      "t": "Neither could close it out first time; {driver.last} [[scrapes|squeezes]] through",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.016",
+      "t": "{rival.last} goes out after a tentative rerun against {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.017",
+      "t": "{driver.last} and {rival.last} enjoy it so much they do it twice",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.018",
+      "t": "Judges ask for an encore; {driver.last} gives the better one",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.019",
+      "t": "Same two cars, same corner, same smoke: {driver.last} wins the sequel",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.020",
+      "t": "Tyre bill doubles as {driver.last} wins OMT against {rival.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.021",
+      "t": "{rival.last} [[bows out|goes out]] after an OMT that could have gone either way",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.022",
+      "t": "Heartbreak for {rival.last} as {driver.last} wins the rerun",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.023",
+      "t": "{rival.last} gives everything twice and still comes up short",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.024",
+      "t": "A cruel rerun ends the {venue.short} weekend for {rival.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.025",
+      "t": "Did the OMT make {driver.last} stronger, or just more tired?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.026",
+      "t": "Rerun win for {driver.last}: a sign of title steel?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.h.027",
+      "t": "Will the {venue.short} rerun haunt {rival.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.h.028",
+      "t": "{driver.last} survives an OMT. Can {driver.he} [[keep it up|go all the way]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "drift_omt.l.001",
+      "t": "{driver.name} beat {rival.name} in a one-more-time battle at {venue.name}, after the judges could not separate the pair over the first two runs.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.002",
+      "t": "The judges called for one more time after the first tandem between {driver.name} and {rival.name} finished level, and {driver.name} won the rerun.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.003",
+      "t": "A one-more-time call at {venue.name} sent {driver.name} and {rival.name} back to the start line, with {driver.name} taking the decision at the second attempt.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.004",
+      "t": "{driver.name} ({team.name}) progressed at {venue.name} after a one-more-time battle against {rival.name}, winning the rerun by {gap}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue",
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_omt.l.005",
+      "t": "In round {round} of the {league.name}, {driver.name} needed two full tandems to get past {rival.name}, who forced an OMT with an equally strong first pair of runs.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "round",
+        "league",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.006",
+      "t": "{driver.name} advanced at {venue.name} on the strength of the rerun, beating {rival.name} after the original tandem ended level.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.007",
+      "t": "{driver.name} found a little more angle and a little more proximity on the rerun to edge {rival.name} after an OMT call at {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.008",
+      "t": "Two tandems, four runs and a great deal of smoke later, {driver.name} was declared the winner over {rival.name} at {venue.name}.",
+      "tones": [
+        "neutral",
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.009",
+      "t": "{driver.name} and {rival.name} put on the show of the day at {venue.name}, trading inches of door-to-door smoke over four runs before {driver.name} got the nod.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.010",
+      "t": "When the judges asked for one more time, {driver.name} answered with {driver.his} best chase run of the weekend, glued to the door of {rival.name} from initiation to the final clipping point.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.011",
+      "t": "Smoke, angle and absolutely no backing off: {driver.name} won a breathless OMT against {rival.name} at {venue.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.012",
+      "t": "It took a rerun, but {driver.name} is through: a fearless lead run and a tight chase gave {driver.him} the edge over {rival.name} at {venue.name}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.013",
+      "t": "The first battle between {driver.name} and {rival.name} was too close to split. The rerun was closer still, and {driver.name} came through it by {gap}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_omt.l.014",
+      "t": "Four runs, two drivers and one place in the next round: {driver.name} edged {rival.name} at {venue.name} after the judges sent them back for one more time.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.015",
+      "t": "{rival.name} pushed {driver.name} all the way through the original battle and the OMT, but it was {driver.name} who kept it together on the final chase.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.l.016",
+      "t": "There was nothing between them on the first pass. On the rerun, {driver.name} ran closer to the wall, held the angle a fraction longer and took the decision from {rival.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.017",
+      "t": "Neither {driver.name} nor {rival.name} did enough to win the first battle outright at {venue.name}, and the rerun was hardly a classic either, with {driver.name} squeezing through.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.018",
+      "t": "The OMT between {driver.name} and {rival.name} went the way of {driver.last}, but a tentative lead run from {rival.last} made the judges' job easier than it should have been.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.019",
+      "t": "{driver.name} won the rerun at {venue.name}, though it was a scrappy first tandem from both drivers that forced the OMT in the first place.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.020",
+      "t": "The judges enjoyed the first battle between {driver.name} and {rival.name} so much they asked to see it again. {driver.name} won the repeat performance.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_omt.l.021",
+      "t": "{driver.name} and {rival.name} used up a fair amount of rubber and patience at {venue.name}, needing one more time before {driver.name} finally went through.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.022",
+      "t": "{rival.name} could hardly have done more at {venue.name}, matching {driver.name} over two runs and pushing again in the OMT, only to fall short by {gap}.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_omt.l.023",
+      "t": "For {rival.name}, the {venue.name} weekend ended on the rerun, beaten by {driver.name} after a battle that could have gone either way.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.l.024",
+      "t": "{driver.name} went through after an OMT with {rival.name} at {venue.name}. Whether four hard runs leave {driver.him} sharper or spent for the next battle is the open question.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.025",
+      "t": "Can {driver.name} carry the momentum of a one-more-time win over {rival.name} through the rest of the bracket at {venue.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.l.026",
+      "t": "The {league.short} bracket at {venue.name} may yet be decided by that OMT: {driver.name} beat {rival.name} in it, and nobody else has had to work as hard to get through.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "league",
+        "venue",
+        "driver",
+        "rival"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "drift_omt.d.001",
+      "t": "A battle goes to one more time when the judges cannot split the pair; if the rerun is also level, the better qualifier goes through.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.002",
+      "t": "Each tandem is two runs, with both drivers taking a turn to lead and to chase.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.003",
+      "t": "The rerun was decided by {gap}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_omt.d.004",
+      "t": "{driver.last} is {driver.pos.ord} in the {league.short} standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "drift_omt.d.005",
+      "t": "OMT calls are rare in the {league.short}: only a small share of battles each season need a rerun.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "league"
+      ]
+    },
+    {
+      "id": "drift_omt.d.006",
+      "t": "Proximity on the chase is what judges reward most in a tight battle, and {driver.last} found more of it on the rerun.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.d.007",
+      "t": "Line, angle and style all count toward the call, and on the rerun {driver.last} was stronger in at least two of them.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_omt.d.008",
+      "t": "{team.principal} admitted to watching the rerun through {team.short} fingers from behind the transporter.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "drift_omt.d.009",
+      "t": "{rival.last} still leaves {venue.short} with points for reaching this stage of the bracket.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.d.010",
+      "t": "The extra tandem cost both drivers tyres and recovery time before the next battle.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.011",
+      "t": "Most of the {venue.short} crowd watched the rerun on its feet.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_omt.d.012",
+      "t": "The original tandem had been too close for any of the judges to call.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.013",
+      "t": "A small touch on the first chase may have cost both drivers points, and the judges made sure the rerun stayed clean.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.014",
+      "t": "It was round {round} of the {season.label} season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "round",
+        "season.label"
+      ]
+    }
+  ],
+  "quotes": []
+}

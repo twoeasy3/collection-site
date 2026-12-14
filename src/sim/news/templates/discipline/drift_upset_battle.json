@@ -1,0 +1,1066 @@
+{
+  "event": "drift_upset_battle",
+  "family": "discipline",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "drift_upset_battle.h.001",
+      "t": "{driver.last} knocks out higher seed {rival.last} at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.002",
+      "t": "Upset at {venue.short} as {driver.last} beats {rival.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.003",
+      "t": "Lower seed {driver.last} [[ousts|eliminates]] {rival.last} in tandem battle",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.004",
+      "t": "{driver.last} beats the odds and {rival.last} at {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.005",
+      "t": "Giant-killer {driver.last} sends {rival.last} packing",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.006",
+      "t": "{driver.last} [[shocks|stuns]] {rival.last} with a fearless tandem",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.007",
+      "t": "Bracket busted! {driver.last} takes down {rival.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.008",
+      "t": "{driver.last} [[smokes|outdrives]] {rival.last} in the upset of the round",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.009",
+      "t": "Seeding counts for nothing as {driver.last} topples {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.010",
+      "t": "{rival.last} falls to underdog {driver.last} at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.011",
+      "t": "Stunning upset: {driver.last} beats {rival.last} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.012",
+      "t": "The underdog bites: {driver.last} [[knocks out|ends the day of]] {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.013",
+      "t": "{rival.last} [[stumbles|falters]] against lower seed {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.014",
+      "t": "Off day for {rival.last} as {driver.last} [[cashes in|takes full advantage]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.015",
+      "t": "A [[sloppy|scrappy]] chase from {rival.last} opens the door for {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.016",
+      "t": "{rival.last} has questions to answer after defeat to {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.017",
+      "t": "Nobody told {driver.last} about the seedings",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.018",
+      "t": "{driver.last} ignores the bracket sheet and beats {rival.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.019",
+      "t": "{rival.last} meets {driver.last}, and the form guide meets the bin",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.020",
+      "t": "{driver.last} treats the seeding as a suggestion, beats {rival.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.021",
+      "t": "Early exit for {rival.last} after defeat to {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.022",
+      "t": "A hard day for {rival.last}, beaten by {driver.last} at {venue.short}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.023",
+      "t": "The weekend ends early for {rival.last} against {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.024",
+      "t": "Disappointment for {rival.last} as underdog {driver.last} goes through",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.025",
+      "t": "Is {driver.last} the dark horse of the {league.short}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.026",
+      "t": "After beating {rival.last}, how far can {driver.last} go?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.027",
+      "t": "{driver.last} topples {rival.last}: a one-off or a warning?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.028",
+      "t": "Does defeat to {driver.last} dent the season of {rival.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "drift_upset_battle.l.001",
+      "t": "{driver.name} knocked out the higher-seeded {rival.name} in a tandem battle at {venue.name}, the biggest upset of round {round} in the {league.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue",
+        "round",
+        "league"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.002",
+      "t": "Seeded well below {rival.name} after qualifying, {driver.name} won their battle at {venue.name} by {gap} and moved on through the bracket.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.003",
+      "t": "{driver.name} ({team.name}) caused an upset at {venue.name}, beating {rival.name} despite starting the bracket from a much lower seed.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "venue",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.004",
+      "t": "The bracket at {venue.name} lost one of its favourites early when {driver.name} beat {rival.name} in their tandem.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.005",
+      "t": "Qualifying suggested {rival.name} would cruise through, but {driver.name} had other ideas and won their battle at {venue.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.006",
+      "t": "{driver.name} produced the upset of the round at {venue.name}, out-chasing and out-leading the higher-seeded {rival.name}.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.007",
+      "t": "{driver.name} came into the bracket at {venue.name} as an outsider and left {rival.name} in a cloud of tyre smoke, winning their battle by {gap}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.008",
+      "t": "Fearless on the lead run, glued to the door on the chase: {driver.name} produced the drive of {driver.his} career so far to beat {rival.name} at {venue.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.009",
+      "t": "The {venue.name} crowd found a new favourite as {driver.name} took down {rival.name}, one of the strongest seeds in the bracket.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.010",
+      "t": "Nobody gave {driver.name} much of a chance against {rival.name} at {venue.name}. Two runs later, the higher seed was out.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.011",
+      "t": "{driver.name} hung on to the door of {rival.name} through every transition at {venue.name}, then led clean and wide to complete one of the upsets of the season.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.012",
+      "t": "One battle, one shock: {driver.name} beat {rival.name} by {gap} and blew the {league.short} bracket at {venue.name} wide open.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "gap",
+        "league",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.013",
+      "t": "{rival.name} arrived at {venue.name} as one of the top seeds and left early, beaten by {driver.name} after a chase run the judges did not like.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.014",
+      "t": "A lower seed was not supposed to trouble {rival.name}. {driver.name} did more than trouble {driver.his} opponent at {venue.name}, winning their tandem outright.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.015",
+      "t": "Too much caution on the lead run cost {rival.name} dearly at {venue.name}, where {driver.name} took the battle and the upset.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.016",
+      "t": "The bracket sheet had {rival.name} going through comfortably. {driver.name}, apparently, did not read the bracket sheet.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.017",
+      "t": "{driver.name} came to {venue.name} as a lower seed and is leaving as the reason several fantasy brackets now need rewriting.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.018",
+      "t": "For {rival.name}, the {venue.name} weekend ended far sooner than expected, beaten in tandem by the lower-seeded {driver.name}.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.019",
+      "t": "It was a quiet walk back to the paddock for {rival.name} after defeat to {driver.name}, a result few at {venue.name} had seen coming.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.020",
+      "t": "Is {driver.name} ready to make a habit of this? The lower seed beat {rival.name} at {venue.name}, and the rest of the {league.short} bracket has noticed.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue",
+        "league"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.021",
+      "t": "The upset by {driver.name} over {rival.name} at {venue.name} raises a fair question: was the qualifying order wrong, or did the bracket just do what brackets do?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.022",
+      "t": "{driver.name} beat the higher-seeded {rival.name} at {venue.name} in a battle decided by {gap}.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue",
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.023",
+      "t": "Lower seeds rarely beat {rival.name}, but {driver.name} managed it at {venue.name} with a pair of clean, committed runs.",
+      "tones": [
+        "neutral",
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.024",
+      "t": "The battle went to the underdog: {driver.name} knocked out {rival.name} at {venue.name} after two tight runs.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.025",
+      "t": "If seedings were destiny, {rival.name} would still be in the bracket at {venue.name}. Instead {driver.name} is through and grinning.",
+      "tones": [
+        "hype",
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue",
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.026",
+      "t": "The lead changed hands on the judges' cards from one run to the next, and when the call came, it was {driver.name}, not {rival.name}, who went through at {venue.name}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "rival",
+        "venue"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "drift_upset_battle.d.001",
+      "t": "The bracket is seeded from qualifying, with first meeting sixteenth, second meeting fifteenth, and so on down the order.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.002",
+      "t": "A gap of eight or more seeds between the winner and the loser counts as an upset in the {league.short} records.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "league"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.003",
+      "t": "The margin on the judges' cards was {gap}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "gap"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.004",
+      "t": "{driver.last} is {driver.pos.ord} in the standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.005",
+      "t": "Qualifying had not gone to plan for {driver.last}, but the tandem format gives every seed a fresh start.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.006",
+      "t": "Line, angle and style are scored on every run, and the chase run carries extra weight for proximity.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.007",
+      "t": "{rival.last} still leaves {venue.short} with points for the finishing position reached.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.008",
+      "t": "{team.principal} said the result showed what the {team.short} car can do when the set-up is right.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.009",
+      "t": "{driver.natAdj} fans at {venue.short} made themselves heard as the result was announced.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.010",
+      "t": "Upsets of this size happen only a few times a season in the {league.short}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "league"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.011",
+      "t": "A small wobble at initiation on the lead run proved costly for {rival.last}.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "rival"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.012",
+      "t": "Each driver leads once and chases once, so a single strong run is rarely enough on its own.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.013",
+      "t": "{driver.last} now faces another battle later in the bracket at {venue.short}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.014",
+      "t": "It was round {round} of the {season.label} season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ],
+      "needs": [
+        "round",
+        "season.label"
+      ]
+    }
+  ],
+  "quotes": []
+}

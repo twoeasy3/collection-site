@@ -1,0 +1,710 @@
+{
+  "event": "rookie_signing",
+  "family": "transfer",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "rookie_signing.h.001",
+      "t": "[[{to_team.short}|{to_team.name}]] sign rookie {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.002",
+      "t": "Rookie {driver.last} joins {to_team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.003",
+      "t": "{driver.age}-year-old {driver.last} lands first contract with [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.004",
+      "t": "First professional deal for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.005",
+      "t": "[[{to_team.short}|{to_team.name}]] take a chance on newcomer {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.006",
+      "t": "Newcomer {driver.last} signs for [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.007",
+      "t": "{driver.natAdj} rookie {driver.last} heads to [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.008",
+      "t": "{driver.last} begins {driver.his} career at [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.009",
+      "t": "[[{to_team.short}|{to_team.name}]] bring in {driver.age}-year-old {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.010",
+      "t": "Debut contract for {driver.last} in the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.011",
+      "t": "One to watch: [[{to_team.short}|{to_team.name}]] sign teenage talent {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.012",
+      "t": "The future starts now for {driver.last} at [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.013",
+      "t": "[[{to_team.short}|{to_team.name}]] snap up rising star {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.014",
+      "t": "Fresh talent alert: {driver.last} joins [[{to_team.short}|{to_team.name}]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.015",
+      "t": "Dream come true for rookie {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.016",
+      "t": "{driver.last}, {driver.age}, gets {driver.his} big chance",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.017",
+      "t": "{driver.last} signs first deal, will need a parent to drive {driver.him} to the track",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.018",
+      "t": "[[{to_team.short}|{to_team.name}]] hire {driver.last}, who is younger than some of their spanners",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.019",
+      "t": "Rookie {driver.last} joins [[{to_team.short}|{to_team.name}]] and asks where the snacks are kept",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.020",
+      "t": "{driver.last} turns pro; the school yearbook gets an update",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.021",
+      "t": "Is {driver.last} the next big thing?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.022",
+      "t": "How far can rookie {driver.last} go with [[{to_team.short}|{to_team.name}]]?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.023",
+      "t": "[[{to_team.short}|{to_team.name}]] rookie gamble: genius or desperation?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.024",
+      "t": "Will {driver.last} sink or swim in the {league.short}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.025",
+      "t": "[[{to_team.short}|{to_team.name}]] turn to an untested rookie",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.026",
+      "t": "Cheap and green: [[{to_team.short}|{to_team.name}]] sign rookie {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.027",
+      "t": "Rookie over experience as [[{to_team.short}|{to_team.name}]] pick {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.h.028",
+      "t": "[[{to_team.short}|{to_team.name}]] budget call lands rookie {driver.last} a seat",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "rookie_signing.l.001",
+      "t": "{to_team.name} have signed rookie {driver.name} on a {years}-year contract.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.002",
+      "t": "{driver.name}, {driver.age}, has joined {to_team.name} for {driver.his} first professional season.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.003",
+      "t": "The {league.name} gains a new face: {to_team.name} have handed a debut contract to {driver.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.004",
+      "t": "{driver.natAdj} teenager {driver.name} has signed for {to_team.name} on a {years}-year deal.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.005",
+      "t": "{to_team.name} have picked rookie {driver.name} from this year's intake of new drivers.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.006",
+      "t": "A first professional contract goes to {driver.name}, who joins {to_team.name} in the {league.short}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.007",
+      "t": "{driver.name} will make {driver.his} professional debut with {to_team.name} after agreeing a {years}-year deal.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.008",
+      "t": "{to_team.name} confirmed today that newcomer {driver.name}, {driver.age}, will join the team.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.009",
+      "t": "Fresh out of the junior ranks, {driver.name} has a contract with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.010",
+      "t": "{to_team.name} have taken a punt on youth, signing {driver.name} on a starting salary of {salary}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.011",
+      "t": "Rookie {driver.name} has a seat for the season ahead after signing with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.012",
+      "t": "The latest rookie to find a home is {driver.name}, who has agreed terms with {to_team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.013",
+      "t": "{to_team.name} have moved fast to secure {driver.name}, a {driver.age}-year-old tipped for big things.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.014",
+      "t": "Remember the name: {driver.name} has signed {driver.his} first contract, with {to_team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.015",
+      "t": "The new generation has arrived at {to_team.name}, in the shape of {driver.age}-year-old {driver.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.016",
+      "t": "{driver.name} has the talent, and now {driver.he} has the seat: {to_team.name} have signed the rookie on a {years}-year deal.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.017",
+      "t": "{driver.name} is {driver.age} and already has a racing contract, which makes the rest of us look rather idle. {to_team.name} are the lucky team.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.018",
+      "t": "{to_team.name} have signed rookie {driver.name}. Somewhere, a proud relative is already printing posters.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.019",
+      "t": "Rookie {driver.name} has joined {to_team.name}, where {driver.he} will learn many things, including how long a debrief can last.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.020",
+      "t": "{to_team.name} have signed {driver.name}, and the paddock is already debating how quickly the rookie will adapt.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.021",
+      "t": "Rookie {driver.name} joins {to_team.name} with plenty of promise. How much of it shows up this season is anyone's guess.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.022",
+      "t": "{driver.name} has a deal with {to_team.name}, but rookies often take a season to find their feet.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.023",
+      "t": "{to_team.name} have filled their seat with rookie {driver.name}, a choice that looks driven as much by budget as by talent.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.024",
+      "t": "With experienced drivers still available, {to_team.name} have opted for rookie {driver.name}. It is a bold call.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.l.025",
+      "t": "Signing an untested rookie like {driver.name} carries risk, and {to_team.name} know it.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "rookie_signing.d.001",
+      "t": "{driver.last} is {driver.age} years old.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.002",
+      "t": "The contract runs for {years} [[years|seasons]].",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.003",
+      "t": "{driver.last} was part of this season's rookie intake.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.004",
+      "t": "Team principal {to_team.principal} said the team would give {driver.last} time to develop.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.005",
+      "t": "Rookies traditionally start out in the lower tiers before moving up.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.006",
+      "t": "The {driver.natAdj} is expected to race from the first round of the new season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.007",
+      "t": "{driver.last} has no previous professional starts.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.008",
+      "t": "The deal carries a salary of {salary}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.009",
+      "t": "{to_team.name} compete in the {league.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.010",
+      "t": "Academy-level teams often get the pick of the rookie pool late in the window.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.011",
+      "t": "The team believes {driver.last} has room to grow.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "rookie_signing.d.012",
+      "t": "{driver.last} will be one of the youngest drivers in the {league.short}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "wry",
+        "speculative",
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

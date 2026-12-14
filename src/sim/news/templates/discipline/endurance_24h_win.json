@@ -1,0 +1,221 @@
+{
+  "event": "endurance_24h_win",
+  "family": "discipline",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "endurance_24h_win.h.001",
+      "t": "{team.name} wins the {venue.short} 24 Hours",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.002",
+      "t": "Round-the-clock victory for {driver.last} and {teammate.last} at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.003",
+      "t": "{team.short} crew takes the {venue.short} 24 Hours",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.004",
+      "t": "{driver.name} part of the winning crew after 24 hours at {venue.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.005",
+      "t": "Legends of the night: {team.short} [[conquers|masters|tames]] the {venue.short} 24 Hours",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.006",
+      "t": "Sunset, sunrise, and nobody faster: {team.name} wins at {venue.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.007",
+      "t": "{driver.last}, {teammate.last} and crew deliver a 24-hour masterpiece",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.008",
+      "t": "Twenty-four hours, one winner: {team.short} rules the {venue.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.009",
+      "t": "Dawn heartbreak for {rival.last} as {team.short} snatches the 24 Hours",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.010",
+      "t": "After a full day of racing, {gap} decides the {venue.short} 24 Hours",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.011",
+      "t": "{team.short} survives the night, the rain and a final-hour scare to win",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.h.012",
+      "t": "A 24-hour epic at {venue.short} ends with {team.short} on top",
+      "tones": [
+        "dramatic"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "endurance_24h_win.l.001",
+      "t": "{team.name} won the {venue.short} 24 Hours, with {driver.name} and {teammate.name} among the crew who drove through the night to take the flag.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.002",
+      "t": "After 24 hours of racing at {venue.short}, the {team.short} car crossed the line {gap} ahead of its nearest challenger.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.003",
+      "t": "{driver.name} took the final stint as {team.name} completed victory in the {venue.short} 24 Hours, the longest race on the {league.short} calendar.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.004",
+      "t": "The {venue.short} 24 Hours went to {team.name}, whose crew handled sunset, a full night and a cold dawn without a single unscheduled stop.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.005",
+      "t": "{team.name} was the class of the field from the first evening to the following afternoon at {venue.short}, leading for well over half of the race.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.006",
+      "t": "Fast in the heat, faster at night and untouchable at dawn: {team.name} won the {venue.short} 24 Hours by {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.007",
+      "t": "{team.name} won the {venue.short} 24 Hours by {gap} after the car of {rival.name} lost its grip on the lead in the small hours.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.008",
+      "t": "A gearbox scare at three in the morning, a rain storm at dawn and a final-hour duel: {team.name} came through all of it to win at {venue.short}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.009",
+      "t": "With the sun coming back up over {venue.circuit}, the {team.short} crew finally hit the front, and {driver.name} held on through the closing hours.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.l.010",
+      "t": "{team.name} won the {venue.short} 24 Hours in round {round}, the crew sharing the full haul of points on offer.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "endurance_24h_win.d.001",
+      "t": "The winning car completed more than a dozen driver changes over the course of the race.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.d.002",
+      "t": "{driver.last} logged the most time behind the wheel of anyone in the winning crew, including a double stint through the darkest hours.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.d.003",
+      "t": "The night hours thinned the field considerably, with several fancied cars retiring before sunrise.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.d.004",
+      "t": "Brake discs were changed once, in a stop the crew completed faster than any rival managed.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.d.005",
+      "t": "{rival.name} and crew finished as runners-up after keeping up the pressure through the night.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "endurance_24h_win.d.006",
+      "t": "Victory lifts {driver.last} to {driver.pos.ord} in the drivers' standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "needs": [
+        "driver.pos"
+      ]
+    }
+  ],
+  "quotes": []
+}
