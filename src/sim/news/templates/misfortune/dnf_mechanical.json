@@ -19,7 +19,7 @@
     },
     {
       "id": "dnf_mechanical.h.002",
-      "t": "Mechanical retirement for {driver.last} at {venue.name}",
+      "t": "Mechanical retirement for {driver.last} at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -166,7 +166,7 @@
     },
     {
       "id": "dnf_mechanical.h.013",
-      "t": "Fate intervenes at {venue.name}: {driver.last} out",
+      "t": "Fate intervenes at the {venue.name}: {driver.last} out",
       "tones": [
         "dramatic"
       ],
@@ -369,7 +369,7 @@
     },
     {
       "id": "dnf_mechanical.h.028",
-      "t": "Gearbox trouble halts {driver.last} at {venue.name}",
+      "t": "Gearbox trouble halts {driver.last} at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -516,7 +516,7 @@
     },
     {
       "id": "dnf_mechanical.h.039",
-      "t": "{driver.last} retires from {venue.name} with a mechanical problem",
+      "t": "{driver.last} retires from the {venue.name} with a mechanical problem",
       "tones": [
         "neutral"
       ],
@@ -757,7 +757,7 @@
   "ledes": [
     {
       "id": "dnf_mechanical.l.001",
-      "t": "{driver.name} retired from round {round} of the {league.name} at {venue.name} after a mechanical failure on the {team.name} car.",
+      "t": "{driver.name} retired from round {round} of the {league.name} at the {venue.name} after a mechanical failure on the {team.name} car.",
       "tones": [
         "neutral",
         "critical",
@@ -776,7 +776,7 @@
     },
     {
       "id": "dnf_mechanical.l.002",
-      "t": "A technical problem brought {driver.name}'s race to an early end at {venue.name}, leaving {team.name} without a result from {driver.his} car.",
+      "t": "A technical problem brought {driver.name}'s race to an early end at the {venue.name}, leaving {team.name} without a result from {driver.his} car.",
       "tones": [
         "neutral",
         "critical",
@@ -810,7 +810,7 @@
     },
     {
       "id": "dnf_mechanical.l.004",
-      "t": "There was no finish for {driver.name} at {venue.name}, where a failure on the {team.name} car forced {driver.him} to stop.",
+      "t": "There was no finish for {driver.name} at the {venue.name}, where a failure on the {team.name} car forced {driver.him} to stop.",
       "tones": [
         "neutral",
         "critical",
@@ -861,7 +861,7 @@
     },
     {
       "id": "dnf_mechanical.l.007",
-      "t": "Mechanical trouble struck {driver.name} at {venue.name}, and the {team.name} crew could do nothing to revive the car.",
+      "t": "Mechanical trouble struck {driver.name} at the {venue.name}, and the {team.name} crew could do nothing to revive the car.",
       "tones": [
         "neutral",
         "critical",
@@ -878,7 +878,7 @@
     },
     {
       "id": "dnf_mechanical.l.008",
-      "t": "The {league.short} field lost {driver.name} in round {round}, a mechanical failure ending the {team.name} driver's involvement at {venue.name}.",
+      "t": "The {league.short} field lost {driver.name} in round {round}, a mechanical failure ending the {team.name} driver's involvement at the {venue.name}.",
       "tones": [
         "neutral",
         "critical",
@@ -897,7 +897,7 @@
     },
     {
       "id": "dnf_mechanical.l.009",
-      "t": "{driver.name} ({team.name}) did not finish at {venue.name}. The team traced the retirement to a mechanical fault.",
+      "t": "{driver.name} ({team.name}) did not finish at the {venue.name}. The team traced the retirement to a mechanical fault.",
       "tones": [
         "neutral",
         "critical",
@@ -914,7 +914,7 @@
     },
     {
       "id": "dnf_mechanical.l.010",
-      "t": "Round {round} brought disappointment for {driver.name}, the {team.name} car failing before the finish at {venue.name}.",
+      "t": "Round {round} brought disappointment for {driver.name}, the {team.name} car failing before the finish at the {venue.name}.",
       "tones": [
         "neutral",
         "critical",
@@ -932,7 +932,7 @@
     },
     {
       "id": "dnf_mechanical.l.011",
-      "t": "One moment {driver.name} was in the fight, the next {driver.he} was coasting to a halt as the {team.name} machinery failed at {venue.name}.",
+      "t": "One moment {driver.name} was in the fight, the next {driver.he} was coasting to a halt as the {team.name} machinery failed at the {venue.name}.",
       "tones": [
         "dramatic"
       ],
@@ -961,7 +961,7 @@
     },
     {
       "id": "dnf_mechanical.l.013",
-      "t": "{driver.name} could only watch the warning lights flicker as a failure stopped {driver.his} {team.name} car at {venue.name}.",
+      "t": "{driver.name} could only watch the warning lights flicker as a failure stopped {driver.his} {team.name} car at the {venue.name}.",
       "tones": [
         "dramatic"
       ],
@@ -976,7 +976,7 @@
     },
     {
       "id": "dnf_mechanical.l.014",
-      "t": "There is work to do at {team.name} after a mechanical failure ended {driver.name}'s race at {venue.name}, the kind of setback no team at this level can afford.",
+      "t": "There is work to do at {team.name} after a mechanical failure ended {driver.name}'s race at the {venue.name}, the kind of setback no team at this level can afford.",
       "tones": [
         "critical"
       ],
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "dnf_mechanical.l.016",
-      "t": "{driver.name} deserved better than a mechanical retirement at {venue.name}. The {team.name} car did not last the distance, and the points went elsewhere.",
+      "t": "{driver.name} deserved better than a mechanical retirement at the {venue.name}. The {team.name} car did not last the distance, and the points went elsewhere.",
       "tones": [
         "critical"
       ],
@@ -1021,7 +1021,7 @@
     },
     {
       "id": "dnf_mechanical.l.017",
-      "t": "{driver.name}'s car chose round {round} at {venue.name} to stop cooperating, bringing a premature end to {driver.his} outing.",
+      "t": "{driver.name}'s car chose round {round} at the {venue.name} to stop cooperating, bringing a premature end to {driver.his} outing.",
       "tones": [
         "wry"
       ],
@@ -1036,7 +1036,7 @@
     },
     {
       "id": "dnf_mechanical.l.018",
-      "t": "Somewhere in the {team.name} car, a component decided it had done enough, and {driver.name} was left as a spectator at {venue.name}.",
+      "t": "Somewhere in the {team.name} car, a component decided it had done enough, and {driver.name} was left as a spectator at the {venue.name}.",
       "tones": [
         "wry"
       ],
@@ -1051,7 +1051,7 @@
     },
     {
       "id": "dnf_mechanical.l.019",
-      "t": "It was a frustrating day for {driver.name}, whose race at {venue.name} ended with a mechanical failure and nothing to show for the effort.",
+      "t": "It was a frustrating day for {driver.name}, whose race at the {venue.name} ended with a mechanical failure and nothing to show for the effort.",
       "tones": [
         "somber"
       ],
@@ -1065,7 +1065,7 @@
     },
     {
       "id": "dnf_mechanical.l.020",
-      "t": "{driver.name} climbed out of the stricken {team.name} car at {venue.name} and walked back to the garage, a race of promise ended by a failure.",
+      "t": "{driver.name} climbed out of the stricken {team.name} car at the {venue.name} and walked back to the garage, a race of promise ended by a failure.",
       "tones": [
         "somber"
       ],
@@ -1080,7 +1080,7 @@
     },
     {
       "id": "dnf_mechanical.l.021",
-      "t": "A [[power unit|gearbox|hydraulics]] failure ended {driver.name}'s grand prix at {venue.name}, the {team.name} driver pulling off and parking the car safely.",
+      "t": "A [[power unit|gearbox|hydraulics]] failure ended {driver.name}'s grand prix at the {venue.name}, the {team.name} driver pulling off and parking the car safely.",
       "tones": [
         "neutral",
         "critical",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "dnf_mechanical.l.023",
-      "t": "The {team.name} entry retired from round {round} at {venue.name} after a failure the crew could not fix in the garage, ending the race for {driver.name} and {driver.his} co-drivers.",
+      "t": "The {team.name} entry retired from round {round} at the {venue.name} after a failure the crew could not fix in the garage, ending the race for {driver.name} and {driver.his} co-drivers.",
       "tones": [
         "neutral",
         "critical",
@@ -1132,7 +1132,7 @@
     },
     {
       "id": "dnf_mechanical.l.024",
-      "t": "{driver.name} was mid-stint when the {team.name} car developed a fault, and the long race at {venue.name} was over for the whole crew.",
+      "t": "{driver.name} was mid-stint when the {team.name} car developed a fault, and the long race at the {venue.name} was over for the whole crew.",
       "tones": [
         "neutral",
         "critical",
@@ -1149,7 +1149,7 @@
     },
     {
       "id": "dnf_mechanical.l.025",
-      "t": "{driver.name} retired from {venue.name} with a mechanical problem, unable to nurse the {team.name} car to the next service.",
+      "t": "{driver.name} retired from the {venue.name} with a mechanical problem, unable to nurse the {team.name} car to the next service.",
       "tones": [
         "neutral",
         "critical",
@@ -1166,7 +1166,7 @@
     },
     {
       "id": "dnf_mechanical.l.026",
-      "t": "A mechanical failure left {driver.name} and co-driver {codriver.name} stranded on the road at {venue.name}, their rally over.",
+      "t": "A mechanical failure left {driver.name} and co-driver {codriver.name} stranded on the road at the {venue.name}, their rally over.",
       "tones": [
         "neutral",
         "critical",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "dnf_mechanical.l.027",
-      "t": "{driver.name} pulled off at {venue.name} with a mechanical issue, ending a race in which the {team.name} driver had been battling in close company.",
+      "t": "{driver.name} pulled off at the {venue.name} with a mechanical issue, ending a race in which the {team.name} driver had been battling in close company.",
       "tones": [
         "neutral",
         "critical",
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "dnf_mechanical.l.029",
-      "t": "A driveline failure ended {driver.name}'s run through the bracket at {venue.name}, the {team.name} car unable to take part in its next battle.",
+      "t": "A driveline failure ended {driver.name}'s run through the bracket at the {venue.name}, the {team.name} car unable to take part in its next battle.",
       "tones": [
         "neutral",
         "critical",
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "dnf_mechanical.l.030",
-      "t": "{driver.name} was forced to withdraw from the battles at {venue.name} after the {team.name} car suffered a mechanical failure.",
+      "t": "{driver.name} was forced to withdraw from the battles at the {venue.name} after the {team.name} car suffered a mechanical failure.",
       "tones": [
         "neutral",
         "critical",

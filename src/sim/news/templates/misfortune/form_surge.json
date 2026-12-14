@@ -31,7 +31,7 @@
     },
     {
       "id": "form_surge.h.003",
-      "t": "In the form of {driver.his} life: {driver.last}",
+      "t": "{driver.last} in the form of {driver.his} life",
       "tones": [
         "hype"
       ],

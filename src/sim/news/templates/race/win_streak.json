@@ -1,0 +1,504 @@
+{
+  "event": "win_streak",
+  "family": "race",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "win_streak.h.001",
+      "t": "{driver.last} makes it {streak} wins in a row at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.002",
+      "t": "Win streak reaches {streak} for {driver.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.003",
+      "t": "{driver.last} extends {driver.his} winning run in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.004",
+      "t": "{streak} straight victories for {team.name} driver {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.005",
+      "t": "{streak} and counting! {driver.last} [[cannot stop winning|is on fire|is unstoppable]]",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.006",
+      "t": "{driver.last} rolls on: {streak} wins on the bounce",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.007",
+      "t": "Hot streak! {driver.last} wins again at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.008",
+      "t": "The {driver.last} show continues: that is {streak} in a row",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.009",
+      "t": "{driver.last}'s streak survives a scare at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.010",
+      "t": "Nobody can break the spell: {driver.last} wins for the {streak.ord} straight time",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.011",
+      "t": "{rival.last} tries, and fails, to end {driver.last}'s run",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.012",
+      "t": "Under siege but unbeaten: {driver.last} makes it {streak}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.013",
+      "t": "{streak} wins in a row for {driver.last}, and still no answer from the rest",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.014",
+      "t": "The {league.short} field has let {driver.last} win {streak} straight",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.015",
+      "t": "Rivals running out of excuses as {driver.last}'s streak hits {streak}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.016",
+      "t": "Where is the fight? {driver.last} wins again, unchallenged",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.017",
+      "t": "{driver.last} wins again; the podium is starting to feel like home",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.018",
+      "t": "{streak} in a row: {driver.last} asks if anyone else fancies a go",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.019",
+      "t": "Local news: {driver.last} wins, again, for the {streak.ord} time running",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.020",
+      "t": "{driver.last} extends the streak; the trophy room requests an extension too",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.021",
+      "t": "How long can {driver.last}'s streak last? It is {streak} and counting",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.022",
+      "t": "{streak} straight wins: is {driver.last} heading for a record?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.023",
+      "t": "Who, if anyone, will end {driver.last}'s winning run?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.024",
+      "t": "Will {driver.last}'s streak decide the {league.short} title early?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.025",
+      "t": "{streak} Grand Prix wins in a row for {driver.last}!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "win_streak.h.026",
+      "t": "{team.name} crew win for the {streak.ord} straight race",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "win_streak.h.027",
+      "t": "{driver.last} and {codriver.last} make it {streak} rally wins in a row",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "win_streak.h.028",
+      "t": "Ballast cannot slow {driver.last}: {streak} touring wins on the bounce",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "win_streak.h.029",
+      "t": "{driver.last} wins a {streak.ord} straight drift final",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "win_streak.l.001",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name}, extending {driver.his} winning streak to {streak}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "win_streak.l.002",
+      "t": "That is {streak} wins in a row for {driver.name}, who beat {rival.name} by {gap} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "win_streak.l.003",
+      "t": "{driver.name} won again at the {venue.name}, a {streak.ord} straight victory in the {league.short}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "win_streak.l.004",
+      "t": "The winning run goes on for {driver.name}, now {streak} races long after round {round} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "win_streak.l.005",
+      "t": "{driver.name} is on an extraordinary run, and the {venue.name} made it {streak} wins in a row.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "win_streak.l.006",
+      "t": "The streak is alive and well: {driver.name} beat {rival.name} by {gap} for a {streak.ord} consecutive win.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "win_streak.l.007",
+      "t": "{rival.name} threw everything at {driver.name} at the {venue.name}, but the streak survived, now at {streak}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "win_streak.l.008",
+      "t": "For a while it looked like the run might end at the {venue.name}, but {driver.name} found a way to make it {streak}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "win_streak.l.009",
+      "t": "{driver.name} has now won {streak} in a row, a run that says as much about a passive field as about the winner.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "win_streak.l.010",
+      "t": "Another week, another {driver.name} win. The rest of the {league.short} has yet to find an answer, and the streak is at {streak}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "win_streak.l.011",
+      "t": "{driver.name} won at the {venue.name}. You may have read this sentence before; the streak is now {streak}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "win_streak.l.012",
+      "t": "Round {round} produced a shock result: just kidding, {driver.name} won again, {streak} in a row.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "win_streak.l.013",
+      "t": "{driver.name} has won {streak} in a row. The question for the {league.short} is no longer whether the streak ends, but who ends it.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.l.014",
+      "t": "With {streak} straight wins, {driver.name} is building a run that could reshape the season, and perhaps the record books.",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "win_streak.d.001",
+      "t": "The current streak stands at {streak} wins.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.002",
+      "t": "{driver.last} is {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.003",
+      "t": "{rival.name} was the nearest challenger, {gap} behind.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.004",
+      "t": "Wins this season for {driver.last}: {driver.wins}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.005",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.006",
+      "t": "{team.name} principal {team.principal} insisted the team is taking it one round at a time.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.007",
+      "t": "The streak began several rounds ago and has not looked like ending.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "win_streak.d.008",
+      "t": "{driver.name}, {driver.age}, has rarely looked so confident.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

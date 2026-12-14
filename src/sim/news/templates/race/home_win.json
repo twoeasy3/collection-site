@@ -1,0 +1,437 @@
+{
+  "event": "home_win",
+  "family": "race",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "home_win.h.001",
+      "t": "Home win for {driver.name} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.002",
+      "t": "{driver.last} wins on home soil in {venue.country}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.003",
+      "t": "{driver.natAdj} victory at the {venue.name} as {driver.last} wins round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.004",
+      "t": "{driver.last} delights the home crowd with a win in {venue.country}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.005",
+      "t": "Home hero! {driver.last} [[rules|conquers|owns]] the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.006",
+      "t": "The crowd goes wild as {driver.last} wins at home",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.007",
+      "t": "{venue.country} celebrates: {driver.last} wins at the {venue.name}!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.008",
+      "t": "Flags waving, horns blaring: {driver.last} wins in front of {driver.his} own fans",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.009",
+      "t": "With a nation watching, {driver.last} delivers at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.010",
+      "t": "{driver.last} carries the home hopes and wins round {round}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.011",
+      "t": "Home pressure, home glory: {driver.last} holds off {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.012",
+      "t": "{driver.last} answers the roar of the crowd with victory at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.013",
+      "t": "{driver.last} wins at home and will not be buying a drink in {venue.country} for a while",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.014",
+      "t": "Local driver wins locally: {driver.last} takes the {venue.name}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.015",
+      "t": "{driver.last} wins at the {venue.name}, saving {driver.his} fans the trip home in a bad mood",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.016",
+      "t": "Home advantage confirmed, at least for {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.017",
+      "t": "An emotional home win for {driver.last} at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.018",
+      "t": "{driver.last} wins in {venue.country}, with family in the crowd",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.019",
+      "t": "For {driver.last}, a home victory long dreamed of",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.020",
+      "t": "Quiet pride in {venue.country} as {driver.last} wins at home",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.021",
+      "t": "{driver.last} wins {driver.his} home race, the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "home_win.h.022",
+      "t": "Home crew triumph: {driver.last} wins after {venue.hours} hours at {venue.circuit}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "home_win.h.023",
+      "t": "Home stages, home hero: {driver.last} wins the rally in {venue.country}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "home_win.h.024",
+      "t": "{driver.last} wins a bruising home touring car race at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "home_win.h.025",
+      "t": "Home smoke! {driver.last} wins the drift final at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "home_win.l.001",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name}, a home victory in {venue.country}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "home_win.l.002",
+      "t": "In front of a home crowd, {driver.name} won at the {venue.name}, finishing {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "home_win.l.003",
+      "t": "{driver.name} gave {venue.country} something to celebrate, winning round {round} of the {league.short} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "home_win.l.004",
+      "t": "The {driver.natAdj} driver {driver.name} took a home win at the {venue.name}, {gap} clear of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "home_win.l.005",
+      "t": "The stands at the {venue.name} shook as {driver.name} crossed the line first, a home win for the ages.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "home_win.l.006",
+      "t": "{driver.name} has won at home! The {team.name} star beat {rival.name} by {gap} and {venue.country} is celebrating.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "home_win.l.007",
+      "t": "Every eye in {venue.country} was on {driver.name} at the {venue.name}, and {driver.he} delivered a win under enormous pressure.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "home_win.l.008",
+      "t": "{rival.name} tried to spoil the party, but {driver.name} held on to win at home by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "home_win.l.009",
+      "t": "{driver.name} won at the {venue.name} in {driver.his} home country, which should make the drive home considerably more pleasant.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "home_win.l.010",
+      "t": "The home crowd at the {venue.name} came hoping for a local winner, and {driver.name} obliged.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "home_win.l.011",
+      "t": "{driver.name} won at home at the {venue.name}, a victory {driver.he} dedicated to those who supported {driver.him} from the start.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "home_win.l.012",
+      "t": "There was a lump in many throats at the {venue.name} as {driver.name} took a home win in round {round}.",
+      "tones": [
+        "somber"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "home_win.d.001",
+      "t": "Home wins are never guaranteed, even for local favourites, which made this one sweeter.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.002",
+      "t": "The result moves {driver.last} to {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.003",
+      "t": "{rival.name} finished second, {gap} back.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.004",
+      "t": "{team.name} principal {team.principal} joined the celebrations with the travelling fans.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.005",
+      "t": "Ticket sales at the {venue.name} were reported to be strong.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.006",
+      "t": "{driver.name} is {driver.age} and races number {driver.number}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "home_win.d.007",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

@@ -1,0 +1,491 @@
+{
+  "event": "team_one_two",
+  "family": "race",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "team_one_two.h.001",
+      "t": "{team.name} one-two at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.002",
+      "t": "{driver.last} leads {teammate.last} home for a {team.name} one-two",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.003",
+      "t": "Double for {team.name} as {driver.last} and {teammate.last} finish first and second",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.004",
+      "t": "{driver.last} wins, {teammate.last} second: {team.name} dominate round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.005",
+      "t": "One-two! {team.name} [[sweep|own|rule]] the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.006",
+      "t": "Perfect day for {team.name}: {driver.last} and {teammate.last} top the podium",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.007",
+      "t": "Red-letter day for {team.name} as both cars finish at the front",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.008",
+      "t": "{driver.last} and {teammate.last} deliver a dream result for {team.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.009",
+      "t": "Teammates go to war at the {venue.name}, and {driver.last} wins it",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.010",
+      "t": "No team orders, no mercy: {driver.last} beats {teammate.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.011",
+      "t": "{driver.last} edges {teammate.last} in a fierce team battle for the win",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.012",
+      "t": "A one-two with tension: {driver.last} and {teammate.last} at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.013",
+      "t": "Rivals swept aside as {team.name} take a one-two at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.014",
+      "t": "The rest of the field has no answer to {team.name}'s one-two",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.015",
+      "t": "{team.name} lock out the top two, and the opposition looks lost",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.016",
+      "t": "One team, two cars, nobody else: a worrying one-two for the {league.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.017",
+      "t": "{team.name} take first and second, and the team photo gets crowded",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.018",
+      "t": "{driver.last} beats {teammate.last}; the team debrief will be interesting",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.019",
+      "t": "Everyone else at the {venue.name} was invited to {team.name}'s party",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.020",
+      "t": "{team.name} one-two: the garage argues over who carries the bigger trophy",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.021",
+      "t": "One-two at the {venue.name}: is {team.name} now the team to beat?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.022",
+      "t": "Will team harmony survive? {driver.last} beats {teammate.last} again",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.023",
+      "t": "After a one-two, will {team.name} start to favour {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.024",
+      "t": "Is a {team.name} title double now on the cards?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.025",
+      "t": "{team.name} one-two in the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "team_one_two.h.026",
+      "t": "Both {team.name} cars first and second after {venue.hours} hours at {venue.circuit}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "team_one_two.h.027",
+      "t": "{team.name} crews finish first and second at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "team_one_two.h.028",
+      "t": "{team.name} teammates trade paint on the way to a one-two",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "team_one_two.h.029",
+      "t": "All-{team.name} final: {driver.last} beats {teammate.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "team_one_two.l.001",
+      "t": "{team.name} took a one-two in round {round} of the {league.name} at the {venue.name}, {driver.name} winning from teammate {teammate.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "team_one_two.l.002",
+      "t": "{driver.name} led {teammate.name} across the line at the {venue.name} to give {team.name} first and second places.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "team_one_two.l.003",
+      "t": "It was a {team.name} one-two at the {venue.name}, with {driver.name} {gap} ahead of {teammate.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "team_one_two.l.004",
+      "t": "{team.name} principal {team.principal} watched both cars finish at the front at the {venue.name}, {driver.name} ahead of {teammate.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "team_one_two.l.005",
+      "t": "{team.name} could not have asked for more at the {venue.name}: {driver.name} won and {teammate.name} made it a one-two.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "team_one_two.l.006",
+      "t": "A day to frame at {team.name}. {driver.name} and {teammate.name} finished first and second, and the opposition never got close.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "team_one_two.l.007",
+      "t": "{driver.name} and {teammate.name} raced each other hard at the {venue.name}, and {driver.name} came out on top by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "team_one_two.l.008",
+      "t": "There were no team orders at the {venue.name}, just two teammates fighting for victory. {driver.name} won it, {teammate.name} followed.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "team_one_two.l.009",
+      "t": "{team.name}'s one-two at the {venue.name} was impressive, and it left the rest of the {league.short} looking a long way behind.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "team_one_two.l.010",
+      "t": "Rival teams were bystanders at the {venue.name}, where {driver.name} and {teammate.name} gave {team.name} the top two places.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "team_one_two.l.011",
+      "t": "{team.name} finished first and second at the {venue.name}, which made the post-race meeting short and the photo long.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "team_one_two.l.012",
+      "t": "{driver.name} beat teammate {teammate.name} at the {venue.name}, a fact that may come up at the next team dinner.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "team_one_two.l.013",
+      "t": "A one-two at the {venue.name} marks {team.name} as the form team. How long before the teammates' rivalry becomes a problem?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.l.014",
+      "t": "{team.name} took the top two at the {venue.name}. Is the {league.short} title now a two-driver, one-team affair?",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "team_one_two.d.001",
+      "t": "The gap between the teammates at the finish was {gap}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.002",
+      "t": "{driver.last} is {driver.pos.ord} in the standings, {teammate.last} {teammate.pos.ord}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.003",
+      "t": "It is a result that boosts {team.name} in the team standings.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.004",
+      "t": "Team principal {team.principal} confirmed both drivers were free to race.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.005",
+      "t": "Rounds left this season: {rounds.left}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.006",
+      "t": "{driver.last} now has {driver.points} points to {teammate.last}'s {teammate.points}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "team_one_two.d.007",
+      "t": "The best of the rest finished well behind the two {team.name} cars.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    }
+  ],
+  "quotes": []
+}

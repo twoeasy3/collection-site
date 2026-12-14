@@ -1,0 +1,1017 @@
+{
+  "event": "close_win",
+  "family": "race",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "close_win.h.001",
+      "t": "{driver.last} beats {rival.last} by {gap} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.002",
+      "t": "Narrow victory for {driver.name} in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.003",
+      "t": "{driver.last} holds off {rival.last} to win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.004",
+      "t": "Just {gap} separates {driver.last} and {rival.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.005",
+      "t": "[[Thriller|Cliffhanger|Nail-biter]] at the {venue.name}! {driver.last} wins by {gap}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.006",
+      "t": "{driver.last} wins the race of the season at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.007",
+      "t": "By a whisker! {driver.last} edges {rival.last} in a classic",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.008",
+      "t": "Heart-stopping stuff as {driver.last} snatches round {round}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.009",
+      "t": "{driver.last} and {rival.last} fight to the line, and {driver.last} wins by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.010",
+      "t": "Photo finish at the {venue.name}: {driver.last} by the narrowest of margins",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "when": {
+        "margin": [
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "close_win.h.011",
+      "t": "Down to the wire: {driver.last} survives {rival.last}'s final charge",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.012",
+      "t": "{rival.last} came within {gap} of glory, but {driver.last} took it",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.013",
+      "t": "Inches decide it at the {venue.name}, and they go {driver.last}'s way",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ],
+      "when": {
+        "margin": [
+          "photo",
+          "close"
+        ]
+      }
+    },
+    {
+      "id": "close_win.h.014",
+      "t": "{rival.last} let it slip: {driver.last} wins by {gap} at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.015",
+      "t": "So close, so costly: {rival.last} falls just short at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.016",
+      "t": "{driver.last} wins at the {venue.name} after {rival.last} hesitates once too often",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.017",
+      "t": "Second by {gap}: {rival.last} will rue a missed chance in round {round}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.018",
+      "t": "{driver.last} wins by {gap}; {rival.last} requests a recount",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.019",
+      "t": "{gap}: the difference between champagne and a long drive home",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.020",
+      "t": "{driver.last} beats {rival.last} by roughly the width of a sticker",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.021",
+      "t": "Round {round} decided by {gap}, and possibly by a sneeze",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.022",
+      "t": "Heartbreak for {rival.last} as {driver.last} wins by {gap}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.023",
+      "t": "{gap} short: a painful afternoon for {rival.last} at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.024",
+      "t": "{driver.last} wins, and {rival.last} is left to wonder what if",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.025",
+      "t": "Joy for one, despair for the other: {driver.last} pips {rival.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.026",
+      "t": "{driver.last} beats {rival.last} by {gap}: is this the rivalry of the season?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.027",
+      "t": "After the {venue.name}, will {rival.last} come back stronger or rattled?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.028",
+      "t": "Could the narrow win at the {venue.name} decide the {league.short} title?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.029",
+      "t": "Is there more to come between {driver.last} and {rival.last}? Round {round} suggests yes",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "close_win.h.030",
+      "t": "{driver.last} out-brakes {rival.last} at the final corner to win at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.031",
+      "t": "Side by side to the flag! {driver.last} wins the {venue.name} by {gap}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.032",
+      "t": "{driver.last} resists {rival.last} in the boost zone to win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.033",
+      "t": "Worn tyres, closing rival: {driver.last} hangs on at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.034",
+      "t": "Last-lap defence earns {driver.last} the win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.035",
+      "t": "{driver.last} wins at the {venue.name}; {rival.last}'s front wing was in the photo too",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "close_win.h.036",
+      "t": "After {venue.hours} hours, just {gap} decides it at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.037",
+      "t": "Hours of racing, seconds in it: {driver.last} wins at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.038",
+      "t": "{driver.last} holds on through the final stint to win by {gap}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.039",
+      "t": "The final driver change nearly cost it, but {team.name} win at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.040",
+      "t": "{team.name} win at the {venue.name} by {gap} after a long night",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.041",
+      "t": "{venue.hours} hours of racing, decided by less time than a pit stop",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.h.042",
+      "t": "Decided on the final stage: {driver.last} wins at the {venue.name} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.043",
+      "t": "{driver.last} and {codriver.last} snatch it on the last split",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.044",
+      "t": "{driver.last} wins at the {venue.name} after {venue.stages} stages, by just {gap}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.045",
+      "t": "One bad pace note from disaster, {driver.last} wins at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.046",
+      "t": "Stage by stage, {driver.last} clawed back time and won by {gap}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.047",
+      "t": "{venue.stages} stages and {gap} in it: {driver.last} wins the {venue.name}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.h.048",
+      "t": "Bumper to bumper to the line: {driver.last} wins at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.049",
+      "t": "Door-to-door to the flag! {driver.last} edges {rival.last} at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.050",
+      "t": "{driver.last} survives a last-lap nudge to win at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.051",
+      "t": "{rival.last} tried the bump-and-run, but {driver.last} held firm",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.052",
+      "t": "Touring car thriller goes to {driver.last} by {gap} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.053",
+      "t": "{driver.last} wins by {gap}; {rival.last}'s bumper got there a moment later",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.h.054",
+      "t": "Judges split, then decide: {driver.last} beats {rival.last} at the {venue.name}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.h.055",
+      "t": "Tandem of the year? {driver.last} edges {rival.last} by {gap}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.h.056",
+      "t": "{driver.last} wins the {venue.name} final by {gap} on style",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.h.057",
+      "t": "Door-to-door in the smoke: {driver.last} beats {rival.last} by a hair",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.h.058",
+      "t": "Chase run proves decisive as {driver.last} takes the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.h.059",
+      "t": "{driver.last} wins by {gap}; the judges need a lie-down",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "close_win.l.001",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name} by just {gap} from {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "close_win.l.002",
+      "t": "Only {gap} separated winner {driver.name} and runner-up {rival.name} at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "close_win.l.003",
+      "t": "{driver.name} edged {rival.name} at the {venue.name} to win round {round}, the margin a slender {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "close_win.l.004",
+      "t": "Round {round} at the {venue.name} went to {driver.name} after a close fight with {rival.name}, settled by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "close_win.l.005",
+      "t": "A close contest at the {venue.name} ended with {driver.name} on top and {rival.name} {gap} behind.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "close_win.l.006",
+      "t": "Edge-of-the-seat stuff at the {venue.name}, where {driver.name} beat {rival.name} by {gap} in a contest nobody will forget.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "close_win.l.007",
+      "t": "Fans at the {venue.name} got their money's worth: {driver.name} and {rival.name} went at it all the way, and {driver.name} won by {gap}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "close_win.l.008",
+      "t": "What a race. {driver.name} won round {round} by {gap}, and the {league.short} has a new instant classic.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "close_win.l.009",
+      "t": "{rival.name} threw everything at {driver.name} in the closing moments at the {venue.name}, and came up {gap} short.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "close_win.l.010",
+      "t": "Neither {driver.name} nor {rival.name} gave an inch at the {venue.name}; in the end, {gap} was the difference.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "close_win.l.011",
+      "t": "It came down to the final moments at the {venue.name}, and {driver.name} found just enough to beat {rival.name} by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "close_win.l.012",
+      "t": "With everything on the line, {driver.name} held {driver.his} nerve at the {venue.name} and won by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "close_win.l.013",
+      "t": "{rival.name} had the pace to win at the {venue.name} but not the finish, losing out to {driver.name} by {gap}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "close_win.l.014",
+      "t": "A win for {driver.name} by {gap}, and a defeat {rival.name} will struggle to explain after leading the chase for so long.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "close_win.l.015",
+      "t": "{driver.name} won at the {venue.name}, but the bigger story is a chance thrown away by {rival.name}, {gap} short.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "close_win.l.016",
+      "t": "{driver.name} won at the {venue.name} by {gap}, a margin best measured with a very good stopwatch.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "close_win.l.017",
+      "t": "{rival.name} finished {gap} behind {driver.name} at the {venue.name}, and has presumably already watched the replay several times.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "close_win.l.018",
+      "t": "In a race that could have been settled by a coin toss, {driver.name} won at the {venue.name}. The coin was not consulted.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "close_win.l.019",
+      "t": "For {rival.name}, a {gap} defeat at the {venue.name} will hurt for some time; {driver.name} took the win.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "close_win.l.020",
+      "t": "{driver.name} won at the {venue.name}, and {rival.name} sat alone afterwards, {gap} from a victory that felt within reach.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "close_win.l.021",
+      "t": "{driver.name} beat {rival.name} by {gap} at the {venue.name}. If this is a preview of the rest of the {league.short} season, buckle up.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.l.022",
+      "t": "A {gap} win for {driver.name} at the {venue.name} could prove decisive come the end of the season, or it could be the first of many such duels.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.l.023",
+      "t": "{driver.name} and {codriver.name} won the {venue.name} by {gap}, decided only on the final stage.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.l.024",
+      "t": "After {venue.hours} hours of racing at the {venue.name}, the {team.name} car won by just {gap}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.l.025",
+      "t": "{driver.name} beat {rival.name} by {gap} in the final at the {venue.name}, the judges splitting the pair on the chase run.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.l.026",
+      "t": "{driver.name} won a touring car race at the {venue.name} that went door-to-door to the line, {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.l.027",
+      "t": "{driver.name} defended for the final laps at the {venue.name} to win the Grand Prix by {gap} from {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "close_win.d.001",
+      "t": "The official margin was {gap}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.002",
+      "t": "{driver.last} moves to {driver.pos.ord} in the standings on {driver.points} points; {rival.last} is {rival.pos.ord}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.003",
+      "t": "{rival.name} led for part of the event before the decisive moment.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.004",
+      "t": "Wins this season for {driver.last}: {driver.wins}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.005",
+      "t": "With {rounds.left} rounds remaining, every point counts.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.006",
+      "t": "{team.name} principal {team.principal} admitted to watching the finish through half-closed eyes.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.007",
+      "t": "Stewards reviewed the final moments and confirmed the result.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.008",
+      "t": "It was among the closest finishes the {league.short} has seen in {season.label}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.009",
+      "t": "Teammate {teammate.name} watched the finish from further back.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "close_win.d.010",
+      "t": "The two crews shook hands at the end of the final stage.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "close_win.d.011",
+      "t": "{driver.last} had started from {grid.ord} on the grid.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "gp",
+        "touring"
+      ]
+    },
+    {
+      "id": "close_win.d.012",
+      "t": "The margin after {venue.hours} hours was the smallest of the race.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "close_win.d.013",
+      "t": "The judges took longer than usual to confirm the result.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "close_win.d.014",
+      "t": "Neither driver had much tyre left by the end.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "gp",
+        "touring",
+        "endurance"
+      ]
+    }
+  ],
+  "quotes": []
+}

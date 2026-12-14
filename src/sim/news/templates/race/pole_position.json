@@ -1,0 +1,993 @@
+{
+  "event": "pole_position",
+  "family": "race",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "pole_position.h.001",
+      "t": "{driver.last} takes pole at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.002",
+      "t": "Pole position for {driver.name} in round {round}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.003",
+      "t": "{driver.last} beats {rival.last} to the top spot in qualifying",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.004",
+      "t": "{team.name} driver {driver.last} starts from the front at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.005",
+      "t": "{driver.last} [[smashes|blitzes|nails]] qualifying at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.006",
+      "t": "Lightning lap! {driver.last} grabs pole by {gap}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.007",
+      "t": "Fastest of all: {driver.last} on pole at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.008",
+      "t": "{driver.last} puts it on pole with a lap to remember",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.009",
+      "t": "{driver.last} snatches pole from {rival.last} at the last moment",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.010",
+      "t": "Qualifying thriller at the {venue.name}: {driver.last} on pole by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.011",
+      "t": "{driver.last} finds time from nowhere to take pole",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.012",
+      "t": "Pole by {gap}: {driver.last} beats {rival.last} in a tense session",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.013",
+      "t": "{rival.last} misses out as {driver.last} takes pole at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.014",
+      "t": "{driver.last} on pole as the favourites fumble qualifying",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.015",
+      "t": "Messy session for the frontrunners hands {driver.last} pole",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.016",
+      "t": "Pole for {driver.last}; {rival.last} has some thinking to do",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.017",
+      "t": "{driver.last} on pole, everyone else on the wrong side of {gap}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.018",
+      "t": "{driver.last} qualifies first, which helps with the view",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.019",
+      "t": "Best seat in the house at the {venue.name} goes to {driver.last}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.020",
+      "t": "{driver.last} on pole; {rival.last} already on the phone to the engineers",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.021",
+      "t": "A pole that {driver.last} has waited a long time for",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.022",
+      "t": "{driver.last} takes pole at the {venue.name}, but the hard part comes tomorrow",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.023",
+      "t": "Pole for {driver.last} on a sober day at the {venue.name}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.024",
+      "t": "{driver.last} starts first, quietly and without fuss",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.025",
+      "t": "{driver.last} on pole: can {driver.he} turn it into a win at the {venue.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.026",
+      "t": "Pole by {gap}. Is {driver.last} the favourite for round {round}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.027",
+      "t": "Does pole at the {venue.name} make {driver.last} the one to watch?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.028",
+      "t": "{driver.last} leads qualifying, but will the pace hold on race day?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "pole_position.h.029",
+      "t": "{driver.last} on pole for the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.030",
+      "t": "Every apex kissed: {driver.last} grabs pole at the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.031",
+      "t": "Final run, final sector, pole: {driver.last} beats {rival.last} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.032",
+      "t": "{driver.last} heads the grid as {rival.last} lines up second",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.033",
+      "t": "Purple sectors everywhere as {driver.last} takes pole",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.034",
+      "t": "{driver.last} takes pole; tyre warmers report a job well done",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "gp"
+      ]
+    },
+    {
+      "id": "pole_position.h.035",
+      "t": "{driver.last} sets the pole time for {team.name} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.036",
+      "t": "{team.name} on pole for the {venue.name}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.037",
+      "t": "{driver.last} snatches pole for {team.name} with a late flyer",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.038",
+      "t": "Pole for {team.name} as {driver.last} tops qualifying",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.039",
+      "t": "One perfect lap puts {team.name} at the front for {venue.hours} hours of racing",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.040",
+      "t": "Pole for {team.name}, with only {venue.hours} hours left to defend it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.h.041",
+      "t": "{driver.last} quickest in qualifying at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.042",
+      "t": "{driver.last} and {codriver.last} top the qualifying stage",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.043",
+      "t": "{driver.last} edges {rival.last} for first pick of start position",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.044",
+      "t": "{driver.last} sets the pace in the qualifying stage at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.045",
+      "t": "Fastest through the qualifying stage: {driver.last} leads the way",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.046",
+      "t": "{driver.last} wins the right to clean the road, which is a mixed blessing",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.h.047",
+      "t": "{driver.last} takes touring car pole at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.048",
+      "t": "{driver.last} rockets to pole and a bonus point",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.049",
+      "t": "{driver.last} beats {rival.last} to pole by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.050",
+      "t": "Pole and the bonus point for {driver.last} at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.051",
+      "t": "Pole for {driver.last}: front-row start, clean air guaranteed",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.052",
+      "t": "{driver.last} on pole, the only place on the grid with no bumper behind it... yet",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.h.053",
+      "t": "{driver.last} tops drift qualifying at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.h.054",
+      "t": "Huge angle, perfect line: {driver.last} leads qualifying",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.h.055",
+      "t": "{driver.last} edges {rival.last} for the top seed by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.h.056",
+      "t": "{driver.last} is top seed for the bracket at the {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.h.057",
+      "t": "Judges love it: {driver.last} heads the qualifying runs",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.h.058",
+      "t": "{driver.last} tops qualifying; the bracket now has a target on it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "pole_position.l.001",
+      "t": "{driver.name} ({team.name}) took pole position for round {round} of the {league.name} at the {venue.name}, {gap} quicker than {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "pole_position.l.002",
+      "t": "{driver.name} will start from the front at the {venue.name} after beating {rival.name} by {gap} in qualifying.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "pole_position.l.003",
+      "t": "Qualifying at the {venue.name} went to {driver.name}, who put the {team.name} car on pole for round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "pole_position.l.004",
+      "t": "{driver.name} was fastest in qualifying for round {round} at the {venue.name}, with {rival.name} {gap} behind.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "pole_position.l.005",
+      "t": "The top spot for round {round} belongs to {driver.name}, quickest of all at the {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "pole_position.l.006",
+      "t": "{driver.name} produced a stunning lap at the {venue.name} to take pole by {gap}, and {team.name} are buzzing.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "pole_position.l.007",
+      "t": "Fastest, cleanest, bravest: {driver.name} grabbed pole at the {venue.name} and left {rival.name} {gap} behind.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "pole_position.l.008",
+      "t": "Hold on to your hats: {driver.name} is on pole for round {round}, and that lap at the {venue.name} was something special.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "pole_position.l.009",
+      "t": "With the clock running down at the {venue.name}, {driver.name} found {gap} on {rival.name} to steal pole.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "pole_position.l.010",
+      "t": "Pole changed hands several times at the {venue.name} before {driver.name} settled it with a final effort.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "pole_position.l.011",
+      "t": "{rival.name} looked set for pole until {driver.name} crossed the line {gap} quicker at the last moment.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "pole_position.l.012",
+      "t": "{driver.name} took pole at the {venue.name}, profiting from a session in which several frontrunners got it badly wrong.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "pole_position.l.013",
+      "t": "{rival.name} had the pace for pole at the {venue.name} but not the lap, leaving {driver.name} to start from the front.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "pole_position.l.014",
+      "t": "{driver.name} took pole at the {venue.name}, which means a clear view and a lot of people staring at the back of the {team.name} car.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "pole_position.l.015",
+      "t": "{driver.name} will start first at the {venue.name}, {gap} ahead of {rival.name}, who would like a word with the stopwatch.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "pole_position.l.016",
+      "t": "Qualifying at the {venue.name} ended with {driver.name} on top and everyone else drawing up excuses.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "pole_position.l.017",
+      "t": "{driver.name} took pole at the {venue.name} calmly and without celebration, aware that the race is what counts.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "pole_position.l.018",
+      "t": "There was little fanfare as {driver.name} secured pole for round {round}; {team.name} know the job is only half done.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "pole_position.l.019",
+      "t": "{driver.name} is on pole at the {venue.name}. History says that is a strong start; whether it holds is another matter.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.l.020",
+      "t": "Pole for {driver.name} by {gap} at the {venue.name}. Is {rival.name} saving something for the race?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.l.021",
+      "t": "{driver.name} put the {team.name} car on pole for the {venue.name}, {gap} clear of the nearest rival.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.l.022",
+      "t": "{driver.name} and {codriver.name} were quickest through the qualifying stage at the {venue.name}, earning first pick of road position.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.l.023",
+      "t": "{driver.name} topped qualifying at the {venue.name}, the judges scoring {driver.his} run highest on line, angle and style.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.l.024",
+      "t": "{driver.name} took touring car pole at the {venue.name} and the bonus point that comes with it.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.l.025",
+      "t": "{driver.name} will start the {venue.name} from pole, {gap} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "gp"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "pole_position.d.001",
+      "t": "The pole margin was {gap}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.002",
+      "t": "{rival.name} starts alongside in second.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.003",
+      "t": "{driver.last} comes into the round {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.004",
+      "t": "Teammate {teammate.name} qualified further back.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.005",
+      "t": "{team.name} have now shown front-running pace at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.006",
+      "t": "Track conditions improved through the session, rewarding a late run.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.007",
+      "t": "{driver.name}, {driver.age}, races number {driver.number} for {team.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.008",
+      "t": "{rival.last} is {rival.pos.ord} in the standings heading into the round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.009",
+      "t": "The race itself is round {round} of the {league.short} season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.010",
+      "t": "The {driver.natAdj} driver kept the car out of trouble throughout qualifying.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ]
+    },
+    {
+      "id": "pole_position.d.011",
+      "t": "In the {league.short}, pole also brings a bonus point.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "pole_position.d.012",
+      "t": "Top seed means {driver.last} faces the lowest qualifier in the first battle.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "pole_position.d.013",
+      "t": "The race distance is {venue.hours} hours, so pole is only the first step.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "endurance"
+      ]
+    },
+    {
+      "id": "pole_position.d.014",
+      "t": "{venue.stages} stages await, starting with the first run in the morning.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "rally"
+      ]
+    },
+    {
+      "id": "pole_position.d.015",
+      "t": "The fight for the first corner will decide much at the {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "gp",
+        "touring"
+      ]
+    }
+  ],
+  "quotes": []
+}

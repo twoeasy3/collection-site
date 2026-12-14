@@ -280,6 +280,7 @@ export async function handlePublicRoute(request, env, url, helpers) {
   const now = helpers.now ?? Date.now();
   const db = env.DB;
   const [, route, arg, sub] = m;
+  if (sub && route !== 'league') return null;
 
   const meta = await readMeta(db);
   if (!meta) return json({ error: 'Simulation not seeded' }, 503);

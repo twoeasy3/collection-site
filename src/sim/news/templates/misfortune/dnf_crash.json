@@ -19,7 +19,7 @@
     },
     {
       "id": "dnf_crash.h.002",
-      "t": "Accident ends {driver.last}'s race at {venue.name}",
+      "t": "Accident ends {driver.last}'s race at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -168,7 +168,7 @@
     },
     {
       "id": "dnf_crash.h.013",
-      "t": "Crash at {venue.name} ends {driver.last}'s challenge",
+      "t": "Crash at the {venue.name} ends {driver.last}'s challenge",
       "tones": [
         "dramatic"
       ],
@@ -517,7 +517,7 @@
     },
     {
       "id": "dnf_crash.h.039",
-      "t": "{driver.last} rolls out of {venue.name}",
+      "t": "{driver.last} rolls out of the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -758,7 +758,7 @@
   "ledes": [
     {
       "id": "dnf_crash.l.001",
-      "t": "{driver.name} crashed out of round {round} of the {league.name} at {venue.name}, ending {driver.his} race in the {team.name} car.",
+      "t": "{driver.name} crashed out of round {round} of the {league.name} at the {venue.name}, ending {driver.his} race in the {team.name} car.",
       "tones": [
         "neutral",
         "critical",
@@ -777,7 +777,7 @@
     },
     {
       "id": "dnf_crash.l.002",
-      "t": "An accident at {venue.name} brought {driver.name}'s race to a premature close, leaving {team.name} with work to do before the next round.",
+      "t": "An accident at the {venue.name} brought {driver.name}'s race to a premature close, leaving {team.name} with work to do before the next round.",
       "tones": [
         "neutral",
         "critical",
@@ -794,7 +794,7 @@
     },
     {
       "id": "dnf_crash.l.003",
-      "t": "{driver.name} ({team.name}) failed to finish round {round} after losing control and making contact with the barrier at {venue.name}.",
+      "t": "{driver.name} ({team.name}) failed to finish round {round} after losing control and making contact with the barrier at the {venue.name}.",
       "tones": [
         "neutral",
         "critical",
@@ -812,7 +812,7 @@
     },
     {
       "id": "dnf_crash.l.004",
-      "t": "Round {round} ended early for {driver.name}, who went off at {venue.name} and could not continue.",
+      "t": "Round {round} ended early for {driver.name}, who went off at the {venue.name} and could not continue.",
       "tones": [
         "neutral",
         "critical",
@@ -829,7 +829,7 @@
     },
     {
       "id": "dnf_crash.l.005",
-      "t": "The {league.short} field was one car lighter after {driver.name} crashed out at {venue.name}.",
+      "t": "The {league.short} field was one car lighter after {driver.name} crashed out at the {venue.name}.",
       "tones": [
         "neutral",
         "critical",
@@ -863,7 +863,7 @@
     },
     {
       "id": "dnf_crash.l.007",
-      "t": "There was no finish at {venue.name} for {driver.name}, whose race ended against the barrier.",
+      "t": "There was no finish at the {venue.name} for {driver.name}, whose race ended against the barrier.",
       "tones": [
         "neutral",
         "critical",
@@ -879,7 +879,7 @@
     },
     {
       "id": "dnf_crash.l.008",
-      "t": "Contact with the barrier ended {driver.name}'s involvement at {venue.name}, a costly retirement for {team.name} in round {round}.",
+      "t": "Contact with the barrier ended {driver.name}'s involvement at the {venue.name}, a costly retirement for {team.name} in round {round}.",
       "tones": [
         "neutral",
         "critical",
@@ -897,7 +897,7 @@
     },
     {
       "id": "dnf_crash.l.009",
-      "t": "It happened in a heartbeat. {driver.name} lost the car at {venue.name}, and the {team.name} driver's race was over.",
+      "t": "It happened in a heartbeat. {driver.name} lost the car at the {venue.name}, and the {team.name} driver's race was over.",
       "tones": [
         "dramatic"
       ],
@@ -912,7 +912,7 @@
     },
     {
       "id": "dnf_crash.l.010",
-      "t": "{driver.name} was pushing hard at {venue.name} when the car snapped away from {driver.him}, ending {driver.his} round {round} on the spot.",
+      "t": "{driver.name} was pushing hard at the {venue.name} when the car snapped away from {driver.him}, ending {driver.his} round {round} on the spot.",
       "tones": [
         "dramatic"
       ],
@@ -927,7 +927,7 @@
     },
     {
       "id": "dnf_crash.l.011",
-      "t": "A sudden loss of control sent {driver.name} off at {venue.name}, and the damage was too great for {team.name} to repair in time.",
+      "t": "A sudden loss of control sent {driver.name} off at the {venue.name}, and the damage was too great for {team.name} to repair in time.",
       "tones": [
         "dramatic"
       ],
@@ -942,7 +942,7 @@
     },
     {
       "id": "dnf_crash.l.012",
-      "t": "{driver.name} will look back on round {round} with regret: an unforced error at {venue.name} put the {team.name} car into the barrier and cost the team a result.",
+      "t": "{driver.name} will look back on round {round} with regret: an unforced error at the {venue.name} put the {team.name} car into the barrier and cost the team a result.",
       "tones": [
         "critical"
       ],
@@ -958,7 +958,7 @@
     },
     {
       "id": "dnf_crash.l.013",
-      "t": "The accident was of {driver.name}'s own making, a misjudgement at {venue.name} that left {team.name} with nothing to show from round {round}.",
+      "t": "The accident was of {driver.name}'s own making, a misjudgement at the {venue.name} that left {team.name} with nothing to show from round {round}.",
       "tones": [
         "critical"
       ],
@@ -974,7 +974,7 @@
     },
     {
       "id": "dnf_crash.l.014",
-      "t": "{team.name} needed points at {venue.name}. Instead, {driver.name} delivered a damaged car and an early exit.",
+      "t": "{team.name} needed points at the {venue.name}. Instead, {driver.name} delivered a damaged car and an early exit.",
       "tones": [
         "critical"
       ],
@@ -989,7 +989,7 @@
     },
     {
       "id": "dnf_crash.l.015",
-      "t": "{driver.name} spent part of round {round} conducting a close inspection of the barrier at {venue.name}, a test the {team.name} car did not pass.",
+      "t": "{driver.name} spent part of round {round} conducting a close inspection of the barrier at the {venue.name}, a test the {team.name} car did not pass.",
       "tones": [
         "wry"
       ],
@@ -1005,7 +1005,7 @@
     },
     {
       "id": "dnf_crash.l.016",
-      "t": "Grip, it turns out, is finite. {driver.name} found the end of it at {venue.name} and retired from round {round}.",
+      "t": "Grip, it turns out, is finite. {driver.name} found the end of it at the {venue.name} and retired from round {round}.",
       "tones": [
         "wry"
       ],
@@ -1020,7 +1020,7 @@
     },
     {
       "id": "dnf_crash.l.017",
-      "t": "A frustrating round for {driver.name} ended early at {venue.name}, an accident leaving the {team.name} garage with a repair job and no points.",
+      "t": "A frustrating round for {driver.name} ended early at the {venue.name}, an accident leaving the {team.name} garage with a repair job and no points.",
       "tones": [
         "somber"
       ],
@@ -1035,7 +1035,7 @@
     },
     {
       "id": "dnf_crash.l.018",
-      "t": "{driver.name} climbed from the damaged {team.name} car at {venue.name}, round {round} over well short of the finish.",
+      "t": "{driver.name} climbed from the damaged {team.name} car at the {venue.name}, round {round} over well short of the finish.",
       "tones": [
         "somber"
       ],
@@ -1051,7 +1051,7 @@
     },
     {
       "id": "dnf_crash.l.019",
-      "t": "{driver.name} crashed out of the grand prix at {venue.name}, the {team.name} car sliding into the barrier and bringing out the yellow flags.",
+      "t": "{driver.name} crashed out of the grand prix at the {venue.name}, the {team.name} car sliding into the barrier and bringing out the yellow flags.",
       "tones": [
         "neutral",
         "critical",
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "dnf_crash.l.020",
-      "t": "A mistake under braking sent {driver.name} into the run-off at {venue.name}, and the {team.name} car was too damaged to continue the grand prix.",
+      "t": "A mistake under braking sent {driver.name} into the run-off at the {venue.name}, and the {team.name} car was too damaged to continue the grand prix.",
       "tones": [
         "neutral",
         "critical",
@@ -1085,7 +1085,7 @@
     },
     {
       "id": "dnf_crash.l.021",
-      "t": "{driver.name} crashed the {team.name} car at {venue.name}, ending the race for the whole crew after hours of shared effort.",
+      "t": "{driver.name} crashed the {team.name} car at the {venue.name}, ending the race for the whole crew after hours of shared effort.",
       "tones": [
         "neutral",
         "critical",
@@ -1102,7 +1102,7 @@
     },
     {
       "id": "dnf_crash.l.022",
-      "t": "Caught out while negotiating traffic, {driver.name} went off at {venue.name} and the {team.name} entry was retired.",
+      "t": "Caught out while negotiating traffic, {driver.name} went off at the {venue.name} and the {team.name} entry was retired.",
       "tones": [
         "neutral",
         "critical",
@@ -1119,7 +1119,7 @@
     },
     {
       "id": "dnf_crash.l.023",
-      "t": "{driver.name} left the road at {venue.name}, and the {team.name} car was too damaged to make it back to service.",
+      "t": "{driver.name} left the road at the {venue.name}, and the {team.name} car was too damaged to make it back to service.",
       "tones": [
         "neutral",
         "critical",
@@ -1136,7 +1136,7 @@
     },
     {
       "id": "dnf_crash.l.024",
-      "t": "{driver.name}'s rally ended in a ditch at {venue.name}, the crew unable to get the car back onto the road.",
+      "t": "{driver.name}'s rally ended in a ditch at the {venue.name}, the crew unable to get the car back onto the road.",
       "tones": [
         "neutral",
         "critical",
@@ -1152,7 +1152,7 @@
     },
     {
       "id": "dnf_crash.l.025",
-      "t": "{driver.name} was eliminated from round {round} after contact in a crowded pack at {venue.name}, the {team.name} car out with suspension damage.",
+      "t": "{driver.name} was eliminated from round {round} after contact in a crowded pack at the {venue.name}, the {team.name} car out with suspension damage.",
       "tones": [
         "neutral",
         "critical",
@@ -1170,7 +1170,7 @@
     },
     {
       "id": "dnf_crash.l.026",
-      "t": "Bumper-to-bumper racing at {venue.name} claimed {driver.name}, who crashed out after a tangle with another car.",
+      "t": "Bumper-to-bumper racing at the {venue.name} claimed {driver.name}, who crashed out after a tangle with another car.",
       "tones": [
         "neutral",
         "critical",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "dnf_crash.l.027",
-      "t": "{driver.name} hit the wall during a battle at {venue.name}, the damage ending the {team.name} driver's run through the bracket.",
+      "t": "{driver.name} hit the wall during a battle at the {venue.name}, the damage ending the {team.name} driver's run through the bracket.",
       "tones": [
         "neutral",
         "critical",
@@ -1203,7 +1203,7 @@
     },
     {
       "id": "dnf_crash.l.028",
-      "t": "An overcommitted entry put {driver.name} into the wall at {venue.name}, and with it went any hope of progressing in the bracket.",
+      "t": "An overcommitted entry put {driver.name} into the wall at the {venue.name}, and with it went any hope of progressing in the bracket.",
       "tones": [
         "neutral",
         "critical",
