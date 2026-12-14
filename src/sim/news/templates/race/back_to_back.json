@@ -205,6 +205,86 @@
     },
     {
       "id": "back_to_back.h.021",
+      "t": "{driver.last} wins again, and the {league.short} field has gone quiet",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.022",
+      "t": "Two in a row for {driver.last} as rivals keep making the same mistakes",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.023",
+      "t": "{rival.last} beaten again: {driver.last}'s double exposes the chasers",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.024",
+      "t": "Same winner, same problems for the rest: {driver.last} doubles up",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.025",
+      "t": "A second win for {driver.last}, earned the hard way",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.026",
+      "t": "{driver.last} wins again, with little time for celebration",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.027",
+      "t": "Two wins, one quiet smile: {driver.last} keeps {driver.his} head down",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.028",
+      "t": "For {driver.last}, consecutive wins after a long road back",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "back_to_back.h.029",
       "t": "{driver.last} takes a second straight Grand Prix win at the {venue.name}",
       "tones": [
         "neutral"
@@ -214,7 +294,7 @@
       ]
     },
     {
-      "id": "back_to_back.h.022",
+      "id": "back_to_back.h.030",
       "t": "Second endurance win in a row for {driver.last} and the {team.name} crew",
       "tones": [
         "neutral"
@@ -224,7 +304,7 @@
       ]
     },
     {
-      "id": "back_to_back.h.023",
+      "id": "back_to_back.h.031",
       "t": "{driver.last} and {codriver.last} win back-to-back rallies",
       "tones": [
         "hype"
@@ -234,7 +314,7 @@
       ]
     },
     {
-      "id": "back_to_back.h.024",
+      "id": "back_to_back.h.032",
       "t": "Extra ballast, same result: {driver.last} wins again at the {venue.name}",
       "tones": [
         "dramatic"
@@ -244,7 +324,7 @@
       ]
     },
     {
-      "id": "back_to_back.h.025",
+      "id": "back_to_back.h.033",
       "t": "Consecutive drift finals won by {driver.last}",
       "tones": [
         "hype"

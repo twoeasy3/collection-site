@@ -85,6 +85,9 @@ export function relaxedPool(pool, fallbackPool, ctx) {
   return { pool: [], source: 'none', relaxed: 4 };
 }
 
+/** Max ids stored per pool key in memory.recent (bounds world:meta size). */
+export const RECENT_STORE_MAX = 18;
+
 /** LRU window length for a pool of n eligible templates. */
 export const recentWindow = (n) => Math.max(3, Math.floor(0.6 * n));
 
@@ -94,7 +97,8 @@ export const emptyMemory = () => ({ recent: {}, entityRecent: {} });
 /**
  * Anti-repeat weighted choice (§4.5 steps 2–6). MUTATES `memory` (push onto recent, stamp entityRecent).
  * @param {any[]} pool eligible templates
- * @param {{ poolKey:string, leadEntity?:string|null, day:number }} ctx
+ * @param {{ poolKey:string, leadEntity?:string|null, day:number, stampEntity?:boolean }} ctx
+ *   stampEntity false ⇒ the entity rule still filters, but this pick is not recorded in entityRecent
  * @param {{ recent:Record<string,string[]>, entityRecent:Record<string,Record<string,number>> }} memory
  * @param {() => number} rng exactly one draw when the pool is non-empty
  * @returns {any|null}
@@ -126,8 +130,11 @@ export function chooseTemplate(pool, ctx, memory, rng) {
     if (fresh.length) candidates = fresh;
   }
   const chosen = weightedPick(rng, candidates, (t) => (typeof t.w === 'number' ? t.w : 1));
-  memory.recent[key] = [chosen.id, ...recent.filter((id) => id !== chosen.id)].slice(0, maxLen);
-  if (lead) {
+  // Keep the longest window seen for this key (capped), so a temporarily smaller pool (e.g. a tone switch) does not
+  // erase history needed by the larger pool.
+  const keep = Math.min(RECENT_STORE_MAX, Math.max(maxLen, recent.length));
+  memory.recent[key] = [chosen.id, ...recent.filter((id) => id !== chosen.id)].slice(0, keep);
+  if (lead && ctx.stampEntity !== false) {
     if (!memory.entityRecent[lead]) memory.entityRecent[lead] = {};
     memory.entityRecent[lead][chosen.id] = ctx.day;
   }

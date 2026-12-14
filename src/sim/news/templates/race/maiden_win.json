@@ -245,6 +245,46 @@
     },
     {
       "id": "maiden_win.h.025",
+      "t": "{driver.last} wins at last, and the favourites made it possible",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "maiden_win.h.026",
+      "t": "First win for {driver.last} as the frontrunners trip over themselves",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "maiden_win.h.027",
+      "t": "A maiden win for {driver.last}, and an off day for the big names",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "maiden_win.h.028",
+      "t": "{rival.last} lets {driver.last} claim a first win at the {venue.name}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "maiden_win.h.029",
       "t": "{driver.last} takes a first Grand Prix win at the {venue.name}",
       "tones": [
         "neutral"
@@ -254,7 +294,7 @@
       ]
     },
     {
-      "id": "maiden_win.h.026",
+      "id": "maiden_win.h.030",
       "t": "First endurance victory for {driver.last} and crew after {venue.hours} hours",
       "tones": [
         "hype"
@@ -264,7 +304,7 @@
       ]
     },
     {
-      "id": "maiden_win.h.027",
+      "id": "maiden_win.h.031",
       "t": "{driver.last} and {codriver.last} win a rally for the first time",
       "tones": [
         "dramatic"
@@ -274,7 +314,7 @@
       ]
     },
     {
-      "id": "maiden_win.h.028",
+      "id": "maiden_win.h.032",
       "t": "Maiden touring car win for {driver.last} at the {venue.name}",
       "tones": [
         "neutral"
@@ -284,7 +324,7 @@
       ]
     },
     {
-      "id": "maiden_win.h.029",
+      "id": "maiden_win.h.033",
       "t": "{driver.last} wins a first drift final, beating {rival.last}",
       "tones": [
         "hype"

@@ -245,6 +245,46 @@
     },
     {
       "id": "win_streak.h.025",
+      "t": "{driver.last} wins again; the rest of the field can only regroup",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.026",
+      "t": "{streak} in a row for {driver.last}, and a sobering lesson for the rest",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.027",
+      "t": "Quiet, relentless and still winning: {driver.last} makes it {streak}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.028",
+      "t": "A streak built on hard work: {driver.last} wins for the {streak.ord} straight time",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "win_streak.h.029",
       "t": "{streak} Grand Prix wins in a row for {driver.last}!",
       "tones": [
         "hype"
@@ -254,7 +294,7 @@
       ]
     },
     {
-      "id": "win_streak.h.026",
+      "id": "win_streak.h.030",
       "t": "{team.name} crew win for the {streak.ord} straight race",
       "tones": [
         "neutral"
@@ -264,7 +304,7 @@
       ]
     },
     {
-      "id": "win_streak.h.027",
+      "id": "win_streak.h.031",
       "t": "{driver.last} and {codriver.last} make it {streak} rally wins in a row",
       "tones": [
         "hype"
@@ -274,7 +314,7 @@
       ]
     },
     {
-      "id": "win_streak.h.028",
+      "id": "win_streak.h.032",
       "t": "Ballast cannot slow {driver.last}: {streak} touring wins on the bounce",
       "tones": [
         "dramatic"
@@ -284,7 +324,7 @@
       ]
     },
     {
-      "id": "win_streak.h.029",
+      "id": "win_streak.h.033",
       "t": "{driver.last} wins a {streak.ord} straight drift final",
       "tones": [
         "hype"

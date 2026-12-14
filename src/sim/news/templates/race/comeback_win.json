@@ -205,6 +205,86 @@
     },
     {
       "id": "comeback_win.h.021",
+      "t": "After a dreadful start, a quietly brilliant win for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.022",
+      "t": "{driver.last} rebuilds {driver.his} race, and {driver.his} confidence, with a win",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.023",
+      "t": "A hard, patient recovery ends in victory for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.024",
+      "t": "{driver.last}'s long afternoon ends on the top step",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.025",
+      "t": "Has {driver.last} just driven the race of the season?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.026",
+      "t": "After that comeback, is anything beyond {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.027",
+      "t": "Will {rival.last} recover from losing a race that seemed won?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.028",
+      "t": "Comeback at the {venue.name}: a turning point for {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "comeback_win.h.029",
       "t": "{driver.last} wins the Grand Prix from {grid.ord} on the grid!",
       "tones": [
         "hype"
@@ -214,7 +294,7 @@
       ]
     },
     {
-      "id": "comeback_win.h.022",
+      "id": "comeback_win.h.030",
       "t": "Laps down early, {driver.last} and crew fight back to win at the {venue.name}",
       "tones": [
         "dramatic"
@@ -224,7 +304,7 @@
       ]
     },
     {
-      "id": "comeback_win.h.023",
+      "id": "comeback_win.h.031",
       "t": "{driver.last} and {codriver.last} recover from a nightmare stage to win",
       "tones": [
         "dramatic"
@@ -234,7 +314,7 @@
       ]
     },
     {
-      "id": "comeback_win.h.024",
+      "id": "comeback_win.h.032",
       "t": "From {grid.ord} to victory: {driver.last} carves through the touring pack",
       "tones": [
         "hype"
@@ -244,7 +324,7 @@
       ]
     },
     {
-      "id": "comeback_win.h.025",
+      "id": "comeback_win.h.033",
       "t": "Low seed, big heart: {driver.last} battles through the bracket to win",
       "tones": [
         "dramatic"

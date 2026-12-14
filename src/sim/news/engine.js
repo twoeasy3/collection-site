@@ -25,6 +25,8 @@ export const MARKET_IMPORTANCE_MIN = 25;   // transfer/ and rumour/ families, an
 export const DETAILS_BY_TIER = Object.freeze({ 1: 2, 2: 1, 3: 0, 4: 0 });
 export const DETAILS_UNIVERSE_WIDE = 1;    // tier null (cross events, window news)
 export const QUOTE_P = 0.5;                // T1/T2 only
+/** Parts recorded in memory.entityRecent (per-entity 60-day rule); limited to keep world:meta small. */
+export const STAMPED_PARTS = Object.freeze(['headlines', 'ledes']);
 
 const LAST_RESORT = Object.freeze({ headlines: 'Paddock notebook', ledes: 'The paddock had plenty to talk about today.' });
 const PERSON_ROOTS = ['driver', 'rival', 'teammate', 'codriver', 'replacement', 'leader'];
@@ -163,7 +165,7 @@ export function composeItem(event, { world = {}, templates, memory, base, day, s
     const { pool, source } = relaxedPool(file[part], fb[part], ctx);
     if (pool.length) {
       const poolKey = `${source === 'fallback' ? '_fallback' : event.type}|${part}|${discKey}`;
-      const tpl = chooseTemplate(pool, { poolKey, leadEntity: lead, day }, memory, rng);
+      const tpl = chooseTemplate(pool, { poolKey, leadEntity: lead, day, stampEntity: STAMPED_PARTS.includes(part) }, memory, rng);
       try {
         const text = render(tpl, slots, rng);
         templateIds.push(tpl.id);
@@ -171,7 +173,7 @@ export function composeItem(event, { world = {}, templates, memory, base, day, s
       } catch {
         // Eligibility guarantees slots; a malformed template falls through to the fallback pool.
         const fpool = eligible(fb[part], { ...ctx, tone: null }).filter((t) => t.id !== tpl.id);
-        const f = chooseTemplate(fpool, { poolKey: `_fallback|${part}|${discKey}`, leadEntity: lead, day }, memory, rng);
+        const f = chooseTemplate(fpool, { poolKey: `_fallback|${part}|${discKey}`, leadEntity: lead, day, stampEntity: false }, memory, rng);
         if (f) {
           try { const text = render(f, slots, rng); templateIds.push(f.id); return text; } catch { /* last resort below */ }
         }
@@ -204,7 +206,7 @@ export function composeItem(event, { world = {}, templates, memory, base, day, s
         let poolKey = `${event.type}|quotes|${discKey}`;
         if (!pool.length) { pool = eligible(T.quotes[speaker] && T.quotes[speaker].quotes, qctx); poolKey = `quotes:${speaker}|quotes|${discKey}`; }
         if (!pool.length) { pool = eligible(fb.quotes, qctx); poolKey = `_fallback|quotes|${discKey}`; }
-        const tpl = chooseTemplate(pool, { poolKey, leadEntity: lead, day }, memory, qrng);
+        const tpl = chooseTemplate(pool, { poolKey, leadEntity: lead, day, stampEntity: false }, memory, qrng);
         if (tpl) {
           try {
             paragraphs.push(attribute(render(tpl, qs, qrng), qs, qrng));

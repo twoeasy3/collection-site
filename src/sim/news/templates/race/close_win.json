@@ -866,7 +866,7 @@
     },
     {
       "id": "close_win.d.005",
-      "t": "With {rounds.left} rounds remaining, every point counts.",
+      "t": "Rounds remaining after this one: {rounds.left}. Every point counts from here.",
       "tones": [
         "neutral",
         "hype",

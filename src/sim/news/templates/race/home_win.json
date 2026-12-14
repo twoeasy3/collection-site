@@ -205,6 +205,86 @@
     },
     {
       "id": "home_win.h.021",
+      "t": "Home win for {driver.last} as visiting rivals fail to fire",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.022",
+      "t": "{driver.last} wins at home, and the visitors made it easy",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.023",
+      "t": "Home crowd cheers, rivals squirm: {driver.last} wins in {venue.country}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.024",
+      "t": "{rival.last} spurns the chance to spoil {driver.last}'s home party",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.025",
+      "t": "Home win in {venue.country}: is {driver.last} now the title favourite?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.026",
+      "t": "Can {driver.last} carry home momentum into the next round?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.027",
+      "t": "After a home win, will {driver.last} be harder to stop?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.028",
+      "t": "Home hero {driver.last}: is a bigger seat on the horizon?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "home_win.h.029",
       "t": "{driver.last} wins {driver.his} home race, the {venue.name}",
       "tones": [
         "neutral"
@@ -214,7 +294,7 @@
       ]
     },
     {
-      "id": "home_win.h.022",
+      "id": "home_win.h.030",
       "t": "Home crew triumph: {driver.last} wins after {venue.hours} hours at {venue.circuit}",
       "tones": [
         "hype"
@@ -224,7 +304,7 @@
       ]
     },
     {
-      "id": "home_win.h.023",
+      "id": "home_win.h.031",
       "t": "Home stages, home hero: {driver.last} wins the rally in {venue.country}",
       "tones": [
         "hype"
@@ -234,7 +314,7 @@
       ]
     },
     {
-      "id": "home_win.h.024",
+      "id": "home_win.h.032",
       "t": "{driver.last} wins a bruising home touring car race at the {venue.name}",
       "tones": [
         "dramatic"
@@ -244,7 +324,7 @@
       ]
     },
     {
-      "id": "home_win.h.025",
+      "id": "home_win.h.033",
       "t": "Home smoke! {driver.last} wins the drift final at the {venue.name}",
       "tones": [
         "hype"

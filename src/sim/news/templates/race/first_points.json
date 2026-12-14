@@ -205,6 +205,86 @@
     },
     {
       "id": "first_points.h.021",
+      "t": "First points for {driver.last}, and about time too",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.022",
+      "t": "{driver.last} finally scores after a slow start to life in the {league.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.023",
+      "t": "Points at last, but {driver.last} still has plenty to prove",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.024",
+      "t": "{driver.last} breaks the duck; {team.name} will want more, and soon",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.025",
+      "t": "First points for {driver.last}: the start of a climb?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.026",
+      "t": "Can {driver.last} kick on after scoring at the {venue.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.027",
+      "t": "Is {driver.last}'s first points finish a sign that {team.name} have turned a corner?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.028",
+      "t": "Points on the board: does {driver.last} now have a future at {team.name}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "first_points.h.029",
       "t": "First Grand Prix points for {driver.last} at the {venue.name}",
       "tones": [
         "neutral"
@@ -214,7 +294,7 @@
       ]
     },
     {
-      "id": "first_points.h.022",
+      "id": "first_points.h.030",
       "t": "{driver.last} and crew score first points after {venue.hours} hours at {venue.circuit}",
       "tones": [
         "neutral"
@@ -224,7 +304,7 @@
       ]
     },
     {
-      "id": "first_points.h.023",
+      "id": "first_points.h.031",
       "t": "{driver.last} and {codriver.last} reach the rally points for the first time",
       "tones": [
         "neutral"
@@ -234,7 +314,7 @@
       ]
     },
     {
-      "id": "first_points.h.024",
+      "id": "first_points.h.032",
       "t": "First touring car points for {driver.last} after a bruising race",
       "tones": [
         "hype"
@@ -244,7 +324,7 @@
       ]
     },
     {
-      "id": "first_points.h.025",
+      "id": "first_points.h.033",
       "t": "{driver.last} wins enough battles for first drift points",
       "tones": [
         "neutral"

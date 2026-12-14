@@ -245,6 +245,46 @@
     },
     {
       "id": "team_one_two.h.025",
+      "t": "A one-two for {team.name}, and a moment of quiet pride",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.026",
+      "t": "{team.name} take first and second after years of hard work",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.027",
+      "t": "{driver.last} and {teammate.last} finish together at the front, with little fanfare",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.028",
+      "t": "For {team.name}, a one-two that honours a long rebuild",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "team_one_two.h.029",
       "t": "{team.name} one-two in the {venue.name}",
       "tones": [
         "neutral"
@@ -254,7 +294,7 @@
       ]
     },
     {
-      "id": "team_one_two.h.026",
+      "id": "team_one_two.h.030",
       "t": "Both {team.name} cars first and second after {venue.hours} hours at {venue.circuit}",
       "tones": [
         "hype"
@@ -264,7 +304,7 @@
       ]
     },
     {
-      "id": "team_one_two.h.027",
+      "id": "team_one_two.h.031",
       "t": "{team.name} crews finish first and second at the {venue.name}",
       "tones": [
         "neutral"
@@ -274,7 +314,7 @@
       ]
     },
     {
-      "id": "team_one_two.h.028",
+      "id": "team_one_two.h.032",
       "t": "{team.name} teammates trade paint on the way to a one-two",
       "tones": [
         "dramatic"
@@ -284,7 +324,7 @@
       ]
     },
     {
-      "id": "team_one_two.h.029",
+      "id": "team_one_two.h.033",
       "t": "All-{team.name} final: {driver.last} beats {teammate.last}",
       "tones": [
         "dramatic"

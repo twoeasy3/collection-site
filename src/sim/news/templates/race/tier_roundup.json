@@ -29,7 +29,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.003",
@@ -113,7 +124,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.009",
@@ -141,7 +163,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.011",
@@ -197,7 +230,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.015",
@@ -225,7 +269,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.017",
@@ -253,7 +308,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.019",
@@ -295,7 +361,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.022",
@@ -393,7 +470,18 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.029",
@@ -420,7 +508,18 @@
       ],
       "tiers": [
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
       "id": "tier_roundup.h.031",
@@ -450,6 +549,82 @@
     },
     {
       "id": "tier_roundup.h.033",
+      "t": "{winners.list} takes round {round} of the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "tiers": [
+        3,
+        4
+      ],
+      "when": {
+        "winners.count": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "tier_roundup.h.034",
+      "t": "Round {round} of the {league.name} goes to {winners.list}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "tiers": [
+        3,
+        4
+      ],
+      "when": {
+        "winners.count": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "tier_roundup.h.035",
+      "t": "{winners.list} shines in {league.short} round {round}!",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "tiers": [
+        3,
+        4
+      ],
+      "when": {
+        "winners.count": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "tier_roundup.h.036",
+      "t": "{league.short} round {round}: one winner, many spectators. Step forward, {winners.list}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "tiers": [
+        3,
+        4
+      ],
+      "when": {
+        "winners.count": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "tier_roundup.h.037",
       "t": "Grand Prix {league.tierName} roundup: round {round} winners",
       "tones": [
         "neutral"
@@ -460,10 +635,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.034",
+      "id": "tier_roundup.h.038",
       "t": "Apex hunters! {league.short} round {round} delivers at the {venue.name}",
       "tones": [
         "hype"
@@ -477,7 +663,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.035",
+      "id": "tier_roundup.h.039",
       "t": "{league.short} round {round}: pit stops, slipstreams and winners",
       "tones": [
         "neutral"
@@ -488,10 +674,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.036",
+      "id": "tier_roundup.h.040",
       "t": "Late lunges decide {league.short} round {round}",
       "tones": [
         "dramatic"
@@ -505,7 +702,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.037",
+      "id": "tier_roundup.h.041",
       "t": "{league.short} round {round}: plenty of overtakes, a few front wings left behind",
       "tones": [
         "wry"
@@ -519,7 +716,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.038",
+      "id": "tier_roundup.h.042",
       "t": "Future Grand Prix stars? {league.short} round {round} winners in focus",
       "tones": [
         "speculative"
@@ -530,10 +727,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.039",
+      "id": "tier_roundup.h.043",
       "t": "Endurance {league.tierName} roundup: round {round}",
       "tones": [
         "neutral"
@@ -547,7 +755,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.040",
+      "id": "tier_roundup.h.044",
       "t": "Long race, big rewards: {league.short} round {round} winners",
       "tones": [
         "hype"
@@ -558,10 +766,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.041",
+      "id": "tier_roundup.h.045",
       "t": "{league.short} round {round}: stints, driver changes and class winners",
       "tones": [
         "neutral"
@@ -572,10 +791,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.042",
+      "id": "tier_roundup.h.046",
       "t": "Hours of racing settle {league.short} round {round}",
       "tones": [
         "dramatic"
@@ -589,7 +819,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.043",
+      "id": "tier_roundup.h.047",
       "t": "{league.short} round {round}: everyone tired, some of them winners",
       "tones": [
         "wry"
@@ -600,10 +830,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.044",
+      "id": "tier_roundup.h.048",
       "t": "Crew chemistry is building in {league.short} round {round}",
       "tones": [
         "speculative"
@@ -617,7 +858,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.045",
+      "id": "tier_roundup.h.049",
       "t": "Rally {league.tierName} roundup: round {round}",
       "tones": [
         "neutral"
@@ -631,7 +872,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.046",
+      "id": "tier_roundup.h.050",
       "t": "Stage heroes of {league.short} round {round}",
       "tones": [
         "hype"
@@ -645,8 +886,8 @@
       ]
     },
     {
-      "id": "tier_roundup.h.047",
-      "t": "{league.short} round {round}: the stage winners and the rally winners",
+      "id": "tier_roundup.h.051",
+      "t": "{league.short} round {round}: stage times, splits and the final result",
       "tones": [
         "neutral"
       ],
@@ -659,7 +900,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.048",
+      "id": "tier_roundup.h.052",
       "t": "Pace notes and nerve decide {league.short} round {round}",
       "tones": [
         "dramatic"
@@ -673,7 +914,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.049",
+      "id": "tier_roundup.h.053",
       "t": "{league.short} round {round}: the cars came back dirtier than they left",
       "tones": [
         "wry"
@@ -687,7 +928,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.050",
+      "id": "tier_roundup.h.054",
       "t": "Who reads the stages best? {league.short} round {round} has clues",
       "tones": [
         "speculative"
@@ -701,7 +942,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.051",
+      "id": "tier_roundup.h.055",
       "t": "Touring Car {league.tierName} roundup: round {round}",
       "tones": [
         "neutral"
@@ -715,7 +956,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.052",
+      "id": "tier_roundup.h.056",
       "t": "Door-to-door action in {league.short} round {round}!",
       "tones": [
         "hype"
@@ -729,7 +970,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.053",
+      "id": "tier_roundup.h.057",
       "t": "{league.short} round {round}: reverse grids, ballast and winners",
       "tones": [
         "neutral"
@@ -740,10 +981,21 @@
       "tiers": [
         3,
         4
-      ]
+      ],
+      "when": {
+        "winners.count": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
     },
     {
-      "id": "tier_roundup.h.054",
+      "id": "tier_roundup.h.058",
       "t": "Bumpers and bravery in {league.short} round {round}",
       "tones": [
         "dramatic"
@@ -757,7 +1009,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.055",
+      "id": "tier_roundup.h.059",
       "t": "{league.short} round {round}: the body shop will be busy this week",
       "tones": [
         "wry"
@@ -771,7 +1023,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.056",
+      "id": "tier_roundup.h.060",
       "t": "Ballast or not, someone is building momentum in the {league.short}",
       "tones": [
         "speculative"
@@ -785,7 +1037,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.057",
+      "id": "tier_roundup.h.061",
       "t": "Drift {league.tierName} roundup: round {round}",
       "tones": [
         "neutral"
@@ -799,7 +1051,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.058",
+      "id": "tier_roundup.h.062",
       "t": "Smoke and style in {league.short} round {round}!",
       "tones": [
         "hype"
@@ -813,8 +1065,8 @@
       ]
     },
     {
-      "id": "tier_roundup.h.059",
-      "t": "{league.short} round {round}: the battles and the winners",
+      "id": "tier_roundup.h.063",
+      "t": "{league.short} round {round}: the battles and the verdicts",
       "tones": [
         "neutral"
       ],
@@ -827,7 +1079,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.060",
+      "id": "tier_roundup.h.064",
       "t": "Tandem battles decide {league.short} round {round}",
       "tones": [
         "dramatic"
@@ -841,8 +1093,8 @@
       ]
     },
     {
-      "id": "tier_roundup.h.061",
-      "t": "{league.short} round {round}: tyres used, judges consulted, winners crowned",
+      "id": "tier_roundup.h.065",
+      "t": "{league.short} round {round}: tyres used, judges consulted, trophies handed out",
       "tones": [
         "wry"
       ],
@@ -855,7 +1107,7 @@
       ]
     },
     {
-      "id": "tier_roundup.h.062",
+      "id": "tier_roundup.h.066",
       "t": "Angle, line and a future star? {league.short} round {round} in review",
       "tones": [
         "speculative"
@@ -1081,7 +1333,7 @@
     },
     {
       "id": "tier_roundup.l.020",
-      "t": "Academy racing at its best: round {round} of the {league.name} saw wins for {winners.list}.",
+      "t": "Academy racing at its best: round {round} of the {league.name} saw victory for {winners.list}.",
       "tones": [
         "hype"
       ],
@@ -1101,7 +1353,7 @@
     },
     {
       "id": "tier_roundup.l.022",
-      "t": "Regional racing returned for round {round} of the {league.name}, with wins for {winners.list}.",
+      "t": "Regional racing returned for round {round} of the {league.name}, with victory for {winners.list}.",
       "tones": [
         "neutral"
       ],
