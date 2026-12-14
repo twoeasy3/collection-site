@@ -89,8 +89,9 @@ export function makeBid(world, team, candidate, need, ctx = createMarketContext(
  */
 export function counterOffer(world, currentTeam, person, bestRival, ctx = createMarketContext(world), rng) {
   const c = contractOf(world, person);
-  if (!c || c.teamId !== currentTeam.id || person.retiring) return null;
-  const seat = c.seat === 'standin' ? 'race' : c.seat;
+  // Stand-ins (lineup.js emergency contracts) are not in the lineup and run to season end: no counter.
+  if (!c || c.teamId !== currentTeam.id || person.retiring || c.seat === 'standin') return null;
+  const seat = c.seat;
   const teamValue = ctx.value(person.id, currentTeam.discipline);
   const alt = rng ? shortlist(world, currentTeam, { seat, reason: 'counter', replaces: person.id }, rng, 1, ctx)[0] : null;
   const altValue = alt ? alt.perceived : -Infinity;

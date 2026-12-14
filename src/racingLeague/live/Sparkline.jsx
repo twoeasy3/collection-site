@@ -4,7 +4,7 @@ import { useState } from 'react';
 // points: [[round, value], ...]; x domain is 1..xMax (16 rounds per season), y domain [min, max].
 // A dashed reference line marks `baseline` (form 0, morale neutral 55). Hovering shows the
 // nearest round's value; the last point carries a direct label.
-function Sparkline({ points = [], min, max, baseline, xMax = 16, width = 220, height = 56, label, format = (v) => v, ariaLabel }) {
+function Sparkline({ points = [], min, max, baseline, xMax = 16, width = 480, height = 60, label, format = (v) => v, ariaLabel }) {
   const [hover, setHover] = useState(null);
   const pad = { l: 4, r: 34, t: 6, b: 6 };
   const pw = width - pad.l - pad.r;
@@ -43,7 +43,6 @@ function Sparkline({ points = [], min, max, baseline, xMax = 16, width = 220, he
         aria-label={ariaLabel ?? `${label ?? 'Trend'}: ${sorted.map(([r, v]) => `round ${r} ${format(v)}`).join(', ')}`}
         onMouseMove={onMove}
         onMouseLeave={() => setHover(null)}
-        preserveAspectRatio="none"
       >
         <rect x="0" y="0" width={width} height={height} fill="transparent" />
         {baseline != null && (

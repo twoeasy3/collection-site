@@ -1,3 +1,4 @@
+import './live.css';
 import { useMemo, useState } from 'react';
 import { useTransfers, useMarket, useDisciplineContext, useLiveStore } from './hooks';
 import { useEntityResolver } from './NewsFeed';

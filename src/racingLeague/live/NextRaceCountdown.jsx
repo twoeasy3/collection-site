@@ -1,3 +1,4 @@
+import './live.css';
 import { useStatus, useCountdown, useLiveStore } from './hooks';
 import { DISCIPLINES, disciplineNoun, hms, nextEventLabel, accentOf } from './format';
 

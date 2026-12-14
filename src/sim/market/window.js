@@ -27,11 +27,11 @@
 import { BASE_YEAR, CYCLE, DISCIPLINES, ROSTER, cycleDay } from '../config/universe.js';
 import { chance, compareIds, randInt, sortedIds, uniform } from '../rng.js';
 import { age, similarity } from '../model/rating.js';
-import { MORALE, applyMorale } from '../model/morale.js';
+import { MORALE, bumpMorale } from '../model/morale.js';
 import { generatePerson } from '../people/generate.js';
 import { fairSalary, releaseClause, round1 } from './valuation.js';
 import {
-  SCOUT, available, availability, contractOf, createMarketContext, isLeaving, pairKey, severanceFor,
+  SCOUT, available, availability, contractOf, createMarketContext, isLeaving, pairKey, replacementCosts, severanceFor,
   shortlist, teamNeeds, teamTier,
 } from './scouting.js';
 import { bidCost, contractYears, counterOffer, makeBid, startSeasonFor } from './offers.js';
@@ -200,7 +200,7 @@ function signPerson(world, ctx, out, { p, team, seat, salary, years, fee = 0, sa
   p.status = 'active';
   p.seasonsUnsigned = 0;
   p.everSigned = true;
-  p.morale = applyMorale(p.morale ?? MORALE.NEUTRAL, same ? MORALE.RENEWED : MORALE.NEW_CONTRACT);
+  p.morale = bumpMorale(p.morale ?? MORALE.NEUTRAL, same ? MORALE.RENEWED : MORALE.NEW_CONTRACT);
   ctx.moved.add(p.id);
   const cross = p.primary !== team.discipline;
   const row = transferRow(world, ctx, out, {
@@ -231,7 +231,7 @@ function releaseReplaced(world, ctx, out, team, pid) {
   detach(world, p);
   if (sev > 0) team.budgetUsed = money((team.budgetUsed ?? 0) + sev);
   if (!leaving) {
-    p.morale = applyMorale(p.morale ?? MORALE.NEUTRAL, MORALE.DEMOTED);
+    p.morale = bumpMorale(p.morale ?? MORALE.NEUTRAL, MORALE.DEMOTED);
     transferRow(world, ctx, out, { type: 'release', personId: pid, fromTeamId: team.id, toTeamId: null, fee: sev, salary: c ? c.salary : 0 });
     eventFor(out, ctx, 'release', team, 25 + starBonus(ctx.value(pid, team.discipline)), [pid, team.id],
       { ...personSlots(world, ctx, p, team.discipline), ...teamSlots(team, 'team'), severance: sev });
@@ -247,7 +247,7 @@ function promoteReserve(world, ctx, out, team) {
   addToLineup(team, pid, 'race');
   p.seat = 'race';
   if (c) c.seat = 'race';
-  p.morale = applyMorale(p.morale ?? MORALE.NEUTRAL, MORALE.NEW_CONTRACT / 2);
+  p.morale = bumpMorale(p.morale ?? MORALE.NEUTRAL, MORALE.NEW_CONTRACT / 2);
   transferRow(world, ctx, out, { type: 'promotion_to_race', personId: pid, fromTeamId: team.id, toTeamId: team.id, salary: c ? c.salary : 0 });
   eventFor(out, ctx, 'promotion_to_race', team, 20 + starBonus(ctx.value(pid, team.discipline)), [pid, team.id],
     { ...personSlots(world, ctx, p, team.discipline), ...teamSlots(team, 'team') });
@@ -273,8 +273,11 @@ function bidStillValid(world, ctx, bid) {
       if (need.seat === 'codriver' && l.codriver) return false;
     } else if (need.replaces) {
       const r = world.people[need.replaces];
-      if (!r || r.teamId !== team.id) return false;
+      if (!r || r.teamId !== team.id || ctx.moved.has(r.id)) return false;   // renewed/re-signed today ⇒ need gone
       if (need.seat === 'codriver' ? l.codriver !== r.id : !(l.race || []).includes(r.id)) return false;
+      const rc = replacementCosts(world, team, need, ctx);
+      bid.freed = rc.freed;
+      bid.severance = rc.severance;
     }
   }
   return bidCost(bid) <= available(team) + EPS;
@@ -322,9 +325,9 @@ function openOrAdvanceSaga(world, ctx, out, b) {
   const v = ctx.value(b.personId, team.discipline);
   if (n >= SCOUT.MAX_REJECTIONS) {
     saga.status = 'stayed';
-    eventFor(out, ctx, 'saga_end_stays', team, 35 + starBonus(v), [b.personId, b.teamId, b.fromTeamId], data);
+    eventFor(out, ctx, 'saga_end_stays', team, 30 + starBonus(v), [b.personId, b.teamId, b.fromTeamId], data);
   } else {
-    eventFor(out, ctx, 'saga_update', team, 35 + starBonus(v), [b.personId, b.teamId, b.fromTeamId], { ...data, opened: n === 1 });
+    eventFor(out, ctx, 'saga_update', team, 30 + starBonus(v), [b.personId, b.teamId, b.fromTeamId], { ...data, opened: n === 1 });
   }
 }
 
@@ -569,7 +572,7 @@ export function runMarketDay(world, opts = {}, rng) {
       bidPairs.add(pairKey(tid, cand.personId));
       addBid(b);
       made++;
-      eventFor(out, ctx, 'bid_made', team, 20 + starBonus(cand.value) + (b.fee > 0 ? 10 : 0), [b.personId, tid, b.fromTeamId], bidEventData(world, ctx, b));
+      eventFor(out, ctx, 'bid_made', team, 15 + starBonus(cand.value) + (b.fee > 0 ? 10 : 0), [b.personId, tid, b.fromTeamId], bidEventData(world, ctx, b));
     }
   }
 
@@ -617,7 +620,6 @@ export function runMarketDay(world, opts = {}, rng) {
       signPerson(world, ctx, out, {
         p, team, seat: acc.seat, salary: acc.salary, years: acc.years, fee: acc.fee, sagaId: acc.sagaId, isCounter: acc.isCounter,
       });
-      if (acc.severance > 0 && !acc.need.replaces) team.budgetUsed = money(team.budgetUsed + acc.severance);
       acc.status = 'accepted';
       if (acc.need.reason === 'upgrade') m.upgradesDone[team.id] = true;
       const stayed = acc.teamId === wasTeamId;
@@ -626,7 +628,7 @@ export function runMarketDay(world, opts = {}, rng) {
         b.status = stayed ? (acc.isCounter ? 'countered' : 'rejected') : 'outbid';
         if (stayed && contracted) {
           openOrAdvanceSaga(world, ctx, out, b);
-          eventFor(out, ctx, 'bid_rejected', world.teams[b.teamId], 25 + starBonus(ctx.value(pid, world.teams[b.teamId].discipline)),
+          eventFor(out, ctx, 'bid_rejected', world.teams[b.teamId], 20 + starBonus(ctx.value(pid, world.teams[b.teamId].discipline)),
             [pid, b.teamId, wasTeamId], bidEventData(world, ctx, b));
         }
       }
@@ -636,7 +638,7 @@ export function runMarketDay(world, opts = {}, rng) {
         b.status = 'rejected';
         if (contracted && b.teamId !== wasTeamId) {
           openOrAdvanceSaga(world, ctx, out, b);
-          eventFor(out, ctx, 'bid_rejected', world.teams[b.teamId], 25 + starBonus(ctx.value(pid, world.teams[b.teamId].discipline)),
+          eventFor(out, ctx, 'bid_rejected', world.teams[b.teamId], 20 + starBonus(ctx.value(pid, world.teams[b.teamId].discipline)),
             [pid, b.teamId, wasTeamId], bidEventData(world, ctx, b));
         }
       }

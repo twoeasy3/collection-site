@@ -1,3 +1,4 @@
+import './live.css';
 import { useEffect, useMemo, useState } from 'react';
 import Sparkline from './Sparkline';
 import NewsCard from './NewsCard';

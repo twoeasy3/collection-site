@@ -1,3 +1,4 @@
+import './live.css';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import NewsCard from './NewsCard';
 import { useNews, useLiveStore, useDisciplineContext } from './hooks';

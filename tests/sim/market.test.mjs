@@ -41,8 +41,8 @@ const FAKES = {
   'people/generate.js': `
     import { BASE_YEAR, DISCIPLINES } from ${JSON.stringify(CONFIG_URL)};
     const gauss = (rng, sd) => Math.sqrt(-2 * Math.log(Math.max(rng(), 1e-9))) * Math.cos(2 * Math.PI * rng()) * sd;
-    let n = 0;
     export function generatePerson({ discipline, tier = 4, role = 'driver', nationality, age = 18, skillMean = 34, skillSd = 6, rng, taken }) {
+      let n = taken ? taken.size : 0;
       let name;
       do { n++; name = 'Rookie ' + n; } while (taken && taken.has(name));
       if (taken) taken.add(name);
@@ -556,6 +556,7 @@ function tinyWorld() {
   C('k000003', 'p00004', 't0001', 'race', 6, 3, 18);      // ambitious, buyable by gp-1
   C('k000004', 'p00007', 't0002', 'race', 20, 2, 60);
   world.counters.contract = 4;
+  world.market = { rookiesSeason: 1 };   // intake already done: keeps the snapshot independent of people/generate.js
   return world;
 }
 
@@ -581,7 +582,14 @@ test('window: bids are processed in the documented order (snapshot)', () => {
   checkInvariants(world, 'tiny');
 });
 
-const SNAPSHOT_BOOK = ['__FILL__'];
+const SNAPSHOT_BOOK = [
+  'b000001 t0003->p00001 race 39.3/2y fee 0 withdrawn',          // day-19 renewal (superseded by the counter)
+  'b000002 t0003->p00003 reserve 13.2/2y fee 0 outbid',          // gp-1 (tier 1, prestige 80) acts first
+  'b000003 t0002->p00003 race 37.6/2y fee 0 accepted',           // touring-1 (tier 1, prestige 75)
+  'b000004 t0001->p00001 race 36.4/2y fee 0 countered',          // gp-2 (tier 2, prestige 50, lower id)
+  'b000005 t0004->p00005 race 13.7/3y fee 0 accepted',           // drift-2 (tier 2, prestige 50)
+  'b000006 t0003->p00001 race 48/3y fee 0 accepted (counter)',   // counter from the current team
+];
 
 test('universe: 10 offseasons on a synthetic 20-league world', () => {
   const t0 = Date.now();
@@ -638,4 +646,32 @@ test('market does not depend on Object key insertion order', () => {
   const o1 = W.runMarketDay(w1, { kind: 'offseason', marketDay: 19, dayIndex: 19 }, rngFor(31, 19, 'market'));
   const o2 = W.runMarketDay(w2, { kind: 'offseason', marketDay: 19, dayIndex: 19 }, rngFor(31, 19, 'market'));
   assert.deepEqual(o1, o2);
+});
+
+test('deadline: retiring people leave, stand-ins expire, every race and co-driver seat is filled', () => {
+  const world = tinyWorld();
+  // a stand-in (lineup.js emergency contract: not in the lineup, runs to season end)
+  world.people.p00010 = { ...world.people.p00010 };
+  world.contracts.k000005 = { id: 'k000005', personId: 'p00010', teamId: 't0002', seat: 'standin', salary: 1, startSeason: 1, endSeason: 1, releaseClause: 0, relegationRelease: false, signedDay: 5 };
+  Object.assign(world.people.p00010, { teamId: 't0002', seat: 'standin', contractId: 'k000005', status: 'active' });
+  world.people.p00002.retiring = true;
+  world.counters.contract = 5;
+  world.teams.t0005 = { id: 't0005', discipline: 'rally', leagueId: 'rally-3', name: 't0005', short: 't5', prestige: 30, budget: 40, budgetUsed: 0, scouting: 50,
+    lineup: { race: [], reserve: null, codriver: null } };
+  const ctx = S.createMarketContext(world, { kind: 'offseason', day: 20 });
+  assert.equal(S.availability(world, world.teams.t0003, world.people.p00010, ctx).kind, 'expiring');
+  assert.equal(O.counterOffer(world, world.teams.t0002, world.people.p00010, { salary: 5, years: 2 }, ctx, mulberry32(1)), null);
+  const out = W.runMarketDay(world, { kind: 'deadline', marketDay: 28, dayIndex: 28 }, rngFor(99, 28, 'market'));
+  const ended = Object.fromEntries(out.contractsEnded.map((c) => [c.id, c]));
+  assert.equal(ended.k000002.status, 'retired');
+  assert.ok(ended.k000005, 'stand-in contract ended');
+  assert.equal(world.people.p00002.teamId, null);
+  assert.ok(!Object.values(world.contracts).some((c) => c.endSeason <= 1), 'no contract survives its end season past the deadline');
+  for (const t of Object.values(world.teams)) {
+    assert.equal(t.lineup.race.length, ROSTER[t.discipline].raceSeats, `${t.id} race seats`);
+    if (t.discipline === 'rally') assert.ok(world.people[t.lineup.codriver].role === 'codriver');
+  }
+  checkInvariants(world, 'deadline');
+  assert.ok(out.events.some((e) => e.type === 'deadline_day') && out.events.some((e) => e.type === 'window_close'));
+  assert.equal(world.market.open, false);
 });
