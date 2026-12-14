@@ -1,7 +1,63 @@
-import { useMemo, useState } from 'react';
-import { RACE_POINTS, SPRINT_POINTS, FASTEST_LAP_POINT } from '../data';
+import { useCallback, useMemo, useState } from 'react';
+import { RACE_POINTS, SPRINT_POINTS, FASTEST_LAP_POINT, TIERS, PROMOTION_RELEGATION } from '../data';
+import TierSwitch from '../../shared/TierSwitch';
+import WhatIfSimulator from '../../shared/WhatIfSimulator';
+import { rescoreSolaris } from '../../shared/rescoring';
 
 const pointsAt = (table, pos) => (pos >= 1 && pos <= table.length ? table[pos - 1] : 0);
+
+const WHATIF_TOGGLES = [
+  { id: 'sprints', label: `Include sprints (${SPRINT_POINTS.join('-')})`, defaultOn: true },
+  { id: 'fastestLap', label: `Include fastest-lap bonus (+${FASTEST_LAP_POINT}, scoring finishers only)`, defaultOn: true },
+];
+
+function SolarisWhatIf() {
+  const [tierId, setTierId] = useState('tier1');
+  const [view, setView] = useState('drivers');
+  const isDrivers = view === 'drivers';
+  const tier = TIERS[tierId];
+  const { season, drivers, driverById, teamById } = tier;
+
+  const actual = isDrivers ? season.finalDriverStandings : season.finalTeamStandings;
+  const rescore = useCallback(({ racePoints, toggles }) => {
+    const res = rescoreSolaris(season, drivers, driverById, {
+      racePoints,
+      sprintPoints: toggles.sprints ? SPRINT_POINTS : null,
+      flBonus: toggles.fastestLap ? FASTEST_LAP_POINT : 0,
+    });
+    return isDrivers ? res.drivers : res.constructors;
+  }, [season, drivers, driverById, isDrivers]);
+  const labelFor = useCallback(
+    id => (isDrivers ? driverById[id]?.name : teamById[id]?.name) ?? id,
+    [isDrivers, driverById, teamById],
+  );
+
+  const zone = isDrivers ? null : {
+    count: PROMOTION_RELEGATION.count,
+    edge: tierId === 'tier1' ? 'bottom' : 'top',
+    label: tierId === 'tier1' ? 'Relegation' : 'Promotion',
+  };
+
+  return (
+    <>
+      <TierSwitch tiers={TIERS} tier={tierId} onChange={setTierId} />
+      <div className="rl-toggle-row">
+        <button className={`rl-toggle-btn${isDrivers ? ' active' : ''}`} onClick={() => setView('drivers')}>Drivers</button>
+        <button className={`rl-toggle-btn${!isDrivers ? ' active' : ''}`} onClick={() => setView('constructors')}>Constructors</button>
+      </div>
+      <WhatIfSimulator
+        actual={actual}
+        rescore={rescore}
+        labelFor={labelFor}
+        fieldSize={drivers.length}
+        defaultCustom={RACE_POINTS}
+        toggles={WHATIF_TOGGLES}
+        zone={zone}
+        entityLabel={isDrivers ? 'Driver' : 'Constructor'}
+      />
+    </>
+  );
+}
 
 function PointsTab() {
   const [session, setSession] = useState('race');
@@ -96,6 +152,9 @@ function PointsTab() {
           </div>
         </div>
       </div>
+
+      <div className="rl-section-title">What if?</div>
+      <SolarisWhatIf />
     </div>
   );
 }
