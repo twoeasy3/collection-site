@@ -126,7 +126,7 @@ const DK_LAST = L(`Andersen, Christensen, Dalsgaard, Damgaard, Frandsen, Frederi
   Jakobsen, Jensen, Jepsen, Juhl, Kjær, Lauridsen, Lund, Madsen, Mogensen, Møller, Nielsen, Nørgaard, Olesen, Overgaard,
   Petersen, Poulsen, Rasmussen, Schmidt, Skov, Sørensen, Thomsen, Vestergaard, Winther, Østergaard, Bach, Bang, Brandt,
   Bruun, Dahl, Ebbesen, Fogh, Gregersen, Hald, Hjort, Lykke, Mathiesen, Mortensen, Nygaard, Pallesen, Riis, Steffensen,
-  Svendsen, Toft, Vinther, Aagaard, Bundgaard, Kirkegaard, Stampe, Lund, Wibergh`);
+  Svendsen, Toft, Vinther, Aagaard, Bundgaard, Kirkegaard, Stampe, Wibergh, Kofoed, Dyrberg, Gram`);
 
 const AR_M = L(`Omar, Youssef, Ahmed, Mohamed, Mahmoud, Karim, Tarek, Amr, Hassan, Hussein, Ali, Mostafa, Khaled, Ibrahim,
   Hamza, Adam, Ziad, Yassin, Marwan, Sherif, Hany, Walid, Sami, Nabil, Rami, Bilal, Anas, Amine, Mehdi, Ayoub, Othmane,

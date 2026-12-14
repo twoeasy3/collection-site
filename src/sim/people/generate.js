@@ -119,11 +119,12 @@ export function crossSkills(primary, primarySkill, rng) {
   return skills;
 }
 
+const round2 = (x) => Math.round(x * 100) / 100;
 const randomTraits = (rng) => ({
-  ambition: round1(rng() * 100) / 100,
-  loyalty: round1(rng() * 100) / 100,
-  greed: round1(rng() * 100) / 100,
-  disciplineLoyalty: round1(rng() * 100) / 100,
+  ambition: round2(rng()),
+  loyalty: round2(rng()),
+  greed: round2(rng()),
+  disciplineLoyalty: round2(rng()),
 });
 
 /** Name set from a Set or a makeTaken() registry. */
