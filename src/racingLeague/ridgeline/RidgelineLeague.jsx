@@ -6,6 +6,7 @@ import TeamsTab from './tabs/TeamsTab';
 import CalendarTab from './tabs/CalendarTab';
 import StandingsTab from './tabs/StandingsTab';
 import FormatTab from './tabs/FormatTab';
+import SeasonReplayTab from './tabs/SeasonReplayTab';
 
 const meta = {
   name: LEAGUE_NAME,
@@ -21,6 +22,7 @@ const tabs = [
   { id: 'teams', label: 'Crews', Component: TeamsTab },
   { id: 'calendar', label: 'Calendar', Component: CalendarTab },
   { id: 'standings', label: 'Standings', Component: StandingsTab },
+  { id: 'replay', label: 'Season Replay', Component: SeasonReplayTab },
   { id: 'format', label: 'Format & Points', Component: FormatTab },
 ];
 
