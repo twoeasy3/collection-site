@@ -5,6 +5,7 @@ import OverviewTab from './tabs/OverviewTab';
 import TeamsTab from './tabs/TeamsTab';
 import CalendarTab from './tabs/CalendarTab';
 import StandingsTab from './tabs/StandingsTab';
+import ProgressionTab from './tabs/ProgressionTab';
 import PointsTab from './tabs/PointsTab';
 
 const meta = {
@@ -21,6 +22,7 @@ const tabs = [
   { id: 'teams', label: 'Teams & Drivers', Component: TeamsTab },
   { id: 'calendar', label: 'Calendar', Component: CalendarTab },
   { id: 'standings', label: 'Standings', Component: StandingsTab },
+  { id: 'progression', label: 'Progression', Component: ProgressionTab },
   { id: 'points', label: 'Points System', Component: PointsTab },
 ];
 

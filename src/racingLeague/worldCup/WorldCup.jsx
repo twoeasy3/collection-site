@@ -5,6 +5,7 @@ import OverviewTab from './tabs/OverviewTab';
 import SquadsTab from './tabs/SquadsTab';
 import ScheduleTab from './tabs/ScheduleTab';
 import StandingsTab from './tabs/StandingsTab';
+import NationsRaceTab from './tabs/NationsRaceTab';
 
 const meta = {
   name: EVENT_NAME,
@@ -20,6 +21,7 @@ const tabs = [
   { id: 'squads', label: 'Squads', Component: SquadsTab },
   { id: 'schedule', label: 'Schedule', Component: ScheduleTab },
   { id: 'standings', label: 'Standings', Component: StandingsTab },
+  { id: 'race', label: 'Nations Race', Component: NationsRaceTab },
 ];
 
 function WorldCup({ onBack }) {

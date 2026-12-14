@@ -1,0 +1,167 @@
+/* World Cup — Nations Race tab. Builds on the dataviz tokens that
+   League.css scopes to .rl-chart; adds a categorical palette (series) and a
+   three-slot palette for the source-league split (validated all-pairs). */
+
+.nr-chart,
+.nr-split {
+  --nr-s1: #257de0;
+  --nr-s2: #f47230;
+  --nr-s3: #00b894;
+  --nr-s4: #f2a600;
+  --nr-s5: #ee7fac;
+  --nr-s6: #008a17;
+  --nr-s7: #6a4ce2;
+  --nr-s8: #ec4647;
+  --nr-muted: #b5b3ab;
+  --nr-up: #0f8a5f;
+  --nr-down: #d03b3b;
+}
+:root[data-theme="dark"] .nr-chart,
+:root[data-theme="dark"] .nr-split {
+  --nr-s1: #338ced;
+  --nr-s2: #e76624;
+  --nr-s3: #00a888;
+  --nr-s4: #d28e05;
+  --nr-s5: #e24d8b;
+  --nr-s6: #0aac23;
+  --nr-s7: #9887ef;
+  --nr-s8: #eb6263;
+  --nr-muted: #55544f;
+}
+
+.nr-chart-note { font-weight: 400; color: var(--text-muted); font-size: 12px; }
+
+/* ---------- Line chart ---------- */
+
+.nr-svg { width: 100%; height: auto; display: block; overflow: visible; }
+
+.nr-grid { stroke: var(--gridline); stroke-width: 1; }
+.nr-axis { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.nr-axis-active { fill: var(--text-primary); font-weight: 700; }
+.nr-cursor { stroke: var(--text-muted); stroke-width: 1; stroke-dasharray: 3 3; }
+
+.nr-series { --c: var(--nr-muted); cursor: pointer; transition: opacity 0.15s; }
+.nr-label { --c: var(--text-secondary); cursor: pointer; transition: opacity 0.15s; }
+.nr-s1 { --c: var(--nr-s1); }
+.nr-s2 { --c: var(--nr-s2); }
+.nr-s3 { --c: var(--nr-s3); }
+.nr-s4 { --c: var(--nr-s4); }
+.nr-s5 { --c: var(--nr-s5); }
+.nr-s6 { --c: var(--nr-s6); }
+.nr-s7 { --c: var(--nr-s7); }
+.nr-s8 { --c: var(--nr-s8); }
+.nr-label.nr-muted { --c: var(--text-muted); }
+
+.nr-line {
+  fill: none;
+  stroke: var(--c);
+  stroke-width: 2.25;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.nr-muted .nr-line { stroke-width: 1.5; }
+.nr-hot .nr-line { stroke-width: 3.5; }
+.nr-hit { fill: none; stroke: transparent; stroke-width: 12; }
+.nr-dot { fill: var(--c); stroke: var(--surface-1); stroke-width: 1.5; }
+.nr-dim { opacity: 0.18; }
+
+.nr-leader { stroke: var(--c); stroke-width: 1; opacity: 0.6; }
+.nr-flag { display: block; width: 18px; height: 13px; background-size: cover; border-radius: 2px; }
+.nr-label-text { fill: var(--c); font-size: 11.5px; font-weight: 700; }
+.nr-label-pts { fill: var(--text-secondary); font-weight: 400; font-variant-numeric: tabular-nums; }
+
+/* ---------- Round slider ---------- */
+
+.nr-slider { margin: 10px 0 10px; padding-left: 40px; padding-right: 150px; }
+.nr-slider-label { display: block; font-size: 13px; color: var(--text-primary); margin-bottom: 4px; }
+.nr-slider-sub { color: var(--text-muted); }
+.nr-slider input[type="range"] { width: 100%; accent-color: var(--nr-s1); cursor: pointer; }
+.nr-slider-ticks { display: flex; justify-content: space-between; }
+.nr-slider-tick {
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 2px 4px;
+  cursor: pointer;
+}
+.nr-slider-tick.active { color: var(--text-primary); font-weight: 700; }
+
+@media (max-width: 640px) {
+  .nr-slider { padding-left: 0; padding-right: 0; }
+}
+
+/* ---------- Standings + call-out ---------- */
+
+.nr-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
+}
+@media (max-width: 800px) {
+  .nr-grid-2 { grid-template-columns: 1fr; gap: 0; }
+}
+
+.nr-table { margin-bottom: 8px; }
+.nr-table tbody tr { transition: background 0.15s; }
+.nr-table tbody tr.nr-row-hot { background: var(--bg-card-hover); }
+.nr-sub { font-size: 11.5px; color: var(--tx-3); }
+.nr-up { color: #1baf7a; font-weight: 700; font-size: 12px; }
+.nr-down { color: #e34948; font-weight: 700; font-size: 12px; }
+.nr-same { color: var(--tx-3); }
+.nr-gap { color: var(--tx-3); }
+.nr-table-note { font-size: 12px; color: var(--tx-3); margin-bottom: 20px; }
+
+.nr-callout {
+  background: var(--bg-card);
+  border: 1px solid var(--bd);
+  border-left: 3px solid var(--rl-c1, #f97316);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+.nr-callout-count { display: flex; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+.nr-callout-num { font-size: 30px; font-weight: 800; color: var(--tx); font-variant-numeric: tabular-nums; }
+.nr-callout-label { font-size: 13px; color: var(--tx-2); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; }
+.nr-callout-list { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.6; color: var(--tx-2); }
+.nr-callout-list strong { color: var(--tx); }
+
+/* ---------- Source-league stacked bars ---------- */
+
+.nr-split { --nr-l1: var(--nr-s1); --nr-l2: var(--nr-s2); --nr-l3: var(--nr-s3); }
+.nr-l1 { --c: var(--nr-l1); }
+.nr-l2 { --c: var(--nr-l2); }
+.nr-l3 { --c: var(--nr-l3); }
+
+.nr-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: -4px 0 12px; font-size: 12.5px; color: var(--text-primary); font-weight: 600; }
+.nr-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.nr-legend-sub { color: var(--text-muted); font-weight: 400; }
+.nr-swatch { width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
+
+.nr-split-row {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+}
+.nr-split-row + .nr-split-row { border-top: 1px solid var(--gridline); }
+.nr-split-label { font-size: 12.5px; color: var(--text-secondary); display: flex; align-items: center; gap: 6px; }
+.nr-split-track { display: flex; align-items: center; height: 22px; gap: 1px; }
+.nr-split-seg {
+  height: 18px;
+  background: var(--c);
+  transition: width 0.4s ease;
+}
+.nr-split-seg:first-child { border-radius: 4px 0 0 4px; }
+.nr-split-track .nr-split-seg:nth-last-child(2) { border-radius: 0 4px 4px 0; }
+.nr-split-track .nr-split-seg:first-child:nth-last-child(2) { border-radius: 4px; }
+.nr-split-total {
+  margin-left: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}

@@ -21,13 +21,14 @@ function AdminActions({ hasAdminKey, onLogin, onLogout, onCreateNew, onFillToId,
 
 // Desktop-only view controls: gallery/list, stacked/flat, missing imgs,
 // theme, sound, auto-scroll, image source.
-function ViewControls({ isPublic, viewMode, setViewMode, stackingEnabled, setStackingEnabled, sortMode, setSortMode, statsAvailable, theme, setTheme, soundEnabled, setSoundEnabled, autoScroll, toggleAutoScroll, useRemoteImages, toggleImageSource }) {
+function ViewControls({ isPublic, viewMode, setViewMode, stackingEnabled, setStackingEnabled, sortMode, setSortMode, statsAvailable, theme, setTheme, soundEnabled, setSoundEnabled, autoScroll, toggleAutoScroll, useRemoteImages, toggleImageSource, onOpenSpotlight }) {
   return (
     <div style={{ padding: '8px', borderBottom: '1px solid var(--sb-border)', backgroundColor: 'var(--sb-controls-bg)' }}>
       <div style={{ display: 'flex', border: '1px solid #cc2200', borderRadius: '4px', overflow: 'hidden', marginBottom: '4px' }}>
         <button onClick={() => setViewMode('gallery')} style={segBtn(viewMode === 'gallery', '#cc2200')}>GALLERY</button>
         <button onClick={() => setViewMode('list')} style={segBtn(viewMode === 'list', '#cc2200')}>LIST</button>
       </div>
+      {onOpenSpotlight && <button onClick={onOpenSpotlight} title="Today's spotlight car, plus a random pick" style={smallBtn('transparent', '#f0a500', { marginTop: 0, marginBottom: '4px', border: '1px solid #f0a500' })}>★ CAR OF THE DAY</button>}
       {viewMode === 'gallery' && (
         <div style={{ display: 'flex', border: '1px solid #6c757d', borderRadius: '4px', overflow: 'hidden', marginBottom: '4px' }}>
           <button onClick={() => setStackingEnabled(true)} style={segBtn(stackingEnabled, '#6c757d')}>STACKED</button>
