@@ -11,11 +11,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -26,11 +21,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -41,11 +31,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -56,10 +41,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -70,10 +51,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -84,11 +61,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -99,10 +71,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -113,10 +81,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -127,10 +91,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -141,10 +101,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -155,11 +111,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -170,10 +121,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -184,9 +131,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -197,10 +141,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -211,9 +151,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -224,9 +161,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -237,10 +171,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver"
       ]
     },
     {
@@ -251,10 +181,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -265,10 +191,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver"
       ]
     },
     {
@@ -279,9 +201,86 @@
       ],
       "disc": [
         "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.021",
+      "t": "Rest of the field left trailing as {driver.last} scores {score}",
+      "tones": [
+        "critical"
       ],
-      "needs": [
-        "league"
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.022",
+      "t": "{driver.last} scores {score} and shows up a ragged {venue.short} field",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.023",
+      "t": "A score of {score} from {driver.last} makes the rest of qualifying look sloppy",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.024",
+      "t": "Nobody else gets near the {score} posted by {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.025",
+      "t": "{driver.last} scores {score} and quietly gets back to work",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.026",
+      "t": "A near-perfect run, and barely a smile from {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.027",
+      "t": "{driver.last} meets a score of {score} with a modest shrug",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_perfect_run.h.028",
+      "t": "{driver.last} credits the {team.short} crew after a {venue.short} masterpiece",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "drift"
       ]
     }
   ],
@@ -294,12 +293,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "league",
-        "venue",
-        "score"
       ]
     },
     {
@@ -310,11 +303,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "score"
       ]
     },
     {
@@ -325,12 +313,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "score",
-        "venue"
       ]
     },
     {
@@ -342,12 +324,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "league",
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -358,10 +334,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -372,11 +344,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "score",
-        "driver"
       ]
     },
     {
@@ -387,11 +354,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -402,11 +364,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -417,11 +374,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -432,11 +384,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "score"
       ]
     },
     {
@@ -447,11 +394,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -462,11 +404,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "venue",
-        "driver"
       ]
     },
     {
@@ -477,12 +414,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "league",
-        "venue"
       ]
     },
     {
@@ -494,12 +425,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue",
-        "team"
       ]
     }
   ],
@@ -550,10 +475,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -570,9 +491,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -589,10 +507,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "team",
-        "driver"
       ]
     },
     {
@@ -607,9 +521,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue"
       ]
     },
     {
@@ -630,7 +541,7 @@
     },
     {
       "id": "drift_perfect_run.d.008",
-      "t": "It was round {round} of the {season.label} season.",
+      "t": "It was round {round} of {season.label}.",
       "tones": [
         "neutral",
         "hype",
@@ -642,10 +553,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "round",
-        "season.label"
       ]
     }
   ],

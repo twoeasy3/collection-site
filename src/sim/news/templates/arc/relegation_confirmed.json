@@ -1,0 +1,278 @@
+{
+  "event": "relegation_confirmed",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "relegation_confirmed.h.001",
+      "t": "{team.name} pays the price for a dismal season with relegation",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.002",
+      "t": "Relegation confirmed: {team.name}'s {from_league.short} stay ends in failure",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.003",
+      "t": "No escape for {team.name}, who drop to the {to_league.short}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.004",
+      "t": "A season of missed chances sends {team.name} down",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.005",
+      "t": "{team.name} is relegated, and the questions start now",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.006",
+      "t": "Too little, too late: {team.name} goes down",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.007",
+      "t": "{team.name} relegated to the {to_league.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.008",
+      "t": "{team.name} will compete in the {to_league.short} next season",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.009",
+      "t": "Relegation confirmed for {team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.010",
+      "t": "{from_league.short} relegation: {team.name} drops a tier",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.011",
+      "t": "A hard day for {team.name} as relegation is confirmed",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.012",
+      "t": "{team.name} says goodbye to the {from_league.short}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.013",
+      "t": "The drop is confirmed for {team.name}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.014",
+      "t": "Disappointment for {team.name} as the step down is sealed",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.015",
+      "t": "{team.name} gets reacquainted with life one tier lower",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.016",
+      "t": "Downward mobility: {team.name} heads for the {to_league.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.017",
+      "t": "{team.name} books a one-way ticket to the {to_league.short}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.018",
+      "t": "{team.name} trades the {from_league.short} spotlight for something quieter",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.h.019",
+      "t": "World championship stay over for {team.name}",
+      "tones": [
+        "somber"
+      ],
+      "tiers": [
+        1
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "relegation_confirmed.l.001",
+      "t": "{team.name} has been relegated from the {from_league.name} and will compete in the {to_league.name} next season.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.002",
+      "t": "Relegation is confirmed for {team.name}, who can no longer climb clear of the bottom places in the {from_league.short} team standings.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.003",
+      "t": "{team.name}'s time in the {from_league.name} is over for now, with relegation to the {to_league.name} confirmed {?round: after round {round}}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.004",
+      "t": "With {rounds.left} still to run, {team.name} can no longer escape the relegation places in the {from_league.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.005",
+      "t": "{team.name} will drop to the {to_league.name} after a season that never got going.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.006",
+      "t": "A string of poor results has caught up with {team.name}. The team is relegated from the {from_league.name}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.007",
+      "t": "{team.principal} has overseen a difficult campaign, and it ends with {team.name} relegated to the {to_league.name}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.008",
+      "t": "There will be hard questions inside {team.name} after relegation from the {from_league.short} was confirmed.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.009",
+      "t": "It is the result nobody at {team.name} wanted. The team will compete in the {to_league.name} next season.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.010",
+      "t": "For {team.name}, a long and difficult {from_league.short} season ends with the drop to the {to_league.name}.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.011",
+      "t": "{team.name} fought to the end, but relegation from the {from_league.name} is now certain.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.012",
+      "t": "{team.name}'s stay in the {from_league.name} has reached its natural conclusion: the {to_league.name}, next season.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.013",
+      "t": "The {to_league.short} has a new arrival from above for next season: {team.name}, relegated from the {from_league.short}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "relegation_confirmed.l.014",
+      "t": "{team.name} goes down, and the scramble for its drivers' signatures begins.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "relegation_confirmed.d.001",
+      "t": "{team.name} sits {team.pos.ord} in the {from_league.short} team standings, inside the relegation places."
+    },
+    {
+      "id": "relegation_confirmed.d.002",
+      "t": "The drop to the {to_league.short} usually means a smaller budget and a reshuffled line-up."
+    },
+    {
+      "id": "relegation_confirmed.d.003",
+      "t": "{team.principal}'s position will come under scrutiny over the off-season."
+    },
+    {
+      "id": "relegation_confirmed.d.004",
+      "t": "Several of the team's drivers may now look elsewhere when the transfer window opens."
+    },
+    {
+      "id": "relegation_confirmed.d.005",
+      "t": "The team will hope for a quick return from the {to_league.short}."
+    },
+    {
+      "id": "relegation_confirmed.d.006",
+      "t": "{driver.last} was among the few bright spots of the season, finishing {driver.pos.ord} in the drivers' standings."
+    },
+    {
+      "id": "relegation_confirmed.d.007",
+      "t": "Relegation is decided on the team standings alone."
+    },
+    {
+      "id": "relegation_confirmed.d.008",
+      "t": "Promotion back to the {from_league.short} will be the immediate target."
+    }
+  ],
+  "quotes": []
+}

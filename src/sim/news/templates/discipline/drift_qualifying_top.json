@@ -11,11 +11,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -26,10 +21,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -40,11 +31,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -55,10 +41,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -69,10 +51,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score"
       ]
     },
     {
@@ -83,10 +61,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -97,9 +71,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -110,9 +81,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -123,11 +91,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -138,10 +101,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -152,10 +111,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -166,11 +121,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -181,9 +131,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -194,10 +141,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -208,9 +151,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -221,10 +161,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -235,9 +171,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -248,9 +181,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -261,9 +191,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -274,9 +201,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -287,10 +211,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -301,9 +221,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -314,9 +231,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -327,9 +241,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -340,9 +251,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -353,11 +261,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -368,9 +271,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -381,10 +281,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     }
   ],
@@ -397,12 +293,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score",
-        "league"
       ]
     },
     {
@@ -413,14 +303,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "team",
-        "venue",
-        "gap",
-        "rival"
       ]
     },
     {
@@ -431,11 +313,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -446,12 +323,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "round",
-        "league",
-        "driver",
-        "score"
       ]
     },
     {
@@ -462,12 +333,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -479,11 +344,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -495,11 +355,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -510,11 +365,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -525,12 +375,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score",
-        "league"
       ]
     },
     {
@@ -541,27 +385,16 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
       "id": "drift_qualifying_top.l.011",
-      "t": "{driver.name} and {rival.name} traded the top spot through qualifying at {venue.name} before {driver.name} settled it, {gap} ahead.",
+      "t": "{driver.name} and {rival.name} traded the top spot through qualifying at {venue.name} before {driver.last} settled it, {gap} ahead.",
       "tones": [
         "dramatic"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue",
-        "gap"
       ]
     },
     {
@@ -572,12 +405,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -588,11 +415,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "score"
       ]
     },
     {
@@ -603,11 +425,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "score"
       ]
     },
     {
@@ -618,10 +435,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -632,12 +445,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "gap",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -648,11 +455,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -663,10 +465,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -677,10 +475,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -691,11 +485,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "score",
-        "venue"
       ]
     },
     {
@@ -706,11 +495,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -721,11 +505,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "score",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -737,12 +516,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "league",
-        "driver",
-        "score"
       ]
     },
     {
@@ -753,12 +526,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -770,11 +537,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "score"
       ]
     },
     {
@@ -786,10 +548,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     }
   ],
@@ -856,9 +614,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -875,10 +630,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "gap"
       ]
     },
     {
@@ -895,9 +646,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -929,9 +677,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -961,9 +706,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -980,15 +722,11 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
       "id": "drift_qualifying_top.d.012",
-      "t": "The bracket begins after qualifying, with eight battles in the opening round.",
+      "t": "The {venue.style} layout at {venue.short} suited the {team.short} car, and {driver.last} made full use of it.",
       "tones": [
         "neutral",
         "hype",
@@ -1004,6 +742,22 @@
     },
     {
       "id": "drift_qualifying_top.d.013",
+      "t": "The bracket begins after qualifying, with eight battles in the opening round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_qualifying_top.d.014",
       "t": "Several drivers touched the outer wall in qualifying, costing them style points.",
       "tones": [
         "neutral",
@@ -1016,8 +770,8 @@
       ]
     },
     {
-      "id": "drift_qualifying_top.d.014",
-      "t": "It was round {round} of the {season.label} season.",
+      "id": "drift_qualifying_top.d.015",
+      "t": "It was round {round} of {season.label}.",
       "tones": [
         "neutral",
         "hype",
@@ -1029,10 +783,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "round",
-        "season.label"
       ]
     }
   ],

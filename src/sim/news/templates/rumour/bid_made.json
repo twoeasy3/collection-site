@@ -1,0 +1,450 @@
+{
+  "event": "bid_made",
+  "family": "rumour",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "bid_made.h.001",
+      "t": "{to_team.name} said to have tabled offer for {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.002",
+      "t": "Offer on the table? {to_team.short} reportedly bid for {driver.name}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.003",
+      "t": "{driver.last} weighs {to_team.short} approach, sources claim",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.004",
+      "t": "Sources: {to_team.name} make their move for {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.005",
+      "t": "{to_team.short} understood to have bid for {from_team.short} driver {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.006",
+      "t": "Is this the bid that tempts {driver.last}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.h.007",
+      "t": "{to_team.name} put their money where their whispers were: bid lodged for {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.h.008",
+      "t": "From rumour to paperwork: {to_team.short} bid for {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.h.009",
+      "t": "{to_team.short} reach for the chequebook, and {driver.last} reaches for the reading glasses",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.h.010",
+      "t": "An envelope, a number, a {driver.last}: {to_team.short} make an offer",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.h.011",
+      "t": "{to_team.name} bid for {driver.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.012",
+      "t": "{driver.name} receives offer from {to_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.013",
+      "t": "{to_team.name} lodge {fee} bid for {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.014",
+      "t": "Bid confirmed: {to_team.short} offer {driver.last} a {years}-year deal",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.015",
+      "t": "Market: {to_team.short} make formal approach for {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.016",
+      "t": "{to_team.name} offer {driver.last} {salary}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.h.017",
+      "t": "{to_team.name} launch raid on {from_team.short} for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_made.h.018",
+      "t": "{from_team.short} on alert after {to_team.short} bid for {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_made.h.019",
+      "t": "The bid is in: {driver.last} faces a big decision",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_made.h.020",
+      "t": "Decision time for {driver.last} as {to_team.short} offer arrives",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_made.h.021",
+      "t": "{to_team.name} go big with {fee} offer for {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_made.h.022",
+      "t": "Statement of intent: {to_team.short} bid for {driver.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_made.h.023",
+      "t": "{to_team.short} swing for the fences with {driver.last} bid",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_made.h.024",
+      "t": "Bold move: {to_team.name} make play for {driver.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_made.h.025",
+      "t": "{to_team.short} bid for {driver.last} raises eyebrows",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_made.h.026",
+      "t": "Is {to_team.short} offer for {driver.last} money well spent?",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_made.h.027",
+      "t": "Questions over {to_team.name} bid for {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_made.h.028",
+      "t": "{to_team.short} throw money at another seat problem: bid made for {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "bid_made.l.001",
+      "t": "{to_team.name} have made an offer to {driver.name}, according to sources close to the deal.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.002",
+      "t": "A bid from {to_team.name} for {driver.name} is now on the table, with the driver expected to consider it over the coming days.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.003",
+      "t": "{to_team.name} have moved from interest to action, submitting an offer for {driver.name} of {from_team.name}.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.004",
+      "t": "{to_team.name} have bid for {driver.name}, offering a {years}-year contract.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.005",
+      "t": "{driver.name} has received a {years}-year offer from {to_team.name}, worth a reported {salary}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.006",
+      "t": "{to_team.name} have tabled a bid understood to be worth {fee} for {driver.name}, currently under contract at {from_team.name}.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.007",
+      "t": "The market moved on {driver.name} today, with {to_team.name} lodging an offer that would take {driver.him} out of {from_team.name}.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.008",
+      "t": "After days of paddock whispers, {to_team.name} have reportedly made it official with a bid for {driver.name}.",
+      "tones": [
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.l.009",
+      "t": "It is understood that {to_team.name} have put an offer in front of {driver.name}, though the terms have not been disclosed.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.010",
+      "t": "Sources suggest {to_team.name} have made a formal approach for {driver.name}, and that {driver.he} is taking it seriously.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.011",
+      "t": "People familiar with the talks say {to_team.name} have offered {driver.name} a seat, with an answer expected soon.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.012",
+      "t": "Talk is cheap, and {to_team.name} have apparently decided to spend some actual money: a bid for {driver.name} is in.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.l.013",
+      "t": "{to_team.name} have stopped hovering and started bidding. {driver.name} now has paperwork to read.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.l.014",
+      "t": "The rumours about {to_team.name} and {driver.name} have grown up into a proper offer, if the paddock is to be believed.",
+      "tones": [
+        "wry",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.015",
+      "t": "{from_team.name} face a nervous wait after {to_team.name} made a bid for {driver.name}.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.016",
+      "t": "The {driver.name} question has become urgent: {to_team.name} have made an offer and the clock is ticking.",
+      "tones": [
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.017",
+      "t": "The phone call {from_team.name} feared has come. {to_team.name} have bid for {driver.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_made.l.018",
+      "t": "{to_team.name} have made one of the boldest moves of the window, bidding {fee} for {driver.name}.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.019",
+      "t": "No half measures from {to_team.name}: they have put a serious offer in front of {driver.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_made.l.020",
+      "t": "{to_team.name} are going all in, with a reported offer to {driver.name} that could reshape their line-up.",
+      "tones": [
+        "hype",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_made.l.021",
+      "t": "{to_team.name} have bid for {driver.name}, a move that is already dividing opinion in the paddock.",
+      "tones": [
+        "critical",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_made.l.022",
+      "t": "{to_team.name} have offered {fee} for {driver.name}, a sum some observers consider generous for a driver who has yet to prove {driver.him}self at that level.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_made.l.023",
+      "t": "Whether {to_team.name} need {driver.name} is one question; whether they can afford {driver.him} is another. They have bid anyway.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_made.l.024",
+      "t": "An offer for {driver.name} has arrived from {to_team.name}, and the market will be watching how {driver.he} responds.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_made.l.025",
+      "t": "{to_team.name} confirmed interest in {driver.name} by lodging a bid during today's market round.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "bid_made.d.001",
+      "t": "The offer is reported to be a {years}-year contract."
+    },
+    {
+      "id": "bid_made.d.002",
+      "t": "The package is believed to include a salary of {salary}."
+    },
+    {
+      "id": "bid_made.d.003",
+      "t": "{driver.last} is {driver.age} and has spent the season driving for {from_team.short}."
+    },
+    {
+      "id": "bid_made.d.004",
+      "t": "{from_team.short} can still respond before {driver.last} decides."
+    },
+    {
+      "id": "bid_made.d.005",
+      "t": "A fee of {fee} would go to {from_team.short} if the deal goes through."
+    },
+    {
+      "id": "bid_made.d.006",
+      "t": "An answer is expected within the current market round."
+    },
+    {
+      "id": "bid_made.d.007",
+      "t": "The move would take {driver.last} from {from_league.name} to {to_league.name}."
+    },
+    {
+      "id": "bid_made.d.008",
+      "t": "Whether other teams join the race for {driver.him} may decide how long this takes."
+    },
+    {
+      "id": "bid_made.d.009",
+      "t": "There is no guarantee {driver.last} will accept; offers this window have been turned down before."
+    },
+    {
+      "id": "bid_made.d.010",
+      "t": "{driver.last} finished the season {driver.pos.ord} in the {league.short} standings."
+    },
+    {
+      "id": "bid_made.d.011",
+      "t": "For {to_team.short}, it is the first concrete step in a reshuffle of their line-up."
+    },
+    {
+      "id": "bid_made.d.012",
+      "t": "{to_team.principal} has said little in public, which is often a sign that something is happening."
+    },
+    {
+      "id": "bid_made.d.013",
+      "t": "The paddock now waits to see whether {from_team.short} fight to keep {driver.him}."
+    }
+  ],
+  "quotes": []
+}

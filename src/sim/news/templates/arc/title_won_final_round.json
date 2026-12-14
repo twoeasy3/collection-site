@@ -1,0 +1,225 @@
+{
+  "event": "title_won_final_round",
+  "family": "arc",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "title_won_final_round.h.001",
+      "t": "{driver.last} wins the {league.short} title at the last",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.002",
+      "t": "Final-round drama hands {driver.last} the crown",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.003",
+      "t": "Heartbreak for {rival.last} as {driver.last} takes the title at {venue.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.004",
+      "t": "Decided at the death: {driver.last} is {league.short} champion",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.005",
+      "t": "{driver.last} holds firm at {venue.name} to win the title",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.006",
+      "t": "{points.ahead} the difference as {driver.last} edges {rival.last} for the crown",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.007",
+      "t": "{driver.last} is {league.name} champion after the season finale",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.008",
+      "t": "{league.short} title goes to {driver.last} at {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.009",
+      "t": "{driver.name} wins the {year} {league.short} championship",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.010",
+      "t": "Finale settles it: {driver.last} beats {rival.last} to the title",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.011",
+      "t": "Champion! {driver.last} delivers when it matters most",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.012",
+      "t": "{driver.last} rises to the occasion and takes the {league.short} crown",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.013",
+      "t": "Ice-cold {driver.last} seals the title in the final round",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.014",
+      "t": "{driver.last} saves the best for last and wins the {league.short} title",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.h.015",
+      "t": "The {discipline.trophy} goes to {driver.last} after a final-round thriller",
+      "tones": [
+        "dramatic"
+      ],
+      "tiers": [
+        1
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "title_won_final_round.l.001",
+      "t": "{driver.name} is the {year} {league.name} champion after the final round at {venue.name}, finishing {points.ahead} ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.002",
+      "t": "The {league.name} title was settled in the season's last round at {venue.name}, with {driver.name} edging {rival.name} by {points.ahead}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.003",
+      "t": "{team.name}'s {driver.name} won the {league.short} championship in the final round, ending the season on {driver.points} points.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.004",
+      "t": "After a full season of competition, {driver.name} took the {league.name} title by {points.ahead} at {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.005",
+      "t": "It went all the way to the final round, and at {venue.name} it fell {driver.name}'s way. {rival.name} missed out by {points.ahead}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.006",
+      "t": "{rival.name} arrived at {venue.name} with a chance. {driver.name} left with the title. The final margin: {points.ahead}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.007",
+      "t": "There was nothing to spare. {driver.name} took the {league.name} crown at the last, {points.ahead} clear of a crestfallen {rival.name}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.008",
+      "t": "The season ended where the tension peaked: at {venue.name}, where {driver.name} beat {rival.name} to the {league.short} title by {points.ahead}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.009",
+      "t": "{driver.name} kept {driver.his} nerve when it mattered and is the {league.name} champion, {points.ahead} ahead of {rival.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.010",
+      "t": "What a way to win it. {driver.name} delivered at {venue.name} and takes the {league.short} title home.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "title_won_final_round.l.011",
+      "t": "Under the most pressure of the year, {driver.name} produced the goods at {venue.name} to claim the {league.name} title.",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "title_won_final_round.d.001",
+      "t": "{rival.last} ends the season as runner-up, {points.ahead} short."
+    },
+    {
+      "id": "title_won_final_round.d.002",
+      "t": "{driver.last} closes the season on {driver.points} points; {rival.last} finishes on {rival.points}."
+    },
+    {
+      "id": "title_won_final_round.d.003",
+      "t": "It is a landmark result for {team.name} and team principal {team.principal}."
+    },
+    {
+      "id": "title_won_final_round.d.004",
+      "t": "{driver.last}, {driver.age}, now heads into the off-season as champion."
+    },
+    {
+      "id": "title_won_final_round.d.005",
+      "t": "{venue.name} has hosted plenty of {discipline.lower} drama, but few days like this one."
+    },
+    {
+      "id": "title_won_final_round.d.006",
+      "t": "{rival.last} will spend the off-season wondering where those missing points went."
+    },
+    {
+      "id": "title_won_final_round.d.007",
+      "t": "Both contenders went into the final round knowing a single slip could decide it."
+    }
+  ],
+  "quotes": []
+}

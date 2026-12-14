@@ -1,0 +1,228 @@
+{
+  "event": "wc_squads",
+  "family": "cross",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "wc_squads.h.001",
+      "t": "Apex World Cup squads confirmed",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.h.002",
+      "t": "Nations named for the Apex World Cup",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.h.003",
+      "t": "World Cup {year}: the qualifiers and their nations",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.h.004",
+      "t": "{count} drivers qualify for the Apex World Cup",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.h.005",
+      "t": "Apex World Cup line-up set as nations finalise squads",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.h.006",
+      "t": "Flags out! The Apex World Cup squads are here",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_squads.h.007",
+      "t": "Nation against nation: the Apex World Cup field is set",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_squads.h.008",
+      "t": "The world is coming: Apex World Cup squads revealed",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_squads.h.009",
+      "t": "All eyes on {nation} as the World Cup squads are named",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_squads.h.010",
+      "t": "Who can stop {nation}? World Cup squads announced",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.h.011",
+      "t": "Apex World Cup squads in, and the debate begins",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.h.012",
+      "t": "Strength in numbers? World Cup squad sizes could decide the nations race",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.h.013",
+      "t": "Dark horses and favourites: what the World Cup squads tell us",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.h.014",
+      "t": "Five disciplines, one trophy, and a lot of drivers about to try something new: World Cup squads named",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_squads.h.015",
+      "t": "Apex World Cup squads named; national anthem rehearsals begin",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_squads.h.016",
+      "t": "Some nations bring a squad, some bring a single driver: the World Cup field is in",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_squads.h.017",
+      "t": "The World Cup squads are set and the flag-makers are very busy",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "wc_squads.l.001",
+      "t": "The top five drivers from each tier-one championship have qualified for the Apex World Cup, and they have now been grouped into national squads.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.l.002",
+      "t": "{count} drivers will compete in the Apex World Cup, representing their nations across five discipline trials and a Grand Final.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.l.003",
+      "t": "Squads for the {year} Apex World Cup are confirmed, with {nation} among the nations drawing the most attention.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.l.004",
+      "t": "The Apex World Cup is almost here. The qualifiers are in, the squads are set, and the nations race starts with the Grand Prix Trial.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_squads.l.005",
+      "t": "Champions, contenders and a few surprise names make up the Apex World Cup squads, all of them racing for flag as well as for themselves.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.l.006",
+      "t": "The size of each squad could matter as much as its quality in the nations race, and the newly confirmed Apex World Cup line-up has some deep benches.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "wc_squads.l.007",
+      "t": "With the Apex World Cup squads named, the early talk centres on {nation}, though five different disciplines leave plenty of room for surprises.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.l.008",
+      "t": "The Apex World Cup has done its annual sorting: {count} drivers, a handful of flags, and a lot of people about to race in a discipline they would rather not.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_squads.l.009",
+      "t": "Qualification for the Apex World Cup is settled, and drivers who spent the season as rivals will now, in some cases, have to share a national squad.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_squads.l.010",
+      "t": "The {cross.edition} Apex World Cup squads have been confirmed ahead of the opening trial.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "wc_squads.d.001",
+      "t": "Qualifiers come from the top five of each tier-one drivers' table."
+    },
+    {
+      "id": "wc_squads.d.002",
+      "t": "The event runs over six days: one trial per discipline, then the Grand Final."
+    },
+    {
+      "id": "wc_squads.d.003",
+      "t": "Points go to the top ten in every round, counting for both the golden driver and the nations standings."
+    },
+    {
+      "id": "wc_squads.d.004",
+      "t": "The Grand Final is raced in each driver's primary discipline."
+    },
+    {
+      "id": "wc_squads.d.005",
+      "t": "Trials outside a driver's own discipline carry an adaptation penalty, so a broad squad helps."
+    }
+  ],
+  "quotes": []
+}

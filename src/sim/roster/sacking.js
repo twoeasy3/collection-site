@@ -99,6 +99,7 @@ export function evaluateSackings(world, leagueId, rng, opts = {}) {
         const rc = res.contractId && world.contracts[res.contractId];
         team.lineup.race = team.lineup.race.map((x) => (x === pid ? resId : x));
         if (!team.lineup.race.includes(resId)) team.lineup.race.push(resId);
+        team.lineup.reserve = null;   // reserve slot stays empty until the market (day 9 / offseason) fills it
         res.seat = 'race';
         if (rc) rc.seat = 'race';
         touched.add(resId);

@@ -1,0 +1,261 @@
+{
+  "event": "milestone",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "milestone.h.001",
+      "t": "{driver.last} reaches {driver.his} {milestone}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.002",
+      "t": "Milestone: {driver.name} marks {driver.his} {milestone}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.003",
+      "t": "{milestone} for {driver.last} at {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.004",
+      "t": "Milestone day for {driver.last} at {venue.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.005",
+      "t": "{team.name}'s {driver.last} hits a career milestone",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.006",
+      "t": "{driver.last} brings up {starts} starts",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.h.007",
+      "t": "{milestone} and counting for {driver.last}!",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.008",
+      "t": "Landmark day: {driver.last} celebrates {driver.his} {milestone}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.009",
+      "t": "{driver.last} adds another milestone to a fine career",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.010",
+      "t": "Win number {wins} for {driver.last}, and the celebrations begin",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.011",
+      "t": "{driver.last} hits {wins} wins in style",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.012",
+      "t": "A day to remember for {driver.last} at {venue.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.h.013",
+      "t": "{driver.last} reaches {driver.his} {milestone}, and still remembers the first one",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.h.014",
+      "t": "{starts} starts in, and {driver.last} still turns up early",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.h.015",
+      "t": "{driver.last} reaches {wins} wins; the trophy cabinet asks for an extension",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.h.016",
+      "t": "Milestone alert: {driver.last} is officially a seasoned campaigner",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.h.017",
+      "t": "{driver.last}'s {milestone}: proof that persistence pays",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "milestone.l.001",
+      "t": "{driver.name} reached {driver.his} {milestone} at {venue.name}, a landmark few in {discipline.lower} get to celebrate.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.002",
+      "t": "Round {round} at {venue.name} marked a milestone for {driver.name}: start number {starts}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.003",
+      "t": "{driver.name} ({team.name}) has now taken {wins} wins after round {round}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.004",
+      "t": "{driver.name} reached {wins} wins in round {round}, adding another landmark to {driver.his} record.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.005",
+      "t": "A milestone for {team.name}'s {driver.name}, who started for the {starts.ord} time at {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.006",
+      "t": "{driver.name}, {driver.age}, brought up {driver.his} {milestone} in round {round} at {venue.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.007",
+      "t": "The {league.name} paddock marked a milestone for {driver.name} in round {round}: {driver.his} {milestone}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "milestone.l.008",
+      "t": "{driver.name} keeps climbing the all-time lists. Win number {wins} came in round {round}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.l.009",
+      "t": "What a milestone! {driver.name} has now won {wins} times, and the {team.name} driver shows no sign of stopping.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.l.010",
+      "t": "{starts} starts and still hungry: {driver.name} marked another landmark at {venue.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.l.011",
+      "t": "Some careers are measured in longevity, others in wins. {driver.name} celebrated {driver.his} {milestone} at {venue.name}, and the list keeps growing.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "milestone.l.012",
+      "t": "{driver.name} reached {starts} starts at {venue.name}. Someone, somewhere, has kept count of every one.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.l.013",
+      "t": "{driver.name}'s win tally has reached {wins}, a number that will need updating again soon if current form holds.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "milestone.l.014",
+      "t": "Start number {starts} for {driver.name}, who celebrated in the traditional way: by going straight back to work.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "milestone.d.001",
+      "t": "{driver.last} is {driver.age} and shows no sign of slowing down."
+    },
+    {
+      "id": "milestone.d.002",
+      "t": "{team.name} marked the occasion in the paddock."
+    },
+    {
+      "id": "milestone.d.003",
+      "t": "The milestone came in round {round} at {venue.name}."
+    },
+    {
+      "id": "milestone.d.004",
+      "t": "{driver.last} currently sits {driver.pos.ord} in the {league.short} standings."
+    },
+    {
+      "id": "milestone.d.005",
+      "t": "Few in {discipline.lower} have reached that number."
+    },
+    {
+      "id": "milestone.d.006",
+      "t": "{driver.last} has {driver.points} points this season."
+    },
+    {
+      "id": "milestone.d.007",
+      "t": "Team-mate {teammate.last} was among the first to offer congratulations."
+    },
+    {
+      "id": "milestone.d.008",
+      "t": "The next milestone is already in sight."
+    }
+  ],
+  "quotes": []
+}

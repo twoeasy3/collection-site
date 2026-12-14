@@ -1,0 +1,281 @@
+{
+  "event": "season_preview",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "season_preview.h.001",
+      "t": "{league.short} {year} preview: the season ahead",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.h.002",
+      "t": "Season preview: the {league.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.h.003",
+      "t": "The {league.name} is back for {year}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.h.004",
+      "t": "Everything you need to know before the {year} {league.short} season",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.h.005",
+      "t": "{league.short} season preview: contenders, newcomers and big questions",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.h.006",
+      "t": "It is time: the {year} {league.short} season is here!",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.h.007",
+      "t": "Engines ready: the {league.name} returns for {year}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.h.008",
+      "t": "Buckle up for the {year} {league.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.h.009",
+      "t": "The wait is over, and the {league.short} is back",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.h.010",
+      "t": "Who will win the {year} {league.short} title?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.h.011",
+      "t": "Is this {driver.last}'s year in the {league.short}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.h.012",
+      "t": "Will the {league.short} crown a new champion in {year}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.h.013",
+      "t": "Can anyone stop {driver.last} in {year}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.h.014",
+      "t": "The {league.short} is back, and so are the bold predictions",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.h.015",
+      "t": "New season, same question: who is going to win the {league.short}?",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.h.016",
+      "t": "{league.short} {year}: optimism at maximum, results pending",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.h.017",
+      "t": "Every team in the {league.short} is a contender until round one",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.h.018",
+      "t": "The race for the {discipline.trophy} begins",
+      "tones": [
+        "hype"
+      ],
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": "season_preview.h.019",
+      "t": "Academy class of {year}: the {league.short} season starts",
+      "tones": [
+        "neutral"
+      ],
+      "tiers": [
+        4
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "season_preview.l.001",
+      "t": "The {year} {league.name} season gets under way {?venue: at {venue.name}} this week, and the title is wide open.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.l.002",
+      "t": "A new {league.name} season begins, with every team chasing the {year} title.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.l.003",
+      "t": "The {league.name} returns for {season.label}, with {driver.name} among the names to watch.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.l.004",
+      "t": "{driver.name} starts the {year} {league.short} season as the name everyone is talking about.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.l.005",
+      "t": "Teams, drivers and fans gather for the start of the {year} {league.name} season.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_preview.l.006",
+      "t": "Here we go again! The {year} {league.name} is ready to roll, and the paddock is buzzing.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.l.007",
+      "t": "A fresh {league.short} season brings fresh hope for every team on the entry list.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.l.008",
+      "t": "{driver.name} and {team.name} head a field packed with talent as the {league.name} returns.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_preview.l.009",
+      "t": "The {year} {league.name} starts with more questions than answers. Who has improved over the off-season, and who has stood still?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.l.010",
+      "t": "Will {driver.name} set the pace again, or will the {league.short} see a new face at the front in {year}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.l.011",
+      "t": "Off-season changes could reshape the {league.name} pecking order. The first rounds will reveal who got it right.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "season_preview.l.012",
+      "t": "Every team in the {league.name} is unbeaten, every plan is flawless, and nobody has scored a point. Welcome to the {year} season.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.l.013",
+      "t": "The {league.short} season is about to begin, which means the off-season optimism has about a week left to live.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_preview.l.014",
+      "t": "The {league.name} opens its {year} campaign {?venue: at {venue.name}} with {rounds.total} rounds on the calendar.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "season_preview.d.001",
+      "t": "The calendar opens at {venue.name}."
+    },
+    {
+      "id": "season_preview.d.002",
+      "t": "{driver.last} carries number {driver.number} this season."
+    },
+    {
+      "id": "season_preview.d.003",
+      "t": "{team.name} enters the season under team principal {team.principal}."
+    },
+    {
+      "id": "season_preview.d.004",
+      "t": "The team standings will matter as much as ever, with promotion and relegation in play."
+    },
+    {
+      "id": "season_preview.d.005",
+      "t": "Several drivers have changed teams since last season."
+    },
+    {
+      "id": "season_preview.d.006",
+      "t": "The off-season offered few clear clues about the pecking order."
+    },
+    {
+      "id": "season_preview.d.007",
+      "t": "Rookies on the entry list will be looking to make an early impression."
+    },
+    {
+      "id": "season_preview.d.008",
+      "t": "Every point will count over the {rounds.total} rounds ahead."
+    }
+  ],
+  "quotes": []
+}

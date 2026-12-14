@@ -1,0 +1,541 @@
+{
+  "event": "injury",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "injury.h.001",
+      "t": "{driver.last} sidelined by injury",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.002",
+      "t": "Injury setback for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.003",
+      "t": "Time out for {driver.last} while recovery comes first",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.004",
+      "t": "Get well soon: {driver.last} out injured",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.005",
+      "t": "{team.short} without {driver.last} as recovery begins",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.006",
+      "t": "Enforced break for {driver.last} after injury",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.007",
+      "t": "{driver.last} ruled out with a minor injury",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.008",
+      "t": "Medical team stands {driver.last} down for the next round",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.009",
+      "t": "Declared unfit: {driver.last} to sit out the coming round",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.010",
+      "t": "Injury confirmed for {team.short} driver {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.011",
+      "t": "{driver.last} out of action, full recovery expected",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.012",
+      "t": "On medical advice, {driver.last} is withdrawn",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.013",
+      "t": "Who steps in for the injured {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.014",
+      "t": "Options open at {team.short} while {driver.last} recovers",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.h.015",
+      "t": "Injury to {driver.last} opens a door at {team.short}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.h.016",
+      "t": "What {driver.last}'s absence means for the {league.short} picture",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "injury.l.001",
+      "t": "{driver.name} will miss the coming round after picking up an injury, {team.name} confirmed, with the focus now on a full recovery.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.002",
+      "t": "{team.name} driver {driver.name} has been ruled out of the next round of the {league.name} with an injury sustained in round {round}.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "league",
+        "round"
+      ]
+    },
+    {
+      "id": "injury.l.003",
+      "t": "Doctors have advised {driver.name} to rest after an injury, and the {team.short} driver will sit out at least the next round.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.004",
+      "t": "{driver.name} is out of action for now. The {team.name} driver picked up an injury and has been stood down while {driver.he} recovers.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.005",
+      "t": "An injury has sidelined {driver.name}, who is expected to make a full recovery but will not race in the coming round.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.l.006",
+      "t": "The {league.short} paddock sent good wishes to {driver.name} after the {team.name} driver was ruled out through injury.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.007",
+      "t": "{driver.name} faces a spell on the sidelines. The injury is not thought to be serious, but the team is taking no chances.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.l.008",
+      "t": "Recovery comes first for {driver.name}, who has been withdrawn from the next round after an injury.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.l.009",
+      "t": "{driver.name}, {driver.age}, will spend the coming days on rest and treatment, leaving {team.name} to reorganise its line-up.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.010",
+      "t": "The injury to {driver.name} leaves a seat to fill at {team.name}, and the choice of cover could shape the team's next few rounds.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.011",
+      "t": "With {driver.name} out injured, attention turns to who will take the wheel of the {team.short} car while {driver.he} recovers.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.012",
+      "t": "It is a frustrating blow for {driver.name}, who must now watch from the sidelines while an injury heals.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.l.013",
+      "t": "{driver.name} will not take part in the next endurance round after an injury, leaving the {team.name} crew to reshuffle its driver line-up.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "injury.l.014",
+      "t": "{driver.name} has been stood down from the next rally on medical advice, with {team.name} hopeful of a swift return.",
+      "tones": [
+        "neutral",
+        "somber"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "injury.d.001",
+      "t": "The team said {driver.last} is in good spirits and keen to return.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.d.002",
+      "t": "{driver.He} will be reassessed before each round.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "injury.d.003",
+      "t": "A full recovery is expected.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "injury.d.004",
+      "t": "A reserve or stand-in is expected to fill the seat in the meantime.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "injury.d.005",
+      "t": "Messages of support arrived from across the paddock.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "injury.d.006",
+      "t": "{driver.last} is {driver.pos.ord} in the standings, so every missed round will be felt.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "injury.d.007",
+      "t": "The priority, the team stressed, is a full and unhurried recovery.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "injury.d.008",
+      "t": "There is no fixed date for a return; the medical team will decide when {driver.he} is ready.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "quotes": []
+}

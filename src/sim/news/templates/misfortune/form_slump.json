@@ -1,0 +1,596 @@
+{
+  "event": "form_slump",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "form_slump.h.001",
+      "t": "Bad to worse: {driver.last}'s form keeps sliding",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.002",
+      "t": "Where has {driver.last}'s speed gone?",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.003",
+      "t": "{driver.last} running out of excuses",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.004",
+      "t": "Slump deepens for {driver.last} at {team.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.h.005",
+      "t": "Underperforming {driver.last} tests {team.short} patience",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.h.006",
+      "t": "{driver.last} struggles for results",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.007",
+      "t": "Difficult run continues for {driver.last}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.008",
+      "t": "Form dips for {driver.last} in the {league.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "form_slump.h.009",
+      "t": "Lean spell for {driver.last} at {team.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.h.010",
+      "t": "Is {driver.last}'s seat at risk?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.011",
+      "t": "Pressure builds on {driver.last}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.012",
+      "t": "How long can {team.short} wait for {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.013",
+      "t": "Slump sparks questions about {driver.last}'s future",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.014",
+      "t": "Last seen near the front: {driver.last}, some time ago",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.015",
+      "t": "Results wanted: {driver.last} would settle for almost anything",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.016",
+      "t": "{driver.last} and the front of the field: currently not on speaking terms",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.017",
+      "t": "An extended holiday for {driver.last}'s form",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.018",
+      "t": "Searching for answers: {driver.last} stuck in a rut",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.019",
+      "t": "The spark is missing for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.020",
+      "t": "Tough times continue for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.h.021",
+      "t": "A long, frustrating spell for {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "form_slump.l.001",
+      "t": "{driver.name} is in the midst of a difficult run, with results falling well short of what {team.name} expected.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.002",
+      "t": "Results have dried up for {driver.name}. The {team.short} driver has spent recent rounds well below {driver.his} usual level.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.003",
+      "t": "{driver.name}'s form has slumped in the {league.name}, leaving the {team.name} driver {driver.pos.ord} in the standings.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league",
+        "team",
+        "driver.pos"
+      ]
+    },
+    {
+      "id": "form_slump.l.004",
+      "t": "A run of disappointing finishes has put {driver.name} under the spotlight at {team.name}.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.005",
+      "t": "{driver.name} has struggled for pace and consistency in recent rounds, and the {team.short} garage is searching for answers.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.006",
+      "t": "Round {round} brought another below-par result for {driver.name}, extending a difficult spell for the {team.name} driver.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "round",
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.007",
+      "t": "{driver.name}, {driver.age}, is going through one of the toughest stretches of {driver.his} career.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age"
+      ]
+    },
+    {
+      "id": "form_slump.l.008",
+      "t": "{driver.name} is not delivering. Recent results have been well below par, and the excuses are wearing thin at {team.name}.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.009",
+      "t": "For a driver of {driver.name}'s ability, recent rounds have made for uncomfortable viewing.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.l.010",
+      "t": "{driver.name}'s slump has started to fuel talk about the future at {team.name}, where patience is not unlimited.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.011",
+      "t": "If {driver.name} cannot turn things around soon, {team.name} may be forced to consider its options.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.012",
+      "t": "{driver.name} has found plenty of ways to finish outside the places that matter lately, none of them much fun for {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "form_slump.l.013",
+      "t": "It has been a trying spell for {driver.name}, who has struggled to find the form that once came easily.",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "form_slump.d.001",
+      "t": "{driver.last} sits {driver.pos.ord} in the standings on {driver.points} points.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.pos",
+        "driver.points"
+      ]
+    },
+    {
+      "id": "form_slump.d.002",
+      "t": "The team has publicly backed its driver, for now.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_slump.d.003",
+      "t": "Engineers are working through the data to find the cause.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_slump.d.004",
+      "t": "A clean, solid result would go a long way to restoring confidence.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_slump.d.005",
+      "t": "Slumps rarely last forever, but they can last long enough to cost a seat.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "form_slump.d.006",
+      "t": "{driver.He} insists the speed is still there.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "form_slump.d.007",
+      "t": "Morale in the {team.short} camp is said to be under strain.",
+      "tones": [
+        "neutral",
+        "critical",
+        "speculative",
+        "wry",
+        "somber"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team"
+      ]
+    }
+  ],
+  "quotes": []
+}

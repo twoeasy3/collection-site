@@ -11,11 +11,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -26,11 +21,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -41,10 +31,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -55,11 +41,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -70,10 +51,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -84,10 +61,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -98,10 +71,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -112,10 +81,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -126,10 +91,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -140,11 +101,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -155,11 +111,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -170,10 +121,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -184,10 +131,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -198,10 +141,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -212,10 +151,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -226,10 +161,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -240,9 +171,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -253,10 +181,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -267,10 +191,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -281,10 +201,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -295,10 +211,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -309,11 +221,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -324,10 +231,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -338,10 +241,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -352,10 +251,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "league"
       ]
     },
     {
@@ -366,10 +261,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -380,24 +271,56 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
       "id": "drift_upset_battle.h.028",
-      "t": "Does defeat to {driver.last} dent the season of {rival.last}?",
+      "t": "Defeat to {driver.last}: how much does it hurt {rival.last}?",
       "tones": [
         "speculative"
       ],
       "disc": [
         "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.029",
+      "t": "{driver.seed.ord.Cap} seed {driver.last} knocks out {rival.last} at {venue.short}",
+      "tones": [
+        "neutral"
       ],
-      "needs": [
-        "driver",
-        "rival"
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.030",
+      "t": "From {driver.seed.ord} seed to giant-killer: {driver.last} beats {rival.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.031",
+      "t": "The {driver.seed.ord} seed takes down the {rival.seed.ord}: {driver.last} stuns {rival.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.h.032",
+      "t": "Seeded {driver.seed.ord}, {driver.last} declines to act like it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "drift"
       ]
     }
   ],
@@ -410,13 +333,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue",
-        "round",
-        "league"
       ]
     },
     {
@@ -427,12 +343,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue",
-        "gap"
       ]
     },
     {
@@ -443,12 +353,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "venue",
-        "rival"
       ]
     },
     {
@@ -459,11 +363,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -474,11 +373,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -490,11 +384,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "rival"
       ]
     },
     {
@@ -505,12 +394,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -521,11 +404,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -536,11 +414,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -551,11 +424,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -566,11 +434,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -581,13 +444,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "gap",
-        "league",
-        "venue"
       ]
     },
     {
@@ -598,11 +454,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver"
       ]
     },
     {
@@ -613,11 +464,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -628,11 +474,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver"
       ]
     },
     {
@@ -643,10 +484,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -657,10 +494,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -671,11 +504,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver"
       ]
     },
     {
@@ -686,11 +514,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -701,12 +524,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue",
-        "league"
       ]
     },
     {
@@ -717,11 +534,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -733,12 +545,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue",
-        "gap"
       ]
     },
     {
@@ -750,11 +556,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -766,11 +567,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -782,26 +578,37 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver"
       ]
     },
     {
       "id": "drift_upset_battle.l.026",
+      "t": "Seeded {driver.seed.ord} after qualifying, {driver.name} beat the {rival.seed.ord}-seeded {rival.name} at {venue.name} to cause the upset of round {round}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.027",
+      "t": "The {driver.seed.ord} seed against the {rival.seed.ord} was supposed to be a formality. {driver.name} turned it into the battle of the day at {venue.name}, beating {rival.name} by {gap}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.l.028",
       "t": "The lead changed hands on the judges' cards from one run to the next, and when the call came, it was {driver.name}, not {rival.name}, who went through at {venue.name}.",
       "tones": [
         "dramatic"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     }
   ],
@@ -836,9 +643,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -855,9 +659,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "gap"
       ]
     },
     {
@@ -874,9 +675,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -892,9 +690,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -927,10 +722,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue"
       ]
     },
     {
@@ -947,9 +738,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -964,10 +752,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -984,9 +768,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -1000,9 +781,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival"
       ]
     },
     {
@@ -1035,15 +813,11 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
       "id": "drift_upset_battle.d.014",
-      "t": "It was round {round} of the {season.label} season.",
+      "t": "{driver.last} had qualified {driver.seed.ord}, with {rival.last} seeded {rival.seed.ord}.",
       "tones": [
         "neutral",
         "hype",
@@ -1055,10 +829,22 @@
       ],
       "disc": [
         "drift"
+      ]
+    },
+    {
+      "id": "drift_upset_battle.d.015",
+      "t": "It was round {round} of {season.label}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
       ],
-      "needs": [
-        "round",
-        "season.label"
+      "disc": [
+        "drift"
       ]
     }
   ],

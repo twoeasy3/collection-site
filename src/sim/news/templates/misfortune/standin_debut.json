@@ -1,0 +1,556 @@
+{
+  "event": "standin_debut",
+  "family": "misfortune",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "standin_debut.h.001",
+      "t": "{driver.last} called up as stand-in at {team.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.002",
+      "t": "Stand-in deal for {driver.last} at {team.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.003",
+      "t": "Debut for {driver.last} with {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.004",
+      "t": "Short-term contract hands {driver.last} a {league.short} seat",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "standin_debut.h.005",
+      "t": "{driver.last} steps in at {team.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.006",
+      "t": "The big chance arrives for {driver.last}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.007",
+      "t": "Free agent {driver.last} gets the call",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.008",
+      "t": "From free agent to {league.short} racer: {driver.last} debuts",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "league",
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.009",
+      "t": "Opportunity knocks for {driver.last} at {team.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.010",
+      "t": "Could {driver.last}'s stand-in role become permanent?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.011",
+      "t": "Audition time: {driver.last} drives for {team.short}",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.012",
+      "t": "Is {driver.last} the answer {team.short} needed?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.013",
+      "t": "Stand-in or more? {driver.last} gets {driver.his} shot",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.014",
+      "t": "The phone rings, and {driver.last} answers it",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.015",
+      "t": "Wanted: one driver, available immediately. {driver.last} applies",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.h.016",
+      "t": "Sofa swapped for a race seat: {driver.last} joins {team.short}",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.h.017",
+      "t": "Last-minute call puts {driver.last} back in a race seat",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "standin_debut.l.001",
+      "t": "{team.name} has signed {driver.name} on a stand-in contract to the end of the season, with the {driver.natAdj} driver set to make {driver.his} debut for the team in the coming round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver",
+        "driver.natAdj"
+      ]
+    },
+    {
+      "id": "standin_debut.l.002",
+      "t": "{driver.name} will race for {team.name} as a stand-in, the team turning to the free-agent market to fill a vacant seat.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.003",
+      "t": "A short-notice call has put {driver.name} in a {team.short} car. The stand-in deal runs to the end of the season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.004",
+      "t": "{driver.name}, {driver.age}, makes a stand-in debut for {team.name} after the team needed cover for a sidelined regular.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "driver.age",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.005",
+      "t": "With its regular driver unavailable and no reserve to call on, {team.name} has brought in {driver.name} as a stand-in.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.l.006",
+      "t": "{driver.name} steps into the {team.name} line-up on a stand-in basis, adding a fresh face to the {league.name} field.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "league"
+      ]
+    },
+    {
+      "id": "standin_debut.l.007",
+      "t": "{driver.name} has a seat again. The free agent joins {team.name} as a stand-in and gets an immediate chance to impress in the {league.short}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "league"
+      ]
+    },
+    {
+      "id": "standin_debut.l.008",
+      "t": "Nobody waits for opportunity like a free agent, and {driver.name} is ready to grab this one with both hands at {team.name}.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.009",
+      "t": "{driver.name} joins {team.name} as cover, but a strong showing could make the short-term arrangement hard to end.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.010",
+      "t": "Stopgap or statement? {driver.name}'s stand-in deal with {team.name} runs to the season end, and the paddock will be watching closely.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.011",
+      "t": "Some drivers spend months negotiating a seat. {driver.name} got one with a single phone call from {team.name}.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.012",
+      "t": "{driver.name} joins the {team.name} crew as a stand-in, ensuring the car can start the next endurance round with a full driver line-up.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "endurance"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "standin_debut.l.013",
+      "t": "{driver.name} takes over the {team.name} car as a stand-in for the next rally, a short-notice drive with little time to learn the crew.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "rally"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "standin_debut.d.001",
+      "t": "The contract runs until the end of the season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "standin_debut.d.002",
+      "t": "{driver.last} arrives with no time for a proper test.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.d.003",
+      "t": "The team said {driver.last} was the best available option.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.d.004",
+      "t": "{driver.He} will have little time to learn the car before the round begins.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.d.005",
+      "t": "Free agents rarely get chances like this, and {driver.last} knows it.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "standin_debut.d.006",
+      "t": "The arrangement will be reviewed at the end of the season.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    },
+    {
+      "id": "standin_debut.d.007",
+      "t": "Expectations are modest, but a clean, steady run would count as a success.",
+      "tones": [
+        "neutral",
+        "hype",
+        "speculative",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ]
+    }
+  ],
+  "quotes": []
+}

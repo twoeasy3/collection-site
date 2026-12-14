@@ -1,0 +1,261 @@
+{
+  "event": "season_recap",
+  "family": "arc",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "season_recap.h.001",
+      "t": "{league.short} {year} season review",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.h.002",
+      "t": "Season recap: how {driver.last} won the {league.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.h.003",
+      "t": "The {year} {league.name} in review",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.h.004",
+      "t": "Looking back on the {year} {league.short} season",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.h.005",
+      "t": "{driver.last}, {team.name} and the season that was",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.h.006",
+      "t": "{driver.last}'s year: the {league.short} season in review",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.h.007",
+      "t": "What a season! The {year} {league.short} story",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.h.008",
+      "t": "The season {driver.last} made {driver.his} own",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.h.009",
+      "t": "{year} belonged to {driver.last}: the {league.short} recap",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.h.010",
+      "t": "The {league.short} season ends, with lessons for many",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.h.011",
+      "t": "A season closes: reflections on the {year} {league.short}",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.h.012",
+      "t": "{rival.last}'s near miss headlines a bittersweet {league.short} season",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.h.013",
+      "t": "For all but one, the {year} {league.short} season ends in what-ifs",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.h.014",
+      "t": "The {year} {league.short} season: a review, with the benefit of hindsight",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_recap.h.015",
+      "t": "{league.short} {year}: one champion, plenty of excuses",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_recap.h.016",
+      "t": "{driver.last} won the {league.short}; everyone else learned things",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_recap.h.017",
+      "t": "The {league.short} season is over. Arguments about it will continue until the next one",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "season_recap.l.001",
+      "t": "The {year} {league.name} season is complete, with {driver.name} crowned champion ahead of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.l.002",
+      "t": "{driver.name} of {team.name} won the {year} {league.name} title on {driver.points} points, {points.ahead} clear of {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.l.003",
+      "t": "A full season of {discipline.lower} competition in the {league.name} has ended with {driver.name} as champion.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.l.004",
+      "t": "Looking back on the {year} {league.short} season, the story was {driver.name}, who took the title for {team.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.l.005",
+      "t": "The {league.name} has closed the book on {year}. Champion: {driver.name}. Runner-up: {rival.name}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "season_recap.l.006",
+      "t": "{driver.name} was the class of the {year} {league.name}, and the title is the reward for a superb season.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.l.007",
+      "t": "From the opening round to the last, {driver.name} set the standard in the {league.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.l.008",
+      "t": "Title secured, reputation made: {driver.name}'s {year} {league.short} season will be remembered for a long time.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "season_recap.l.009",
+      "t": "For {driver.name}, the {year} season ends in triumph. For {rival.name}, it ends {points.ahead} short, a gap that will linger through the off-season.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.l.010",
+      "t": "The {league.name} season is over, and for most of the field it ends with the familiar feeling of what might have been.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.l.011",
+      "t": "Not every story in the {year} {league.short} season had a happy ending, but every team leaves it with something to build on.",
+      "tones": [
+        "somber"
+      ]
+    },
+    {
+      "id": "season_recap.l.012",
+      "t": "The {year} {league.name} season has ended, and {driver.name} won it, which saves everyone a lot of arguing.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_recap.l.013",
+      "t": "After a full season, the {league.short} has a champion in {driver.name} and a long list of drivers already explaining next year's plan.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "season_recap.l.014",
+      "t": "{rival.name} finished {points.ahead} short of {driver.name}, a margin that will be replayed in {rival.last}'s head for a while.",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "season_recap.d.001",
+      "t": "{driver.last} ended the season on {driver.points} points."
+    },
+    {
+      "id": "season_recap.d.002",
+      "t": "{rival.last} finished as runner-up on {rival.points} points."
+    },
+    {
+      "id": "season_recap.d.003",
+      "t": "{team.name} and team principal {team.principal} enjoyed a season to remember."
+    },
+    {
+      "id": "season_recap.d.004",
+      "t": "The transfer window will now reshape many line-ups before next season."
+    },
+    {
+      "id": "season_recap.d.005",
+      "t": "Consistency underpinned {driver.last}'s title from start to finish."
+    },
+    {
+      "id": "season_recap.d.006",
+      "t": "Promotion and relegation will bring new faces to the {league.short} next season."
+    },
+    {
+      "id": "season_recap.d.007",
+      "t": "{driver.last} will begin next season as the champion to beat."
+    },
+    {
+      "id": "season_recap.d.008",
+      "t": "Plenty of teams will look back on missed chances over the off-season."
+    }
+  ],
+  "quotes": []
+}

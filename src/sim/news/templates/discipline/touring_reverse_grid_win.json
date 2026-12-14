@@ -11,11 +11,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid",
-        "venue"
       ]
     },
     {
@@ -26,11 +21,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "grid",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -41,10 +31,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -55,11 +41,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -70,10 +51,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -84,10 +61,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -98,10 +71,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -112,11 +81,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -127,10 +91,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -141,10 +101,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -155,10 +111,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -169,10 +121,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -183,9 +131,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -196,10 +141,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -210,10 +151,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -224,9 +161,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -237,9 +171,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -250,10 +181,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "grid",
-        "driver"
       ]
     },
     {
@@ -264,9 +191,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -277,10 +201,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -291,10 +211,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -305,10 +221,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -319,10 +231,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -333,9 +241,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -346,9 +251,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -359,10 +261,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "grid",
-        "driver"
       ]
     },
     {
@@ -373,10 +271,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid"
       ]
     },
     {
@@ -387,11 +281,54 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
+    },
+    {
+      "id": "touring_reverse_grid_win.h.029",
+      "t": "{driver.last} masters the spray to win wet Race 2 from {grid.ord}",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.h.030",
+      "t": "Rain, a reverse grid and {driver.last} on top at {venue.short}",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.h.031",
+      "t": "{driver.last} finds the dry line nobody else could see",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
     }
   ],
   "ledes": [
@@ -403,14 +340,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid",
-        "team",
-        "round",
-        "league"
       ]
     },
     {
@@ -421,12 +350,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "grid",
-        "driver",
-        "round",
-        "venue"
       ]
     },
     {
@@ -438,12 +361,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid",
-        "team"
       ]
     },
     {
@@ -454,14 +371,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league",
-        "venue",
-        "driver",
-        "grid",
-        "gap",
-        "rival"
       ]
     },
     {
@@ -472,13 +381,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "round",
-        "league",
-        "driver",
-        "grid",
-        "venue"
       ]
     },
     {
@@ -489,12 +391,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team",
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -506,12 +402,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -523,11 +413,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -538,12 +423,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid",
-        "team"
       ]
     },
     {
@@ -554,11 +433,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid",
-        "venue"
       ]
     },
     {
@@ -570,11 +444,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid",
-        "venue"
       ]
     },
     {
@@ -585,13 +454,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "round",
-        "grid",
-        "team",
-        "venue"
       ]
     },
     {
@@ -602,11 +464,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -617,13 +474,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue",
-        "gap",
-        "grid"
       ]
     },
     {
@@ -634,11 +484,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -649,11 +494,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -664,11 +504,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -679,11 +514,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid"
       ]
     },
     {
@@ -694,11 +524,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -709,10 +534,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -723,12 +544,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "grid",
-        "team"
       ]
     },
     {
@@ -739,11 +554,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -754,13 +564,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "grid",
-        "driver",
-        "venue",
-        "league",
-        "team"
       ]
     },
     {
@@ -771,11 +574,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "grid"
       ]
     },
     {
@@ -786,12 +584,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid",
-        "venue",
-        "league"
       ]
     },
     {
@@ -802,12 +594,40 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "grid",
-        "venue"
       ]
+    },
+    {
+      "id": "touring_reverse_grid_win.l.027",
+      "t": "Standing water, a crowded inverted grid and almost no visibility in the spray: {driver.name} came through all of it from {grid.ord} to win Race 2 at {venue.name}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.l.028",
+      "t": "A wet Race 2 at {venue.name} caught out several of the front-row starters, and {driver.name} picked through the wreckage from {grid.ord} to win.",
+      "tones": [
+        "neutral",
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
     }
   ],
   "details": [
@@ -825,10 +645,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "league"
       ]
     },
     {
@@ -845,10 +661,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "rival",
-        "gap"
       ]
     },
     {
@@ -865,9 +677,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -900,9 +709,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -918,10 +724,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -938,9 +740,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -955,9 +754,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -995,11 +791,7 @@
         "isLeader": [
           false
         ]
-      },
-      "needs": [
-        "driver",
-        "points.behind"
-      ]
+      }
     },
     {
       "id": "touring_reverse_grid_win.d.011",
@@ -1012,10 +804,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -1032,9 +820,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -1048,13 +833,60 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
       "id": "touring_reverse_grid_win.d.014",
+      "t": "Pole in qualifying earns a bonus point, but the Race 2 grid is set by the Race 1 result, not by lap time.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.015",
+      "t": "Stewards reviewed several contact incidents after the race, and time penalties could still reshuffle the minor places.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "critical",
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_reverse_grid_win.d.016",
+      "t": "Rain made tyre choice a gamble before the start, and {driver.last} and {team.short} called it right.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_reverse_grid_win.d.017",
       "t": "Contact in the opening laps put several front-row starters on the back foot, and the race never settled back into its original order.",
       "tones": [
         "neutral",

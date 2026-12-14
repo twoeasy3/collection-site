@@ -1,0 +1,277 @@
+{
+  "event": "wc_round",
+  "family": "cross",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "wc_round.h.001",
+      "t": "{driver.name} wins the World Cup {cross.round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.h.002",
+      "t": "World Cup: {driver.last} takes the {cross.round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.h.003",
+      "t": "{driver.last} scores maximum points for {driver.nat} in the {cross.round}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.h.004",
+      "t": "Apex World Cup: {cross.round} goes to {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.h.005",
+      "t": "{driver.last} on top in {cross.discipline.lower} trial",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.h.006",
+      "t": "{driver.last} delivers for {driver.nat} with {cross.round} win",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_round.h.007",
+      "t": "Flag-waving day for {driver.nat}: {driver.last} wins the {cross.round}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_round.h.008",
+      "t": "{driver.last} storms the {cross.round}",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "wc_round.h.009",
+      "t": "Big points for {driver.nat} as {driver.last} wins",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_round.h.010",
+      "t": "{driver.last} snatches the {cross.round} by {gap}",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "wc_round.h.011",
+      "t": "World Cup twist: {driver.last} wins the {cross.round}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_round.h.012",
+      "t": "{cross.round} thriller goes to {driver.last}",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "wc_round.h.013",
+      "t": "Nations race shaken up by {driver.last} win",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_round.h.014",
+      "t": "{driver.last} handles the {cross.discipline.lower} car rather well, thank you",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_round.h.015",
+      "t": "{driver.last} does {driver.nat} proud in the {cross.round}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_round.h.016",
+      "t": "Whose discipline is it anyway? {driver.last} wins the {cross.round}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_round.h.017",
+      "t": "{driver.last} adds {cross.discipline.lower} to the CV with World Cup win",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "wc_round.l.001",
+      "t": "{driver.name} won the {cross.round} at the Apex World Cup, scoring {points} points for {driver.nat}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.002",
+      "t": "The {cross.round} went to {driver.name}, who finished {gap} clear to collect maximum points for {driver.nat}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.003",
+      "t": "{driver.name} ({driver.team}) took victory in the {cross.round}, a welcome haul for the {driver.natAdj} squad.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_round.l.004",
+      "t": "Victory in the {cross.round} went to {driver.name}, adding {points} points to {driver.his} golden-driver tally.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.005",
+      "t": "{driver.name} was the class of the field in the {cross.round}, winning by {gap} and giving {driver.nat} a big lift.",
+      "tones": [
+        "hype"
+      ],
+      "when": {
+        "margin": [
+          "dominant",
+          "clear"
+        ]
+      }
+    },
+    {
+      "id": "wc_round.l.006",
+      "t": "A superb drive from {driver.name} won the {cross.round} and sent {driver.nat} up the nations standings.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.007",
+      "t": "The {cross.round} came down to {gap}, and {driver.name} was on the right side of it.",
+      "tones": [
+        "dramatic"
+      ],
+      "when": {
+        "margin": [
+          "close",
+          "photo"
+        ]
+      }
+    },
+    {
+      "id": "wc_round.l.008",
+      "t": "{driver.name} won a tense {cross.round}, holding off {rival.name} to score {points} points.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.009",
+      "t": "Some drivers struggle away from their own discipline. {driver.name} won the {cross.discipline.lower} trial instead.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_round.l.010",
+      "t": "Asked to race a {cross.discipline.lower} car for the flag, {driver.name} obliged by winning the {cross.round}.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_round.l.011",
+      "t": "The Apex World Cup nations race moved on with the {cross.round}, won by {driver.name} of {driver.nat}.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_round.l.012",
+      "t": "{driver.name} beat {rival.name} to win the {cross.round}, adding to the {driver.natAdj} points total.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "wc_round.d.001",
+      "t": "{rival.last} finished second, {gap} behind."
+    },
+    {
+      "id": "wc_round.d.002",
+      "t": "Points went to the top ten, with every score counting towards the nations standings."
+    },
+    {
+      "id": "wc_round.d.003",
+      "t": "The golden-driver standings tightened behind the winner."
+    },
+    {
+      "id": "wc_round.d.004",
+      "t": "Several drivers struggled with the adaptation penalty in an unfamiliar discipline."
+    },
+    {
+      "id": "wc_round.d.005",
+      "t": "There is still everything to race for before the Grand Final."
+    },
+    {
+      "id": "wc_round.d.006",
+      "t": "{driver.last} took {points} points from the round."
+    }
+  ],
+  "quotes": []
+}

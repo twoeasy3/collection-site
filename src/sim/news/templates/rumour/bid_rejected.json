@@ -1,0 +1,437 @@
+{
+  "event": "bid_rejected",
+  "family": "rumour",
+  "frequency": "H",
+  "headlines": [
+    {
+      "id": "bid_rejected.h.001",
+      "t": "{driver.last} said to have turned down {to_team.short}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.002",
+      "t": "Sources: {to_team.name} offer rebuffed by {driver.last}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.003",
+      "t": "Not this time? {driver.last} reportedly says no to {to_team.short}",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.004",
+      "t": "{to_team.short} bid for {driver.last} understood to have failed",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.005",
+      "t": "Back to the drawing board for {to_team.short} on {driver.last}?",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.006",
+      "t": "{to_team.name} asked, {driver.last} declined. Politely, we assume",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.007",
+      "t": "Thanks, but no thanks: {driver.last} leaves {to_team.short} on read",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.008",
+      "t": "{driver.last} returns the {to_team.short} offer, unsigned",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.009",
+      "t": "The {to_team.short} pitch did not land with {driver.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.010",
+      "t": "{to_team.short} propose, {driver.last} declines",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.011",
+      "t": "{driver.name} rejects {to_team.name} offer",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.012",
+      "t": "{to_team.name} bid for {driver.last} rejected",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.013",
+      "t": "{driver.last} turns down move to {to_team.short}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.014",
+      "t": "Market: no deal between {to_team.short} and {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.015",
+      "t": "{driver.name} stays put after saying no to {to_team.name}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.016",
+      "t": "Snub! {driver.last} rejects {to_team.name}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.017",
+      "t": "{driver.last} slams the door on {to_team.short}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.018",
+      "t": "Blow for {to_team.name} as {driver.last} says no",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.019",
+      "t": "{to_team.short} plans in tatters after {driver.last} rejection",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.020",
+      "t": "{to_team.short} miss again: {driver.last} declines their offer",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.021",
+      "t": "Embarrassment for {to_team.name} as {driver.last} rejects bid",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.022",
+      "t": "Another rejection raises questions over {to_team.short} recruitment",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.023",
+      "t": "{to_team.name} left empty-handed in {driver.last} pursuit",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.024",
+      "t": "Loyalty wins: {driver.last} rejects {to_team.short} to stay with {from_team.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.025",
+      "t": "{from_team.short} fans rejoice as {driver.last} turns down {to_team.short}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.026",
+      "t": "Not for sale: {driver.last} snubs {to_team.name}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_rejected.h.027",
+      "t": "{driver.last} backs {from_team.short} and waves away {to_team.short} bid",
+      "tones": [
+        "hype"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "bid_rejected.l.001",
+      "t": "{driver.name} has turned down an offer from {to_team.name}, according to sources familiar with the talks.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.002",
+      "t": "{to_team.name} have seen their bid for {driver.name} rejected.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.003",
+      "t": "{driver.name} has declined a move to {to_team.name}, choosing to remain with {from_team.name} for now.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.004",
+      "t": "The offer from {to_team.name} was not enough to persuade {driver.name}, who has rejected it.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.005",
+      "t": "{to_team.name} came calling for {driver.name}, but the answer, for now, is no.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.006",
+      "t": "Word from the paddock is that {driver.name} has rebuffed {to_team.name}, though the door may not be fully closed.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.007",
+      "t": "It is understood that {to_team.name} have been told {driver.name} will not be joining them, at least on the current terms.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.008",
+      "t": "If the reports are accurate, {to_team.name} will need a better offer, or a different target, after {driver.name} said no.",
+      "tones": [
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.009",
+      "t": "Sources suggest the {to_team.name} bid for {driver.name} fell short, and that a fresh approach may follow.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.010",
+      "t": "{to_team.name} made an offer, {driver.name} read it, and {to_team.name} are now looking at other names.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.011",
+      "t": "The {to_team.name} offer for {driver.name} has gone the way of most first offers: politely returned.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.012",
+      "t": "In what may be the shortest negotiation of the window, {driver.name} has reportedly told {to_team.name} no.",
+      "tones": [
+        "wry",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.013",
+      "t": "{to_team.name} have suffered a setback in their rebuild after {driver.name} turned down their offer.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.014",
+      "t": "A bid {to_team.name} hoped would land {driver.name} has been rejected, leaving their plans in doubt.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.015",
+      "t": "The answer {to_team.name} did not want has arrived: {driver.name} will not be joining them.",
+      "tones": [
+        "dramatic",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.016",
+      "t": "{to_team.name} have been rebuffed by {driver.name}, the latest in a run of failed approaches that raises questions about their pitch.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.017",
+      "t": "Turning down {to_team.name} may say more about the team than the driver: {driver.name} has rejected their offer.",
+      "tones": [
+        "critical",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.018",
+      "t": "Another target, another rejection. {driver.name} has said no to {to_team.name}, whose market strategy is starting to look shaky.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.019",
+      "t": "{from_team.name} can breathe again: {driver.name} has rejected an approach from {to_team.name}.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.020",
+      "t": "{driver.name} has shown where {driver.his} heart lies, turning down {to_team.name} to stay with {from_team.name}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.021",
+      "t": "{driver.name} has knocked back an offer from {to_team.name}, leaving the team to rethink.",
+      "tones": [
+        "neutral",
+        "speculative",
+        "wry"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.022",
+      "t": "Talks between {to_team.name} and {driver.name} have ended without agreement after the driver rejected the bid.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.023",
+      "t": "{driver.name} will not be moving to {to_team.name} on the terms offered, after rejecting the team's bid.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.024",
+      "t": "The {to_team.name} bid for {driver.name} has been turned down, with the driver opting to stay where {driver.he} is.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "bid_rejected.l.025",
+      "t": "Not every offer is accepted, and {to_team.name} have just been reminded of that by {driver.name}.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "bid_rejected.d.001",
+      "t": "{to_team.short} could return with an improved offer."
+    },
+    {
+      "id": "bid_rejected.d.002",
+      "t": "The rejection may open a saga, with teams allowed to come back with better terms."
+    },
+    {
+      "id": "bid_rejected.d.003",
+      "t": "The offer is understood to have been a {years}-year deal worth {salary}."
+    },
+    {
+      "id": "bid_rejected.d.004",
+      "t": "{from_team.short} will be relieved, at least for now."
+    },
+    {
+      "id": "bid_rejected.d.005",
+      "t": "{to_team.short} still have a seat to fill and several names on their list."
+    },
+    {
+      "id": "bid_rejected.d.006",
+      "t": "{driver.last}, {driver.age}, is under contract with {from_team.short}."
+    },
+    {
+      "id": "bid_rejected.d.007",
+      "t": "A fee of {fee} had been offered, according to reports."
+    },
+    {
+      "id": "bid_rejected.d.008",
+      "t": "Neither side has commented publicly."
+    },
+    {
+      "id": "bid_rejected.d.009",
+      "t": "Rejected bids are common in the early rounds of the market, and few are final."
+    },
+    {
+      "id": "bid_rejected.d.010",
+      "t": "{driver.last} has not explained the decision, but sources point to the terms rather than the team."
+    },
+    {
+      "id": "bid_rejected.d.011",
+      "t": "It leaves {to_team.short} with a decision of their own: raise the offer or move on."
+    },
+    {
+      "id": "bid_rejected.d.012",
+      "t": "The window remains open, so this story may not be over."
+    }
+  ],
+  "quotes": []
+}

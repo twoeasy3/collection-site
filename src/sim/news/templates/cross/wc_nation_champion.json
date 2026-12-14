@@ -1,0 +1,213 @@
+{
+  "event": "wc_nation_champion",
+  "family": "cross",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "wc_nation_champion.h.001",
+      "t": "World champions! {nation} win the Apex World Cup",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.002",
+      "t": "{nation} on top of the world",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.003",
+      "t": "Gold for {nation} at the Apex World Cup",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.004",
+      "t": "Party time for the {nation.adj} squad: World Cup won",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.005",
+      "t": "{nation} claim the Apex World Cup nations title",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.006",
+      "t": "Apex World Cup: {nation} top the nations standings",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.007",
+      "t": "Nations title goes to {nation}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.008",
+      "t": "{nation} crowned Apex World Cup champions on {points} points",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.009",
+      "t": "{nation} hold on to win the World Cup by {gap}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.010",
+      "t": "Grand Final decides it: {nation} are world champions",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.011",
+      "t": "Down to the wire, and {nation} come out on top",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.012",
+      "t": "Nations race settled at the last, in favour of {nation}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.013",
+      "t": "{nation} win the World Cup; national holiday not yet confirmed",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.014",
+      "t": "The trophy is going to {nation}, and so, presumably, is the party",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.015",
+      "t": "Strength in numbers pays off for {nation}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.h.016",
+      "t": "Team effort, one flag: {nation} take the World Cup",
+      "tones": [
+        "wry"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "wc_nation_champion.l.001",
+      "t": "{nation} are the Apex World Cup champions, topping the nations standings with {points} points.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.002",
+      "t": "A squad effort across five disciplines and a Grand Final has brought the Apex World Cup to {nation}.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.003",
+      "t": "{nation} finished the Apex World Cup {gap} clear at the top of the nations standings.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.004",
+      "t": "The nations title at the {cross.edition} Apex World Cup belongs to {nation}, who finished on {points} points.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.005",
+      "t": "The Grand Final decided it, and {nation} emerged as Apex World Cup champions by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.006",
+      "t": "After six days of trials and a tense Grand Final, {nation} stand on top of the Apex World Cup nations standings.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.007",
+      "t": "The Apex World Cup tests drivers in five disciplines, and the {nation.adj} squad passed enough of them to take the nations title.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.008",
+      "t": "{nation} have won the Apex World Cup, proving that a good squad beats a good excuse.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "wc_nation_champion.l.009",
+      "t": "The {nation.adj} squad have won the Apex World Cup nations title{?driver.name:, with {driver.name} leading the scoring}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "wc_nation_champion.d.001",
+      "t": "The winning margin in the nations standings was {gap}."
+    },
+    {
+      "id": "wc_nation_champion.d.002",
+      "t": "{driver.name} was among the leading {nation.adj} scorers."
+    },
+    {
+      "id": "wc_nation_champion.d.003",
+      "t": "Every top-ten finish across the trials and the Grand Final counted towards the total."
+    },
+    {
+      "id": "wc_nation_champion.d.004",
+      "t": "Squad depth mattered: the {nation.adj} drivers scored in more than one discipline."
+    },
+    {
+      "id": "wc_nation_champion.d.005",
+      "t": "The final tally for the champions was {points} points."
+    }
+  ],
+  "quotes": []
+}

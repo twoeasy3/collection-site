@@ -1,0 +1,230 @@
+{
+  "event": "cl_qualifiers",
+  "family": "cross",
+  "frequency": "L",
+  "headlines": [
+    {
+      "id": "cl_qualifiers.h.001",
+      "t": "Apex Champions League field confirmed",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.002",
+      "t": "The eight are set for the Apex Champions League",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.003",
+      "t": "Champions League {year}: qualifiers named",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.004",
+      "t": "{driver.name} heads the Apex Champions League seeding",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.005",
+      "t": "Five champions, three runners-up: the Champions League line-up is in",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.006",
+      "t": "Champions collide: the Apex Champions League eight are ready",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.007",
+      "t": "The best of every discipline, one bracket: Champions League field revealed",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.008",
+      "t": "Top seed {driver.last} leads a stellar Champions League field",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.009",
+      "t": "Let the cross-discipline showdown begin: Champions League qualifiers confirmed",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.010",
+      "t": "Eight drivers, five disciplines, zero comfort zones: the Champions League is back",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.011",
+      "t": "Champions League draw promises plenty of drivers in unfamiliar cars",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.012",
+      "t": "Rally champions in drift cars, drift kings in prototypes: Champions League eight confirmed",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.013",
+      "t": "Pack your other helmet: the Champions League qualifiers are in",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.014",
+      "t": "Who can win outside their own discipline? Champions League field set",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.015",
+      "t": "Is {driver.last} the one to beat? Champions League seeds confirmed",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.016",
+      "t": "Champions League bracket leaves room for surprises",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.h.017",
+      "t": "Can a runner-up crash the champions' party? The ACL eight are in",
+      "tones": [
+        "speculative"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "cl_qualifiers.l.001",
+      "t": "The eight-driver field for the Apex Champions League is confirmed: the five tier-one drivers' champions, joined by the three highest-rated runners-up.",
+      "tones": [
+        "neutral",
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.002",
+      "t": "Qualification for the Apex Champions League is complete, with {driver.name} seeded first on rating ahead of the knockout rounds.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.003",
+      "t": "Seedings for the {year} Apex Champions League follow driver rating, setting up quarter-final ties of first against eighth, fourth against fifth, third against sixth and second against seventh.",
+      "tones": [
+        "neutral",
+        "speculative"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.004",
+      "t": "The champions of five disciplines are heading for the same bracket. The Apex Champions League field is set, and nobody gets to stay in their comfort zone.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.005",
+      "t": "Every tier-one champion has a ticket, and three runners-up have earned the right to join them: the Apex Champions League is ready to go.",
+      "tones": [
+        "hype",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.006",
+      "t": "The Apex Champions League returns with its favourite trick: taking the best drivers in the universe and putting most of them in the wrong kind of car.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.007",
+      "t": "Eight drivers have qualified for the Apex Champions League, where each tie is raced in a different discipline and a title back home counts for less than you might think.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.008",
+      "t": "With the Apex Champions League field now confirmed, the debate turns to who can adapt fastest when the ties move out of their home discipline.",
+      "tones": [
+        "speculative",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.009",
+      "t": "The paper favourite for the Apex Champions League is top seed {driver.name}, but the rotating disciplines have a habit of ripping up the form book.",
+      "tones": [
+        "speculative"
+      ]
+    },
+    {
+      "id": "cl_qualifiers.l.010",
+      "t": "The Apex Champions League qualifiers for {season.label} have been confirmed, with {driver.name} of {driver.team} the top seed.",
+      "tones": [
+        "neutral"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "cl_qualifiers.d.001",
+      "t": "Quarter-finals are raced in Grand Prix, Endurance, Rally and Touring Car trim, in bracket order."
+    },
+    {
+      "id": "cl_qualifiers.d.002",
+      "t": "One semi-final is a drift battle; the discipline for the other, and for the final, will be drawn."
+    },
+    {
+      "id": "cl_qualifiers.d.003",
+      "t": "Ratings decide the seeding, so a runner-up can start above a champion."
+    },
+    {
+      "id": "cl_qualifiers.d.004",
+      "t": "Drivers racing outside their primary discipline carry an adaptation handicap, which makes the draw matter."
+    },
+    {
+      "id": "cl_qualifiers.d.005",
+      "t": "{driver.last} carries {driver.natAdj} hopes into the bracket."
+    },
+    {
+      "id": "cl_qualifiers.d.006",
+      "t": "The quarter-finals open the event, followed by the semi-finals and the final over three days."
+    }
+  ],
+  "quotes": []
+}

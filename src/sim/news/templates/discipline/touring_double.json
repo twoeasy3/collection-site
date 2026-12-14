@@ -11,10 +11,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -25,10 +21,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -39,11 +31,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "round",
-        "league"
       ]
     },
     {
@@ -54,11 +41,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -69,10 +51,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -83,10 +61,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -97,10 +71,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -111,10 +81,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -125,9 +91,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -138,10 +101,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -152,10 +111,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -166,10 +121,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -180,10 +131,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -194,10 +141,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -208,9 +151,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -221,9 +161,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -234,11 +171,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "league"
       ]
     },
     {
@@ -249,10 +181,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -263,9 +191,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -276,10 +201,118 @@
       ],
       "disc": [
         "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.021",
+      "t": "{driver.last} sweeps a soaking weekend at {venue.short}",
+      "tones": [
+        "neutral",
+        "hype"
       ],
-      "needs": [
-        "venue",
-        "driver"
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.h.022",
+      "t": "Two wet races, two wins: {driver.last} is the {venue.short} rain master",
+      "tones": [
+        "dramatic",
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.h.023",
+      "t": "Rivals [[found wanting|outclassed]] twice as {driver.last} sweeps {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.024",
+      "t": "Nobody else shows up: {driver.last} wins both races at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.025",
+      "t": "Two chances, two misses for the {league.short} field against {driver.last}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.026",
+      "t": "Reverse grid does nothing to slow {driver.last} as rivals fade",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.027",
+      "t": "{driver.last} takes both wins and keeps the celebrations quiet",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.028",
+      "t": "A double for {driver.last}, delivered without a hint of fuss",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.029",
+      "t": "{driver.last} completes the double and thanks the {team.short} crew first",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_double.h.030",
+      "t": "Two wins at {venue.short}, and a measured response from {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
       ]
     }
   ],
@@ -292,26 +325,16 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "round",
-        "venue",
-        "team"
       ]
     },
     {
       "id": "touring_double.l.002",
-      "t": "{driver.name} completed a weekend double at {venue.name}, winning Race 1 from the front and then coming back through the inverted grid to take Race 2.",
+      "t": "{driver.name} completed a weekend double at {venue.name}, winning Race 1 and then coming back through the inverted grid to take Race 2.",
       "tones": [
         "neutral"
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -322,12 +345,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "round",
-        "league",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -339,10 +356,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -353,10 +366,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -367,11 +376,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "venue"
       ]
     },
     {
@@ -382,10 +386,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -396,10 +396,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     },
     {
@@ -410,10 +406,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -424,11 +416,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -439,11 +426,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "league"
       ]
     },
     {
@@ -454,11 +436,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -469,25 +446,32 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league",
-        "venue",
-        "driver"
       ]
     },
     {
       "id": "touring_double.l.014",
+      "t": "{driver.name} was the master of the conditions at a wet {venue.name}, winning both races while others aquaplaned into the gravel.",
+      "tones": [
+        "neutral",
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_double.l.015",
       "t": "{driver.name} took both wins at {venue.name} with a minimum of fuss and an almost serious expression, saying only that the team had earned it.",
       "tones": [
         "somber"
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     }
   ],
@@ -506,9 +490,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -525,9 +506,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -544,9 +522,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -563,10 +538,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "rival",
-        "gap"
       ]
     },
     {
@@ -583,9 +554,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -600,9 +568,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -624,11 +589,7 @@
         "isLeader": [
           false
         ]
-      },
-      "needs": [
-        "driver",
-        "points.behind"
-      ]
+      }
     },
     {
       "id": "touring_double.d.008",
@@ -644,9 +605,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league"
       ]
     }
   ],

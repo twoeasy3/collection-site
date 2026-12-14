@@ -11,11 +11,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "kg"
       ]
     },
     {
@@ -26,11 +21,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg",
-        "venue"
       ]
     },
     {
@@ -41,11 +31,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "kg",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -56,10 +41,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -70,10 +51,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -84,10 +61,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -98,9 +71,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -111,11 +81,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg",
-        "venue"
       ]
     },
     {
@@ -126,10 +91,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -140,9 +101,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -153,10 +111,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -167,10 +121,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -181,10 +131,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "league"
       ]
     },
     {
@@ -195,10 +141,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -209,10 +151,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -223,10 +161,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -237,10 +171,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg"
       ]
     },
     {
@@ -251,10 +181,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "kg",
-        "driver"
       ]
     },
     {
@@ -265,9 +191,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -278,9 +201,102 @@
       ],
       "disc": [
         "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.021",
+      "t": "Rain, ballast, no problem: {driver.last} wins wet race at {venue.short}",
+      "tones": [
+        "neutral",
+        "hype"
       ],
-      "needs": [
-        "driver"
+      "disc": [
+        "touring"
+      ],
+      "when": {
+        "weather": [
+          "wet"
+        ]
+      }
+    },
+    {
+      "id": "touring_ballast_leader_win.h.022",
+      "t": "{driver.last} holds on under {kg} kg as {rival.last} [[closes in|piles on the pressure]]",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.023",
+      "t": "Heavy car, heavy pressure: {driver.last} survives to win at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.024",
+      "t": "{driver.last} wins by {gap} with {kg} kg aboard and {rival.last} in the mirrors",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.025",
+      "t": "Leader {driver.last} defends with everything to win at {venue.short}",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.026",
+      "t": "A hard-earned, unglamorous win for ballasted leader {driver.last}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.027",
+      "t": "{driver.last} wins at {venue.short} and calls it a long, heavy afternoon",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.028",
+      "t": "Little ceremony as leader {driver.last} wins under {kg} kg",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.029",
+      "t": "{driver.last} grinds out a win under ballast at {venue.short}",
+      "tones": [
+        "somber"
+      ],
+      "disc": [
+        "touring"
       ]
     }
   ],
@@ -293,12 +309,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg",
-        "venue",
-        "league"
       ]
     },
     {
@@ -309,14 +319,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "round",
-        "league",
-        "venue",
-        "kg"
       ]
     },
     {
@@ -328,11 +330,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "kg"
       ]
     },
     {
@@ -343,12 +340,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "kg",
-        "team"
       ]
     },
     {
@@ -359,12 +350,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "kg",
-        "venue",
-        "team"
       ]
     },
     {
@@ -375,11 +360,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "kg"
       ]
     },
     {
@@ -391,14 +371,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "league",
-        "kg",
-        "venue",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -409,11 +381,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "kg"
       ]
     },
     {
@@ -424,11 +391,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "kg"
       ]
     },
     {
@@ -439,11 +401,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "kg"
       ]
     },
     {
@@ -454,11 +411,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "kg"
       ]
     },
     {
@@ -469,12 +421,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "kg",
-        "league"
       ]
     },
     {
@@ -485,11 +431,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "kg",
-        "driver",
-        "venue"
       ]
     },
     {
@@ -500,13 +441,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "rival",
-        "kg",
-        "driver",
-        "venue",
-        "gap"
       ]
     }
   ],
@@ -525,9 +459,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -544,9 +475,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -563,9 +491,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -582,10 +507,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "rival",
-        "gap"
       ]
     },
     {
@@ -602,10 +523,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team",
-        "driver"
       ]
     },
     {
@@ -622,9 +539,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -640,14 +554,11 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
       "id": "touring_ballast_leader_win.d.008",
-      "t": "It was round {round} of the {season.label} campaign.",
+      "t": "It was round {round} of {season.label}.",
       "tones": [
         "neutral",
         "hype",
@@ -659,10 +570,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "round",
-        "season.label"
       ]
     },
     {
@@ -677,10 +584,6 @@
       ],
       "disc": [
         "touring"
-      ],
-      "needs": [
-        "venue",
-        "driver"
       ]
     }
   ],

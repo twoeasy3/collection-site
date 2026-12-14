@@ -11,11 +11,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -26,10 +21,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -40,10 +31,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -54,11 +41,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -69,10 +51,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -83,10 +61,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -97,10 +71,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
@@ -111,10 +81,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -125,10 +91,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -139,9 +101,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -152,10 +111,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -166,11 +121,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -181,9 +131,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival"
       ]
     },
     {
@@ -194,9 +141,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -207,9 +151,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -220,10 +161,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -234,10 +171,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -248,9 +181,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -261,9 +191,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -274,10 +201,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -288,9 +211,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival"
       ]
     },
     {
@@ -301,10 +221,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -315,9 +231,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival"
       ]
     },
     {
@@ -328,10 +241,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "rival"
       ]
     },
     {
@@ -342,9 +251,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -355,9 +261,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -368,10 +271,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "rival"
       ]
     },
     {
@@ -382,9 +281,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     }
   ],
@@ -397,40 +293,26 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
       "id": "drift_omt.l.002",
-      "t": "The judges called for one more time after the first tandem between {driver.name} and {rival.name} finished level, and {driver.name} won the rerun.",
+      "t": "The judges called for one more time after the first tandem between {driver.name} and {rival.name} finished level, and {driver.last} won the rerun.",
       "tones": [
         "neutral"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
       "id": "drift_omt.l.003",
-      "t": "A one-more-time call at {venue.name} sent {driver.name} and {rival.name} back to the start line, with {driver.name} taking the decision at the second attempt.",
+      "t": "A one-more-time call at {venue.name} sent {driver.name} and {rival.name} back to the start line, with {driver.last} taking the decision at the second attempt.",
       "tones": [
         "neutral"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -441,13 +323,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "team",
-        "venue",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -458,12 +333,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "round",
-        "league",
-        "driver",
-        "rival"
       ]
     },
     {
@@ -474,11 +343,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue",
-        "rival"
       ]
     },
     {
@@ -490,11 +354,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -506,26 +365,16 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
       "id": "drift_omt.l.009",
-      "t": "{driver.name} and {rival.name} put on the show of the day at {venue.name}, trading inches of door-to-door smoke over four runs before {driver.name} got the nod.",
+      "t": "{driver.name} and {rival.name} put on the show of the day at {venue.name}, trading inches of door-to-door smoke over four runs before {driver.last} got the nod.",
       "tones": [
         "hype"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -536,10 +385,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -550,11 +395,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -566,26 +406,16 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
       "id": "drift_omt.l.013",
-      "t": "The first battle between {driver.name} and {rival.name} was too close to split. The rerun was closer still, and {driver.name} came through it by {gap}.",
+      "t": "The first battle between {driver.name} and {rival.name} was too close to split. The rerun was closer still, and {driver.last} came through it by {gap}.",
       "tones": [
         "dramatic"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "gap"
       ]
     },
     {
@@ -596,25 +426,16 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
       "id": "drift_omt.l.015",
-      "t": "{rival.name} pushed {driver.name} all the way through the original battle and the OMT, but it was {driver.name} who kept it together on the final chase.",
+      "t": "{rival.name} pushed {driver.name} all the way through the original battle and the OMT, but it was {driver.last} who kept it together on the final chase.",
       "tones": [
         "dramatic"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "driver"
       ]
     },
     {
@@ -625,25 +446,16 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
       "id": "drift_omt.l.017",
-      "t": "Neither {driver.name} nor {rival.name} did enough to win the first battle outright at {venue.name}, and the rerun was hardly a classic either, with {driver.name} squeezing through.",
+      "t": "Neither {driver.name} nor {rival.name} did enough to win the first battle outright at {venue.name}, and the rerun was hardly a classic either, with {driver.last} squeezing through.",
       "tones": [
         "critical"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -654,10 +466,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
@@ -668,39 +476,26 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "venue"
       ]
     },
     {
       "id": "drift_omt.l.020",
-      "t": "The judges enjoyed the first battle between {driver.name} and {rival.name} so much they asked to see it again. {driver.name} won the repeat performance.",
+      "t": "The judges enjoyed the first battle between {driver.name} and {rival.name} so much they asked to see it again. {driver.last} won the repeat performance.",
       "tones": [
         "wry"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival"
       ]
     },
     {
       "id": "drift_omt.l.021",
-      "t": "{driver.name} and {rival.name} used up a fair amount of rubber and patience at {venue.name}, needing one more time before {driver.name} finally went through.",
+      "t": "{driver.name} and {rival.name} used up a fair amount of rubber and patience at {venue.name}, needing one more time before {driver.last} finally went through.",
       "tones": [
         "wry"
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -711,12 +506,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver",
-        "gap"
       ]
     },
     {
@@ -727,11 +516,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue",
-        "driver"
       ]
     },
     {
@@ -742,11 +526,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -757,11 +536,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "rival",
-        "venue"
       ]
     },
     {
@@ -773,12 +547,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "league",
-        "venue",
-        "driver",
-        "rival"
       ]
     }
   ],
@@ -829,9 +597,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "gap"
       ]
     },
     {
@@ -848,10 +613,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver",
-        "league"
       ]
     },
     {
@@ -868,9 +629,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "league"
       ]
     },
     {
@@ -886,9 +644,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -905,9 +660,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "driver"
       ]
     },
     {
@@ -920,9 +672,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "team"
       ]
     },
     {
@@ -939,10 +688,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "rival",
-        "venue"
       ]
     },
     {
@@ -972,9 +717,6 @@
       ],
       "disc": [
         "drift"
-      ],
-      "needs": [
-        "venue"
       ]
     },
     {
@@ -1008,7 +750,23 @@
     },
     {
       "id": "drift_omt.d.014",
-      "t": "It was round {round} of the {season.label} season.",
+      "t": "It was round {round} of {season.label}.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "drift"
+      ]
+    },
+    {
+      "id": "drift_omt.d.015",
+      "t": "{driver.last} had qualified {driver.seed.ord} and {rival.last} {rival.seed.ord}, which would have settled a tied rerun.",
       "tones": [
         "neutral",
         "hype",
@@ -1021,10 +779,7 @@
       "disc": [
         "drift"
       ],
-      "needs": [
-        "round",
-        "season.label"
-      ]
+      "w": 0.5
     }
   ],
   "quotes": []

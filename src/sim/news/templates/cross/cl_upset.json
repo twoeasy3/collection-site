@@ -1,0 +1,290 @@
+{
+  "event": "cl_upset",
+  "family": "cross",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "cl_upset.h.001",
+      "t": "Upset! {driver.last} knocks out {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.002",
+      "t": "{cross.round.Cap} shock: {rival.last} falls to {driver.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.003",
+      "t": "Giant-killing: {driver.last} stuns {rival.last} in Champions League",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.004",
+      "t": "Favourite falls as {driver.last} beats {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.005",
+      "t": "{rival.last} out! {driver.last} pulls off Champions League shock",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.006",
+      "t": "Shock in the {cross.discipline.lower} tie: {driver.last} topples {rival.last}",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.007",
+      "t": "Seeds scattered as {driver.last} sends {rival.last} home",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.h.008",
+      "t": "{driver.last} upsets {rival.last} to advance in Champions League",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.h.009",
+      "t": "Underdog {driver.last} beats higher-seeded {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.h.010",
+      "t": "{rival.last} eliminated by lower seed {driver.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.h.011",
+      "t": "Champions League: {driver.last} beats the odds against {rival.last}",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.h.012",
+      "t": "Never doubt {driver.last}: underdog delivers against {rival.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_upset.h.013",
+      "t": "{driver.last} rewrites the script in Champions League",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_upset.h.014",
+      "t": "Dream run alive: {driver.last} takes down {rival.last}",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_upset.h.015",
+      "t": "The underdog bites: {driver.last} through, {rival.last} out",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_upset.h.016",
+      "t": "Ratings are just numbers, {driver.last} reminds {rival.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_upset.h.017",
+      "t": "{rival.last} had the seeding; {driver.last} had the result",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_upset.h.018",
+      "t": "Bracket predictions binned as {driver.last} beats {rival.last}",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_upset.h.019",
+      "t": "Somebody forgot to tell {driver.last} {driver.he} was the underdog",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_upset.h.020",
+      "t": "Costly slip: higher seed {rival.last} beaten by {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "cl_upset.h.021",
+      "t": "{rival.last} pays the price for {cross.discipline.lower} struggles",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "cl_upset.h.022",
+      "t": "Where did it go wrong for {rival.last}?",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "cl_upset.h.023",
+      "t": "No excuses for {rival.last} after defeat to {driver.last}",
+      "tones": [
+        "critical"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "cl_upset.l.001",
+      "t": "The Apex Champions League has a shock on its hands: {driver.name} beat the higher-seeded {rival.name} by {gap} in a {cross.discipline.lower} tie.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.l.002",
+      "t": "{rival.name} arrived as the favourite and leaves as a casualty, beaten by {driver.name} in a {cross.discipline.lower} duel.",
+      "tones": [
+        "dramatic",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.l.003",
+      "t": "Nobody had {driver.name} down to beat {rival.name}, but that is exactly what happened in the {cross.discipline.lower} tie, by {gap}.",
+      "tones": [
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.l.004",
+      "t": "{driver.name} produced an upset in the Apex Champions League, defeating the higher-rated {rival.name} by {gap}.",
+      "tones": [
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.l.005",
+      "t": "Seeding counted for little as {driver.name} knocked out {rival.name}, winning the {cross.discipline.lower} tie by {gap}.",
+      "tones": [
+        "neutral",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.l.006",
+      "t": "{driver.name} has torn up the bracket, beating {rival.name} in {cross.discipline.lower} trim and keeping a remarkable run alive.",
+      "tones": [
+        "hype"
+      ]
+    },
+    {
+      "id": "cl_upset.l.007",
+      "t": "Chalk this one up as the performance of the event so far: {driver.name}, the lower seed, beat {rival.name} by {gap}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.l.008",
+      "t": "The ratings said {rival.name}; the {cross.discipline.lower} car said {driver.name}. The car had the final word, by {gap}.",
+      "tones": [
+        "wry"
+      ]
+    },
+    {
+      "id": "cl_upset.l.009",
+      "t": "The Apex Champions League exists for afternoons like this one, in which {driver.name} beat {rival.name} and the bracket experts went quiet.",
+      "tones": [
+        "wry",
+        "neutral"
+      ]
+    },
+    {
+      "id": "cl_upset.l.010",
+      "t": "{rival.name} had the rating and the seeding, but not the answers in a {cross.discipline.lower} car, losing to {driver.name} by {gap}.",
+      "tones": [
+        "critical"
+      ]
+    },
+    {
+      "id": "cl_upset.l.011",
+      "t": "A disappointing exit for {rival.name}, who was beaten by lower seed {driver.name} and never looked comfortable in the {cross.discipline.lower} tie.",
+      "tones": [
+        "critical",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "cl_upset.l.012",
+      "t": "Lower seed {driver.name} beat {rival.name} by {gap} in a {cross.discipline.lower} tie, one of the upsets of the Apex Champions League.",
+      "tones": [
+        "neutral",
+        "dramatic",
+        "hype",
+        "wry",
+        "critical"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "cl_upset.d.001",
+      "t": "{rival.last} had been seeded higher on rating."
+    },
+    {
+      "id": "cl_upset.d.002",
+      "t": "The {cross.discipline.lower} setting may have played its part, with adaptation penalties hurting one driver more than the other."
+    },
+    {
+      "id": "cl_upset.d.003",
+      "t": "{driver.last} now faces another tough draw in the next round."
+    },
+    {
+      "id": "cl_upset.d.004",
+      "t": "The upset reshapes the bracket, with the top half suddenly wide open."
+    },
+    {
+      "id": "cl_upset.d.005",
+      "t": "The margin at the flag was {gap}."
+    },
+    {
+      "id": "cl_upset.d.006",
+      "t": "For {rival.last}, a strong season ends with an unexpected exit."
+    }
+  ],
+  "quotes": []
+}
