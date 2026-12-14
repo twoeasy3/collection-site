@@ -1,4 +1,5 @@
 import { handleSantaAPI } from './secretSanta/api.js';
+import { handleSimAPI, scheduledHandler } from './simWorker/index.js';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
@@ -37,6 +38,7 @@ function parseVisitDates(raw) {
 async function handleAPI(request, env, url) {
   const santa = await handleSantaAPI(request, env, url, { json, isAuthorized });
   if (santa) return santa;
+  const sim = await handleSimAPI(request, env, url, { json, isAuthorized }); if (sim) return sim;
 
   // All makes with their countries (public)
   if (url.pathname === '/api/makes' && request.method === 'GET') {
@@ -207,6 +209,7 @@ async function handleAPI(request, env, url) {
 }
 
 export default {
+  scheduled: scheduledHandler,
   async fetch(request, env) {
     const url = new URL(request.url);
 
