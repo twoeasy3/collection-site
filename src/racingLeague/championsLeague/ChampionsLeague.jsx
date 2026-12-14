@@ -4,6 +4,7 @@ import { crossLeagueById } from '../universeData';
 import OverviewTab from './tabs/OverviewTab';
 import QualificationTab from './tabs/QualificationTab';
 import BracketTab from './tabs/BracketTab';
+import PathExplorerTab from './tabs/PathExplorerTab';
 
 const meta = {
   name: EVENT_NAME,
@@ -18,6 +19,7 @@ const tabs = [
   { id: 'overview', label: 'Overview', Component: OverviewTab },
   { id: 'qualification', label: 'Qualification', Component: QualificationTab },
   { id: 'bracket', label: 'Bracket', Component: BracketTab },
+  { id: 'paths', label: 'Path Explorer', Component: PathExplorerTab },
 ];
 
 function ChampionsLeague({ onBack }) {
