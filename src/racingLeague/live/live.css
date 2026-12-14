@@ -1,0 +1,295 @@
+/* Live-universe components (news, profiles, transfers, countdown, live leagues).
+   Builds on shared/League.css (rl-*) and the global theme tokens (--bg-*, --tx-*, --bd-*),
+   so light and dark both follow [data-theme]. Chart pieces reuse the .rl-chart dataviz tokens. */
+
+.lv-muted { color: var(--tx-3); }
+
+/* ---------- chips, filters, buttons ---------- */
+
+.lv-filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 4px 0 16px; }
+.lv-chip-group { display: flex; flex-wrap: wrap; gap: 6px; }
+.lv-chip {
+  background: var(--bg-card);
+  border: 1px solid var(--bd);
+  color: var(--tx-2);
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lv-chip:hover { background: var(--bg-card-hover); color: var(--tx); }
+.lv-chip.active { background: var(--bg-card-sel); color: var(--tx); border-color: var(--bd-2); }
+.lv-chip-sm { padding: 2px 8px; font-size: 11.5px; }
+.lv-select {
+  background: var(--bg-input);
+  border: 1px solid var(--bd-2);
+  color: var(--tx);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+.lv-check { font-size: 12.5px; color: var(--tx-2); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.lv-link-btn, .lv-entity-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--bd-3);
+  text-underline-offset: 2px;
+}
+.lv-link-btn { color: var(--accent); }
+.lv-entity-link:hover, .lv-link-btn:hover { text-decoration-color: currentColor; }
+.lv-entity-link:focus-visible, .lv-link-btn:focus-visible, .lv-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.lv-empty { color: var(--tx-3); font-size: 13.5px; padding: 12px 0; }
+.lv-empty-block { padding: 40px 0; text-align: center; }
+.lv-more-row { display: flex; justify-content: center; margin: 12px 0; }
+.lv-table-wrap { overflow-x: auto; }
+.lv-plain-list { padding-left: 18px; font-size: 13.5px; color: var(--tx-2); line-height: 1.7; }
+
+.lv-card {
+  background: var(--bg-card);
+  border: 1px solid var(--bd);
+  border-left: 4px solid var(--lv-accent, var(--bd-2));
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+/* ---------- live badge ---------- */
+
+.lv-tab-badge { display: flex; justify-content: flex-end; margin-bottom: 6px; }
+.lv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 2px 9px;
+  border: 1px solid var(--bd-2);
+  color: var(--tx-2);
+  flex-shrink: 0;
+}
+.lv-badge-live { color: #1baf7a; border-color: #1baf7a; }
+.lv-badge-final { color: var(--tx); }
+.lv-badge-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: lv-pulse 1.6s ease-in-out infinite; }
+@keyframes lv-pulse { 50% { opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) { .lv-badge-dot { animation: none; } }
+
+/* ---------- news ---------- */
+
+.lv-news-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.lv-news-card {
+  background: var(--bg-card);
+  border: 1px solid var(--bd);
+  border-top: 3px solid var(--lv-accent, var(--bd-2));
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.lv-news-mast {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--bd);
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+.lv-news-outlet {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+.lv-news-meta { font-size: 11.5px; color: var(--tx-3); }
+.lv-news-headline { font-size: 16px; line-height: 1.3; margin: 0 0 8px; font-weight: 700; }
+.lv-news-lede { font-size: 13.5px; line-height: 1.55; color: var(--tx); margin: 0 0 8px; }
+.lv-news-body { font-size: 13px; line-height: 1.55; color: var(--tx-2); margin: 0 0 8px; }
+.lv-news-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.lv-news-compact .lv-news-headline { font-size: 14.5px; }
+.lv-tone-dramatic .lv-news-headline, .lv-tone-hype .lv-news-headline { font-size: 17px; }
+.lv-news-compact.lv-tone-dramatic .lv-news-headline, .lv-news-compact.lv-tone-hype .lv-news-headline { font-size: 15px; }
+.lv-tone-somber { border-top-color: var(--tx-3); }
+
+/* ---------- sparklines ---------- */
+
+.lv-spark-card { padding-bottom: 12px; }
+.lv-spark { margin-bottom: 10px; }
+.lv-spark-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-secondary, var(--tx-2));
+  margin-bottom: 2px;
+}
+.lv-spark-value { font-weight: 700; color: var(--text-primary, var(--tx)); font-variant-numeric: tabular-nums; }
+.lv-spark svg { display: block; overflow: visible; cursor: crosshair; }
+.lv-spark-line { fill: none; stroke: var(--series-1, var(--accent)); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.lv-spark-base { stroke: var(--gridline, var(--bd)); stroke-width: 1; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+.lv-spark-cross { stroke: var(--text-muted, var(--tx-3)); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.lv-spark-dot { fill: var(--series-1, var(--accent)); stroke: var(--surface-1, var(--bg-card)); stroke-width: 2; }
+.lv-spark-end { font-size: 11px; font-weight: 700; fill: var(--text-primary, var(--tx)); }
+.lv-spark-empty { font-size: 11px; fill: var(--text-muted, var(--tx-3)); }
+
+/* ---------- profile ---------- */
+
+.lv-profile { margin-bottom: 24px; }
+.lv-profile-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: var(--bg-card);
+  border: 1px solid var(--bd);
+  border-radius: 12px;
+  padding: 14px 16px;
+  position: relative;
+  overflow: hidden;
+}
+.lv-profile-livery { position: absolute; left: 0; top: 0; bottom: 0; width: 8px; display: flex; flex-direction: column; }
+.lv-profile-livery span { flex: 1; }
+.lv-profile-car { width: 120px; height: 72px; object-fit: cover; border-radius: 8px; margin-left: 6px; background: var(--bg-raised); }
+.lv-profile-id { flex: 1; min-width: 200px; }
+.lv-profile-name { margin: 2px 0 4px; font-size: 22px; font-weight: 800; }
+.lv-profile-num { color: var(--tx-3); font-weight: 700; }
+.lv-profile-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.lv-season-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 4px 0 10px; flex-wrap: wrap; }
+.lv-skill-chart .rl-bar-row { grid-template-columns: 110px 1fr; }
+
+.lv-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px 14px; margin-top: 8px; }
+.lv-kv > div { display: flex; flex-direction: column; font-size: 13px; }
+.lv-kv span { font-size: 11px; color: var(--tx-3); text-transform: uppercase; letter-spacing: 0.04em; }
+.lv-kv-row { grid-template-columns: repeat(5, minmax(0, 1fr)); color: var(--text-primary, var(--tx)); }
+.lv-kv-row span { color: var(--text-muted, var(--tx-3)); }
+
+.lv-timeline { list-style: none; margin: 0 0 8px; padding: 0 0 0 14px; border-left: 2px solid var(--bd); }
+.lv-timeline-item { position: relative; display: grid; grid-template-columns: 56px 1fr; gap: 8px; padding: 6px 0; font-size: 13px; }
+.lv-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -20px;
+  top: 11px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 2px solid var(--tx-3);
+}
+.lv-timeline-move::before { border-color: var(--accent); background: var(--accent); }
+.lv-timeline-tight .lv-timeline-item { padding: 3px 0; font-size: 12.5px; }
+.lv-timeline-date { color: var(--tx-3); font-size: 12px; font-variant-numeric: tabular-nums; }
+.lv-timeline-sub { color: var(--tx-3); font-size: 12px; margin-top: 2px; }
+
+.lv-x-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  border-radius: 4px;
+  padding: 1px 5px;
+  margin-left: 8px;
+}
+.lv-bid-status { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--tx-3); }
+.lv-bid-accepted { color: #1baf7a; }
+.lv-bid-rejected, .lv-bid-outbid { color: #e34948; }
+.lv-bid-countered { color: #eda100; }
+
+.lv-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  overflow-y: auto;
+}
+.lv-dialog {
+  background: var(--bg);
+  color: var(--tx);
+  border: 1px solid var(--bd-2);
+  border-radius: 14px;
+  width: min(980px, 100%);
+  padding: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- transfers ---------- */
+
+.lv-team-cell { display: inline-flex; align-items: center; gap: 6px; }
+.lv-team-dot { width: 10px; height: 10px; border-radius: 3px; border: 1px solid var(--bd-2); }
+.lv-transfer-table td { white-space: nowrap; }
+.lv-saga-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.lv-saga-name { font-weight: 700; font-size: 15px; text-decoration: none; }
+
+/* ---------- countdown ---------- */
+
+.lv-countdown { margin: 18px 0; }
+.lv-countdown-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.lv-countdown-clock { font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.lv-countdown-compact { font-size: 13px; color: var(--tx-2); }
+.lv-countdown-what { font-weight: 700; color: var(--tx); }
+.lv-countdown-time { font-variant-numeric: tabular-nums; }
+.lv-venue-list { list-style: none; margin: 10px 0 0; padding: 0; }
+.lv-venue-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 6px 0 6px 10px;
+  border-top: 1px solid var(--bd);
+  border-left: 3px solid var(--lv-accent, var(--bd-2));
+  font-size: 13px;
+}
+.lv-venue-disc { width: 92px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--tx-3); }
+.lv-venue-name { font-weight: 600; }
+
+/* ---------- live league tabs ---------- */
+
+.lv-car-mystery {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--tx-3);
+  background: repeating-linear-gradient(135deg, var(--bg-raised) 0 8px, var(--bg-card) 8px 16px);
+}
+.rl-thumb.lv-car-mystery { display: inline-flex; font-size: 12px; }
+.rl-race-row.lv-race-upcoming { cursor: default; opacity: 0.75; }
+.rl-race-row.lv-race-upcoming:hover { background: var(--bg-card); }
+.lv-race-block { margin-top: 4px; }
+.lv-dnf-row td { color: var(--tx-3); }
+.lv-wet-badge { color: #3987e5; border-color: #3987e5; }
+
+.lv-omt, .lv-upset {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  border-radius: 4px;
+  padding: 0 5px;
+  margin: 0 3px;
+  border: 1px solid currentColor;
+}
+.lv-omt { color: #db2777; }
+.lv-upset { color: var(--tx-2); }
+
+.lv-score-bar { position: relative; height: 16px; min-width: 120px; background: var(--bg-raised); border-radius: 4px; overflow: hidden; }
+.lv-score-fill { height: 100%; background: var(--rl-c1, var(--accent)); opacity: 0.55; border-radius: 0 4px 4px 0; }
+.lv-score-bar span { position: absolute; left: 6px; top: 0; font-size: 11px; line-height: 16px; font-weight: 700; color: var(--tx); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 760px) {
+  .lv-profile-grid { grid-template-columns: 1fr; }
+  .lv-kv-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lv-news-list { grid-template-columns: 1fr; }
+}
