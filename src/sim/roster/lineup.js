@@ -111,11 +111,12 @@ export function freeAgentCandidates(world, team, role = 'driver', exclude = new 
 /** Person ids holding a `standin` contract with this team, sorted. */
 export function teamStandins(world, teamId) {
   const out = [];
-  for (const cid of sortedIds(world.contracts || {})) {
-    const c = world.contracts[cid];
-    if (c.teamId === teamId && c.seat === 'standin') out.push(c.personId);
+  const cs = world.contracts || {};
+  for (const cid in cs) {   // perf (T9): scan unsorted, sort only the matches — same result as iterating sorted ids
+    const c = cs[cid];
+    if (c.teamId === teamId && c.seat === 'standin') out.push([cid, c.personId]);
   }
-  return out;
+  return out.sort((a, b) => compareIds(a[0], b[0])).map((x) => x[1]);
 }
 
 function dayOf(world, round, opts) {
@@ -236,7 +237,8 @@ export function resolveLineup(world, team, round, _rng, opts = {}) {
     else { if (cp) sitOut.push(cp.id); codriverGap = cp ? cp.id : null; }
   }
 
-  const standins = teamStandins(world, team.id).filter((pid) => isFit(world.people[pid]) && !used.has(pid));
+  let standinsCache = null;   // perf (T9): only scanned when a gap actually needs a stand-in
+  const standinList = () => (standinsCache ??= teamStandins(world, team.id).filter((pid) => isFit(world.people[pid]) && !used.has(pid)));
   let faCache = null;
   const faList = (role) => {
     if (!faCache) faCache = {};
@@ -258,6 +260,7 @@ export function resolveLineup(world, team, round, _rng, opts = {}) {
     return rid;
   };
   const useStandin = (role) => {
+    const standins = standinList();
     const i = standins.findIndex((pid) => (world.people[pid].role || 'driver') === role && !used.has(pid));
     if (i === -1) return null;
     const pid = standins[i];

@@ -15,7 +15,7 @@
     },
     {
       "id": "drift_qualifying_top.h.002",
-      "t": "{driver.last} takes the top seed at {venue.name}",
+      "t": "{driver.last} takes the top seed at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -287,7 +287,7 @@
   "ledes": [
     {
       "id": "drift_qualifying_top.l.001",
-      "t": "{driver.name} topped solo qualifying at {venue.name} with a score of {score}, earning the top seed for the {league.name} bracket.",
+      "t": "{driver.name} topped solo qualifying at the {venue.name} with a score of {score}, earning the top seed for the {league.name} bracket.",
       "tones": [
         "neutral"
       ],
@@ -297,7 +297,7 @@
     },
     {
       "id": "drift_qualifying_top.l.002",
-      "t": "With a best run of {score}, {driver.name} ({team.name}) qualified first at {venue.name}, {gap} clear of {rival.name}.",
+      "t": "With a best run of {score}, {driver.name} ({team.name}) qualified first at the {venue.name}, {gap} clear of {rival.name}.",
       "tones": [
         "neutral"
       ],
@@ -307,7 +307,7 @@
     },
     {
       "id": "drift_qualifying_top.l.003",
-      "t": "{driver.name} will start the bracket at {venue.name} as the top seed after a qualifying score of {score}.",
+      "t": "{driver.name} will start the bracket at the {venue.name} as the top seed after a qualifying score of {score}.",
       "tones": [
         "neutral"
       ],
@@ -327,7 +327,7 @@
     },
     {
       "id": "drift_qualifying_top.l.005",
-      "t": "{rival.name} came closest, but nobody matched the {score} posted by {driver.name} in qualifying at {venue.name}.",
+      "t": "{rival.name} came closest, but nobody matched the {score} posted by {driver.name} in qualifying at the {venue.name}.",
       "tones": [
         "neutral"
       ],
@@ -337,7 +337,7 @@
     },
     {
       "id": "drift_qualifying_top.l.006",
-      "t": "{driver.name} put together the cleanest combination of line, angle and style in qualifying at {venue.name}, scoring {score} to take the top seed.",
+      "t": "{driver.name} put together the cleanest combination of line, angle and style in qualifying at the {venue.name}, scoring {score} to take the top seed.",
       "tones": [
         "neutral",
         "hype"
@@ -348,7 +348,7 @@
     },
     {
       "id": "drift_qualifying_top.l.007",
-      "t": "{driver.name} took the top qualifying spot at {venue.name} with a score of {score}, a tidy, controlled run that kept {driver.him} clear of the walls and the trouble.",
+      "t": "{driver.name} took the top qualifying spot at the {venue.name} with a score of {score}, a tidy, controlled run that kept {driver.him} clear of the walls and the trouble.",
       "tones": [
         "neutral",
         "somber"
@@ -359,7 +359,7 @@
     },
     {
       "id": "drift_qualifying_top.l.008",
-      "t": "{driver.name} was simply on another level in qualifying at {venue.name}, hitting every clipping point, holding huge angle and scoring {score}.",
+      "t": "{driver.name} was simply on another level in qualifying at the {venue.name}, hitting every clipping point, holding huge angle and scoring {score}.",
       "tones": [
         "hype"
       ],
@@ -369,7 +369,7 @@
     },
     {
       "id": "drift_qualifying_top.l.009",
-      "t": "Full commitment from initiation to the last zone: {driver.name} topped qualifying at {venue.name} with {score} and sent a message to the whole {league.short} field.",
+      "t": "Full commitment from initiation to the last zone: {driver.name} topped qualifying at the {venue.name} with {score} and sent a message to the whole {league.short} field.",
       "tones": [
         "hype"
       ],
@@ -379,7 +379,7 @@
     },
     {
       "id": "drift_qualifying_top.l.010",
-      "t": "The smoke had barely cleared when the score of {score} went up for {driver.name}, and nobody at {venue.name} came close to it after that.",
+      "t": "The smoke had barely cleared when the score of {score} went up for {driver.name}, and nobody at the {venue.name} came close to it after that.",
       "tones": [
         "hype"
       ],
@@ -389,7 +389,7 @@
     },
     {
       "id": "drift_qualifying_top.l.011",
-      "t": "{driver.name} and {rival.name} traded the top spot through qualifying at {venue.name} before {driver.last} settled it, {gap} ahead.",
+      "t": "{driver.name} and {rival.name} traded the top spot through qualifying at the {venue.name} before {driver.last} settled it, {gap} ahead.",
       "tones": [
         "dramatic"
       ],
@@ -399,7 +399,7 @@
     },
     {
       "id": "drift_qualifying_top.l.012",
-      "t": "With the top seed on the line, {driver.name} kept it inches from the outer wall and scored {score}, enough to edge {rival.name} at {venue.name}.",
+      "t": "With the top seed on the line, {driver.name} kept it inches from the outer wall and scored {score}, enough to edge {rival.name} at the {venue.name}.",
       "tones": [
         "dramatic"
       ],
@@ -409,7 +409,7 @@
     },
     {
       "id": "drift_qualifying_top.l.013",
-      "t": "Qualifying at {venue.name} came down to the final few runs, and {driver.name} produced {driver.his} best when it mattered, scoring {score}.",
+      "t": "Qualifying at the {venue.name} came down to the final few runs, and {driver.name} produced {driver.his} best when it mattered, scoring {score}.",
       "tones": [
         "dramatic"
       ],
@@ -419,7 +419,7 @@
     },
     {
       "id": "drift_qualifying_top.l.014",
-      "t": "Several big names failed to put a clean run together in qualifying at {venue.name}, and {driver.name} made them pay with a score of {score}.",
+      "t": "Several big names failed to put a clean run together in qualifying at the {venue.name}, and {driver.name} made them pay with a score of {score}.",
       "tones": [
         "critical"
       ],
@@ -429,7 +429,7 @@
     },
     {
       "id": "drift_qualifying_top.l.015",
-      "t": "A session full of spins and short-cut lines at {venue.name} ended with {driver.name} on top, the only driver to string together two convincing runs.",
+      "t": "A session full of spins and short-cut lines at the {venue.name} ended with {driver.name} on top, the only driver to string together two convincing runs.",
       "tones": [
         "critical"
       ],
@@ -439,7 +439,7 @@
     },
     {
       "id": "drift_qualifying_top.l.016",
-      "t": "{rival.name} was {gap} short of {driver.name} in qualifying at {venue.name}, the cost of a run that drifted off the ideal line.",
+      "t": "{rival.name} was {gap} short of {driver.name} in qualifying at the {venue.name}, the cost of a run that drifted off the ideal line.",
       "tones": [
         "critical"
       ],
@@ -449,7 +449,7 @@
     },
     {
       "id": "drift_qualifying_top.l.017",
-      "t": "{driver.name} topped qualifying at {venue.name} with {score}, earning three bonus points and the dubious privilege of everyone in the paddock studying {driver.his} onboard footage.",
+      "t": "{driver.name} topped qualifying at the {venue.name} with {score}, earning three bonus points and the dubious privilege of everyone in the paddock studying {driver.his} onboard footage.",
       "tones": [
         "wry"
       ],
@@ -459,7 +459,7 @@
     },
     {
       "id": "drift_qualifying_top.l.018",
-      "t": "The judges at {venue.name} handed out their best score of the day to {driver.name}, who took it with the air of someone who had been expecting it.",
+      "t": "The judges at the {venue.name} handed out their best score of the day to {driver.name}, who took it with the air of someone who had been expecting it.",
       "tones": [
         "wry"
       ],
@@ -469,7 +469,7 @@
     },
     {
       "id": "drift_qualifying_top.l.019",
-      "t": "{driver.name} topped qualifying at {venue.name} but was in no mood to celebrate, pointing out that nobody wins a round on solo runs alone.",
+      "t": "{driver.name} topped qualifying at the {venue.name} but was in no mood to celebrate, pointing out that nobody wins a round on solo runs alone.",
       "tones": [
         "somber"
       ],
@@ -479,7 +479,7 @@
     },
     {
       "id": "drift_qualifying_top.l.020",
-      "t": "There was a quiet nod from {driver.name} and little else after a qualifying score of {score} at {venue.name} earned {driver.him} the top seed.",
+      "t": "There was a quiet nod from {driver.name} and little else after a qualifying score of {score} at the {venue.name} earned {driver.him} the top seed.",
       "tones": [
         "somber"
       ],
@@ -489,7 +489,7 @@
     },
     {
       "id": "drift_qualifying_top.l.021",
-      "t": "{driver.name} has the top seed at {venue.name} after scoring {score}. Whether that turns into a win is the question for the bracket.",
+      "t": "{driver.name} has the top seed at the {venue.name} after scoring {score}. Whether that turns into a win is the question for the bracket.",
       "tones": [
         "speculative"
       ],
@@ -499,7 +499,7 @@
     },
     {
       "id": "drift_qualifying_top.l.022",
-      "t": "A qualifying score of {score} makes {driver.name} the driver to beat at {venue.name}, though top seeds have a habit of finding trouble in the tandems.",
+      "t": "A qualifying score of {score} makes {driver.name} the driver to beat at the {venue.name}, though top seeds have a habit of finding trouble in the tandems.",
       "tones": [
         "speculative"
       ],
@@ -509,7 +509,7 @@
     },
     {
       "id": "drift_qualifying_top.l.023",
-      "t": "Solo qualifying at {venue.name} is the one part of a {league.short} weekend where nobody else can get in the way, and {driver.name} made the most of it with {score}.",
+      "t": "Solo qualifying at the {venue.name} is the one part of a {league.short} weekend where nobody else can get in the way, and {driver.name} made the most of it with {score}.",
       "tones": [
         "neutral",
         "wry"
@@ -520,7 +520,7 @@
     },
     {
       "id": "drift_qualifying_top.l.024",
-      "t": "The top seed at {venue.name} belongs to {driver.name}, who beat {rival.name} by {gap} in qualifying.",
+      "t": "The top seed at the {venue.name} belongs to {driver.name}, who beat {rival.name} by {gap} in qualifying.",
       "tones": [
         "neutral"
       ],
@@ -530,7 +530,7 @@
     },
     {
       "id": "drift_qualifying_top.l.025",
-      "t": "Two runs, no margin for error: {driver.name} delivered {driver.his} best on the day to top qualifying at {venue.name} with {score}.",
+      "t": "Two runs, no margin for error: {driver.name} delivered {driver.his} best on the day to top qualifying at the {venue.name} with {score}.",
       "tones": [
         "hype",
         "dramatic"
@@ -541,7 +541,7 @@
     },
     {
       "id": "drift_qualifying_top.l.026",
-      "t": "Qualifying at {venue.name} went the way of {driver.name}, and with it a first-round battle against the bottom seed and a clear path through the top half of the bracket.",
+      "t": "Qualifying at the {venue.name} went the way of {driver.name}, and with it a first-round battle against the bottom seed and a clear path through the top half of the bracket.",
       "tones": [
         "speculative",
         "neutral"

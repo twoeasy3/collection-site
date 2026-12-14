@@ -40,7 +40,7 @@ export const DRIFT = Object.freeze({
   SEED_PAIRS: Object.freeze([[1, 16], [8, 9], [5, 12], [4, 13], [3, 14], [6, 11], [7, 10], [2, 15]]),
   STAGES: Object.freeze(['R16', 'QF', 'SF', 'F']),
   UPSET_SEED_GAP: 8,
-  PERFECT_RUN: 95,
+  PERFECT_RUN: 82,   // T9: was 95 (never reached in 20 seasons)
 });
 
 const round1 = (x) => Math.round(x * 10) / 10;

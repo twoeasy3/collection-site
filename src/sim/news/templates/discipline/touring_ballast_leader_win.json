@@ -25,7 +25,7 @@
     },
     {
       "id": "touring_ballast_leader_win.h.003",
-      "t": "{kg} kg heavier, {driver.last} still takes victory at {venue.name}",
+      "t": "{kg} kg heavier, {driver.last} still takes victory at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -303,7 +303,7 @@
   "ledes": [
     {
       "id": "touring_ballast_leader_win.l.001",
-      "t": "Championship leader {driver.name} carried {kg} kg of success ballast and still won at {venue.name}, a result that tightens {driver.his} grip on the {league.name}.",
+      "t": "Championship leader {driver.name} carried {kg} kg of success ballast and still won at the {venue.name}, a result that tightens {driver.his} grip on the {league.name}.",
       "tones": [
         "neutral"
       ],
@@ -313,7 +313,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.002",
-      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at {venue.name} despite running with {kg} kg of ballast as the series leader.",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at the {venue.name} despite running with {kg} kg of ballast as the series leader.",
       "tones": [
         "neutral"
       ],
@@ -323,7 +323,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.003",
-      "t": "Success ballast is meant to drag the leader back to the pack. At {venue.name}, {driver.name} won with {kg} kg on board.",
+      "t": "Success ballast is meant to drag the leader back to the pack. At the {venue.name}, {driver.name} won with {kg} kg on board.",
       "tones": [
         "neutral",
         "wry"
@@ -334,7 +334,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.004",
-      "t": "The heaviest car on the grid crossed the line first at {venue.name}, where {driver.name} won with {kg} kg of ballast for {team.name}.",
+      "t": "The heaviest car on the grid crossed the line first at the {venue.name}, where {driver.name} won with {kg} kg of ballast for {team.name}.",
       "tones": [
         "neutral"
       ],
@@ -344,7 +344,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.005",
-      "t": "{driver.name} made light work of a {kg} kg handicap at {venue.name}, winning for {team.name} and stretching {driver.his} championship lead.",
+      "t": "{driver.name} made light work of a {kg} kg handicap at the {venue.name}, winning for {team.name} and stretching {driver.his} championship lead.",
       "tones": [
         "hype"
       ],
@@ -354,7 +354,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.006",
-      "t": "Ballast, pressure, a hungry field behind: none of it mattered to {driver.name}, who won at {venue.name} with {kg} kg aboard.",
+      "t": "Ballast, pressure, a hungry field behind: none of it mattered to {driver.name}, who won at the {venue.name} with {kg} kg aboard.",
       "tones": [
         "hype"
       ],
@@ -364,7 +364,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.007",
-      "t": "{driver.name} leads the {league.short} for a reason. Carrying {kg} kg at {venue.name}, {driver.he} still beat {rival.name} to the flag by {gap}.",
+      "t": "{driver.name} leads the {league.short} for a reason. Carrying {kg} kg at the {venue.name}, {driver.he} still beat {rival.name} to the flag by {gap}.",
       "tones": [
         "hype",
         "dramatic"
@@ -375,7 +375,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.008",
-      "t": "Somebody may want to check the scales at {venue.name}. {driver.name} won there carrying {kg} kg of success ballast.",
+      "t": "Somebody may want to check the scales at the {venue.name}. {driver.name} won there carrying {kg} kg of success ballast.",
       "tones": [
         "wry"
       ],
@@ -385,7 +385,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.009",
-      "t": "{driver.name} spent the weekend at {venue.name} lugging {kg} kg of lead around and won anyway, which seems a little unfair on everyone else.",
+      "t": "{driver.name} spent the weekend at the {venue.name} lugging {kg} kg of lead around and won anyway, which seems a little unfair on everyone else.",
       "tones": [
         "wry"
       ],
@@ -395,7 +395,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.010",
-      "t": "The ballast system has one job, and at {venue.name} it did not do it: {driver.name} won with {kg} kg on board while the chasing pack faltered.",
+      "t": "The ballast system has one job, and at the {venue.name} it did not do it: {driver.name} won with {kg} kg on board while the chasing pack faltered.",
       "tones": [
         "critical"
       ],
@@ -405,7 +405,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.011",
-      "t": "{driver.name} won at {venue.name} with {kg} kg of ballast, and the drivers behind in the standings will have to explain how a car that heavy got away.",
+      "t": "{driver.name} won at the {venue.name} with {kg} kg of ballast, and the drivers behind in the standings will have to explain how a car that heavy got away.",
       "tones": [
         "critical"
       ],
@@ -415,7 +415,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.012",
-      "t": "The win for {driver.name} at {venue.name}, with {kg} kg on board, raises an awkward question for the {league.short} field: what happens when the ballast comes off?",
+      "t": "The win for {driver.name} at the {venue.name}, with {kg} kg on board, raises an awkward question for the {league.short} field: what happens when the ballast comes off?",
       "tones": [
         "speculative"
       ],
@@ -425,7 +425,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.013",
-      "t": "With {kg} kg of ballast and the series lead, {driver.name} won at {venue.name}. The rest of the grid is already wondering how much of a title fight is left.",
+      "t": "With {kg} kg of ballast and the series lead, {driver.name} won at the {venue.name}. The rest of the grid is already wondering how much of a title fight is left.",
       "tones": [
         "speculative"
       ],
@@ -435,7 +435,7 @@
     },
     {
       "id": "touring_ballast_leader_win.l.014",
-      "t": "Pressed by {rival.name} lap after lap and carrying {kg} kg, {driver.name} held on to win at {venue.name} by {gap}.",
+      "t": "Pressed by {rival.name} lap after lap and carrying {kg} kg, {driver.name} held on to win at the {venue.name} by {gap}.",
       "tones": [
         "dramatic"
       ],

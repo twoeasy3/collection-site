@@ -15,7 +15,7 @@
     },
     {
       "id": "touring_double.h.002",
-      "t": "Double victory for {driver.last} at {venue.name}",
+      "t": "Double victory for {driver.last} at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -319,7 +319,7 @@
   "ledes": [
     {
       "id": "touring_double.l.001",
-      "t": "{driver.name} won both races of round {round} at {venue.name}, taking a full haul of points for {team.name}.",
+      "t": "{driver.name} won both races of round {round} at the {venue.name}, taking a full haul of points for {team.name}.",
       "tones": [
         "neutral"
       ],
@@ -329,7 +329,7 @@
     },
     {
       "id": "touring_double.l.002",
-      "t": "{driver.name} completed a weekend double at {venue.name}, winning Race 1 and then coming back through the inverted grid to take Race 2.",
+      "t": "{driver.name} completed a weekend double at the {venue.name}, winning Race 1 and then coming back through the inverted grid to take Race 2.",
       "tones": [
         "neutral"
       ],
@@ -339,7 +339,7 @@
     },
     {
       "id": "touring_double.l.003",
-      "t": "Round {round} of the {league.name} belonged to {driver.name}, who won both races at {venue.name}.",
+      "t": "Round {round} of the {league.name} belonged to {driver.name}, who won both races at the {venue.name}.",
       "tones": [
         "neutral"
       ],
@@ -349,7 +349,7 @@
     },
     {
       "id": "touring_double.l.004",
-      "t": "A clean sweep at {venue.name} for {driver.name}: victory in Race 1, and another in the reverse-grid Race 2.",
+      "t": "A clean sweep at the {venue.name} for {driver.name}: victory in Race 1, and another in the reverse-grid Race 2.",
       "tones": [
         "neutral",
         "hype"
@@ -360,7 +360,7 @@
     },
     {
       "id": "touring_double.l.005",
-      "t": "{driver.name} was untouchable at {venue.name}, winning Race 1 and then slicing back through the reverse grid to make it two from two.",
+      "t": "{driver.name} was untouchable at the {venue.name}, winning Race 1 and then slicing back through the reverse grid to make it two from two.",
       "tones": [
         "hype"
       ],
@@ -370,7 +370,7 @@
     },
     {
       "id": "touring_double.l.006",
-      "t": "Two races, two wins and a garage full of grinning mechanics: {driver.name} and {team.name} had the perfect weekend at {venue.name}.",
+      "t": "Two races, two wins and a garage full of grinning mechanics: {driver.name} and {team.name} had the perfect weekend at the {venue.name}.",
       "tones": [
         "hype"
       ],
@@ -380,7 +380,7 @@
     },
     {
       "id": "touring_double.l.007",
-      "t": "Winning Race 1 put {driver.name} on the back of the inverted top eight for Race 2 at {venue.name}. {driver.He} fought through every one of them to complete the double.",
+      "t": "Winning Race 1 put {driver.name} on the back of the inverted top eight for Race 2 at the {venue.name}. {driver.He} fought through every one of them to complete the double.",
       "tones": [
         "dramatic"
       ],
@@ -390,7 +390,7 @@
     },
     {
       "id": "touring_double.l.008",
-      "t": "Race 2 at {venue.name} tested {driver.name} with contact, pressure and a crowded grid, and {driver.he} still came out on top to add to {driver.his} Race 1 win.",
+      "t": "Race 2 at the {venue.name} tested {driver.name} with contact, pressure and a crowded grid, and {driver.he} still came out on top to add to {driver.his} Race 1 win.",
       "tones": [
         "dramatic"
       ],
@@ -400,7 +400,7 @@
     },
     {
       "id": "touring_double.l.009",
-      "t": "{driver.name} won Race 1 at {venue.name}, was sent to the back of the inverted top eight as a reward, and won Race 2 anyway.",
+      "t": "{driver.name} won Race 1 at the {venue.name}, was sent to the back of the inverted top eight as a reward, and won Race 2 anyway.",
       "tones": [
         "wry"
       ],
@@ -410,7 +410,7 @@
     },
     {
       "id": "touring_double.l.010",
-      "t": "The {league.short} format makes winning twice in a weekend deliberately hard. Nobody seems to have told {driver.name}, who did it at {venue.name}.",
+      "t": "The {league.short} format makes winning twice in a weekend deliberately hard. Nobody seems to have told {driver.name}, who did it at the {venue.name}.",
       "tones": [
         "wry"
       ],
@@ -420,7 +420,7 @@
     },
     {
       "id": "touring_double.l.011",
-      "t": "A double at {venue.name} has made {driver.name} the driver everyone in the {league.short} is talking about, and the obvious question is whether {driver.he} can keep it up.",
+      "t": "A double at the {venue.name} has made {driver.name} the driver everyone in the {league.short} is talking about, and the obvious question is whether {driver.he} can keep it up.",
       "tones": [
         "speculative"
       ],
@@ -430,7 +430,7 @@
     },
     {
       "id": "touring_double.l.012",
-      "t": "Is this the weekend the {league.short} title swung toward {driver.name}? Two wins at {venue.name} certainly make the case.",
+      "t": "Is this the weekend the {league.short} title swung toward {driver.name}? Two wins at the {venue.name} certainly make the case.",
       "tones": [
         "speculative"
       ],
@@ -440,7 +440,7 @@
     },
     {
       "id": "touring_double.l.013",
-      "t": "The rest of the {league.short} field had two chances at {venue.name} to beat {driver.name} and wasted both of them.",
+      "t": "The rest of the {league.short} field had two chances at the {venue.name} to beat {driver.name} and wasted both of them.",
       "tones": [
         "critical"
       ],
@@ -466,7 +466,7 @@
     },
     {
       "id": "touring_double.l.015",
-      "t": "{driver.name} took both wins at {venue.name} with a minimum of fuss and an almost serious expression, saying only that the team had earned it.",
+      "t": "{driver.name} took both wins at the {venue.name} with a minimum of fuss and an almost serious expression, saying only that the team had earned it.",
       "tones": [
         "somber"
       ],

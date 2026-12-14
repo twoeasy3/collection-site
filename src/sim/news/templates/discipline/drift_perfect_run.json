@@ -15,7 +15,7 @@
     },
     {
       "id": "drift_perfect_run.h.002",
-      "t": "Near-perfect run from {driver.last}: {score} at {venue.name}",
+      "t": "Near-perfect run from {driver.last}: {score} at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -287,7 +287,7 @@
   "ledes": [
     {
       "id": "drift_perfect_run.l.001",
-      "t": "{driver.name} produced one of the best qualifying runs of the {league.name} season at {venue.name}, scoring {score} out of 100.",
+      "t": "{driver.name} produced one of the best qualifying runs of the {league.name} season at the {venue.name}, scoring {score} out of 100.",
       "tones": [
         "neutral"
       ],
@@ -297,7 +297,7 @@
     },
     {
       "id": "drift_perfect_run.l.002",
-      "t": "The judges at {venue.name} gave {driver.name} {score} for a qualifying run that barely put a wheel wrong.",
+      "t": "The judges at the {venue.name} gave {driver.name} {score} for a qualifying run that barely put a wheel wrong.",
       "tones": [
         "neutral"
       ],
@@ -307,7 +307,7 @@
     },
     {
       "id": "drift_perfect_run.l.003",
-      "t": "{driver.name} ({team.name}) scored {score} in qualifying at {venue.name}, a near-perfect blend of line, angle and style.",
+      "t": "{driver.name} ({team.name}) scored {score} in qualifying at the {venue.name}, a near-perfect blend of line, angle and style.",
       "tones": [
         "neutral"
       ],
@@ -317,7 +317,7 @@
     },
     {
       "id": "drift_perfect_run.l.004",
-      "t": "Scores above 95 are rare in the {league.short}. {driver.name} posted {score} in qualifying at {venue.name}.",
+      "t": "Scores above 95 are rare in the {league.short}. {driver.name} posted {score} in qualifying at the {venue.name}.",
       "tones": [
         "neutral",
         "hype"
@@ -348,7 +348,7 @@
     },
     {
       "id": "drift_perfect_run.l.007",
-      "t": "{driver.name} put together the run of the season at {venue.name}: fast initiation, deep angle, perfect line and a score of {score}.",
+      "t": "{driver.name} put together the run of the season at the {venue.name}: fast initiation, deep angle, perfect line and a score of {score}.",
       "tones": [
         "hype"
       ],
@@ -358,7 +358,7 @@
     },
     {
       "id": "drift_perfect_run.l.008",
-      "t": "Everything had to go right, and for {driver.name} at {venue.name} everything did. The judges scored the run at {score}.",
+      "t": "Everything had to go right, and for {driver.name} at the {venue.name} everything did. The judges scored the run at {score}.",
       "tones": [
         "dramatic"
       ],
@@ -368,7 +368,7 @@
     },
     {
       "id": "drift_perfect_run.l.009",
-      "t": "One small mistake would have cost {driver.name} dearly at {venue.name}. There wasn't one, and the score was {score}.",
+      "t": "One small mistake would have cost {driver.name} dearly at the {venue.name}. There wasn't one, and the score was {score}.",
       "tones": [
         "dramatic"
       ],
@@ -378,7 +378,7 @@
     },
     {
       "id": "drift_perfect_run.l.010",
-      "t": "The judges at {venue.name} spent a long time looking for something to mark down in the run from {driver.name}, and settled on {score}.",
+      "t": "The judges at the {venue.name} spent a long time looking for something to mark down in the run from {driver.name}, and settled on {score}.",
       "tones": [
         "wry"
       ],
@@ -388,7 +388,7 @@
     },
     {
       "id": "drift_perfect_run.l.011",
-      "t": "{driver.name} scored {score} at {venue.name}, which leaves the rest of the field roughly nowhere to go but the wall.",
+      "t": "{driver.name} scored {score} at the {venue.name}, which leaves the rest of the field roughly nowhere to go but the wall.",
       "tones": [
         "wry"
       ],
@@ -398,7 +398,7 @@
     },
     {
       "id": "drift_perfect_run.l.012",
-      "t": "A score of {score} at {venue.name} puts {driver.name} firmly in the spotlight. The bracket will show whether the run was a peak or a new normal.",
+      "t": "A score of {score} at the {venue.name} puts {driver.name} firmly in the spotlight. The bracket will show whether the run was a peak or a new normal.",
       "tones": [
         "speculative"
       ],
@@ -408,7 +408,7 @@
     },
     {
       "id": "drift_perfect_run.l.013",
-      "t": "If {driver.name} can bring the {score} form from qualifying into the tandems, the rest of the {league.short} field at {venue.name} has a problem.",
+      "t": "If {driver.name} can bring the {score} form from qualifying into the tandems, the rest of the {league.short} field at the {venue.name} has a problem.",
       "tones": [
         "speculative"
       ],
@@ -418,7 +418,7 @@
     },
     {
       "id": "drift_perfect_run.l.014",
-      "t": "{driver.name} scored {score} in qualifying at {venue.name} and met the number with a modest shrug and a word of thanks to the {team.short} crew.",
+      "t": "{driver.name} scored {score} in qualifying at the {venue.name} and met the number with a modest shrug and a word of thanks to the {team.short} crew.",
       "tones": [
         "neutral",
         "somber"

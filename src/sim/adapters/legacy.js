@@ -627,14 +627,33 @@ function crossLabel(cross) {
   return cross?.label ?? cross?.SEASON_LABEL ?? '';
 }
 
+/**
+ * Sim qualifier rows → legacy rows (T9 integration fix): the sim keys qualifiers by person (`ridgeline-<personId>`)
+ * and carries `teamId`; the legacy tabs expect rally ids `ridgeline-<teamId>` (crew ids) and no `teamId` key.
+ * Returns the rows plus `mapId` for every id reference (bracket, pointsAwarded, standings order).
+ */
+function legacyQualifiers(list) {
+  const idMap = {};
+  const taken = new Set((list ?? []).map((q) => q.id));
+  const rows = (list ?? []).map((q) => {
+    const { teamId, ...row } = q;
+    if (teamId && /^ridgeline-/.test(row.id) && !/^ridgeline-t\d+/.test(row.id)) {
+      const legacyId = `ridgeline-${teamId}`;
+      if (!taken.has(legacyId)) { taken.add(legacyId); idMap[row.id] = legacyId; row.id = legacyId; }
+    }
+    return row;
+  });
+  return { rows, mapId: (id) => idMap[id] ?? id };
+}
+
 export function legacyChampionsLeague(cross, config) {
   const ev = config?.cross?.championsLeague ?? CROSS_EVENTS.championsLeague;
-  const qualifiers = (cross?.QUALIFIERS ?? cross?.qualifiers ?? []).map((q) => ({ ...q }));
-  const seedOf = Object.fromEntries((cross?.SEEDED ?? cross?.seeded ?? []).map((s) => [s.id, s.seed]));
+  const { rows: qualifiers, mapId } = legacyQualifiers(cross?.QUALIFIERS ?? cross?.qualifiers);
+  const seedOf = Object.fromEntries((cross?.SEEDED ?? cross?.seeded ?? []).map((s) => [mapId(s.id), s.seed]));
   const ranked = [...qualifiers].sort((a, b) => (seedOf[a.id] ?? Infinity) - (seedOf[b.id] ?? Infinity) || b.rating - a.rating || cmpId(a.id, b.id));
   const SEEDED = ranked.map((q, i) => ({ ...q, seed: seedOf[q.id] ?? i + 1 }));
   const bySeedId = Object.fromEntries(SEEDED.map((q) => [q.id, q]));
-  const resolve = (x) => (x == null ? null : typeof x === 'object' ? (bySeedId[x.id] ?? { ...x }) : (bySeedId[x] ?? { id: x, name: 'TBD', nationality: 'un', seed: null, rating: 0 }));
+  const resolve = (x) => (x == null ? null : typeof x === 'object' ? (bySeedId[mapId(x.id)] ?? { ...x }) : (bySeedId[mapId(x)] ?? { id: x, name: 'TBD', nationality: 'un', seed: null, rating: 0 }));
   const src = cross?.BRACKET ?? cross?.result ?? {};
   const rounds = (src.rounds ?? []).map((round) => round.map((m) => {
     const a = resolve(m.a); const b = resolve(m.b);
@@ -670,16 +689,20 @@ const DEFAULT_WC_ROUNDS = [
 
 export function legacyWorldCup(cross, config) {
   const ev = config?.cross?.worldCup ?? CROSS_EVENTS.worldCup;
-  const QUALIFIERS = (cross?.QUALIFIERS ?? cross?.qualifiers ?? []).map((q) => ({ ...q }));
+  const { rows: QUALIFIERS, mapId } = legacyQualifiers(cross?.QUALIFIERS ?? cross?.qualifiers);
   const SQUADS = QUALIFIERS.reduce((acc, q) => { (acc[q.nationality] ||= []).push(q); return acc; }, {});
   const src = cross?.RESULT ?? cross?.result ?? {};
-  const rounds = (src.rounds ?? []).map((r) => ({ id: r.id, name: r.name, inspiredBy: r.inspiredBy ?? '', order: r.order ?? [], pointsAwarded: r.pointsAwarded ?? {} }));
+  const rounds = (src.rounds ?? []).map((r) => ({
+    id: r.id, name: r.name, inspiredBy: r.inspiredBy ?? '',
+    order: (r.order ?? []).map((x) => (typeof x === 'object' && x ? { ...x, id: mapId(x.id) } : mapId(x))),
+    pointsAwarded: Object.fromEntries(Object.entries(r.pointsAwarded ?? {}).map(([id, v]) => [mapId(id), v])),
+  }));
   const ROUNDS_META = (rounds.length ? rounds : DEFAULT_WC_ROUNDS).map(({ id, name, inspiredBy }) => ({ id, name, inspiredBy }));
 
   // Golden driver: recompute from rounds so the totals always match pointsAwarded.
   const pts = Object.fromEntries(QUALIFIERS.map((q) => [q.id, 0]));
   for (const r of rounds) for (const [id, v] of Object.entries(r.pointsAwarded)) pts[id] = (pts[id] ?? 0) + v;
-  const order = (src.goldenDriverStandings ?? []).map((row) => (typeof row === 'object' ? row.id : row));
+  const order = (src.goldenDriverStandings ?? []).map((row) => mapId(typeof row === 'object' ? row.id : row));
   const rank = Object.fromEntries(order.map((id, i) => [id, i]));
   const goldenDriverStandings = QUALIFIERS
     .map((q) => ({ ...q, points: pts[q.id] ?? 0 }))

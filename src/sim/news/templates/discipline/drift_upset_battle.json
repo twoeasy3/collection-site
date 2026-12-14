@@ -35,7 +35,7 @@
     },
     {
       "id": "drift_upset_battle.h.004",
-      "t": "{driver.last} beats the odds and {rival.last} at {venue.name}",
+      "t": "{driver.last} beats the odds and {rival.last} at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -327,7 +327,7 @@
   "ledes": [
     {
       "id": "drift_upset_battle.l.001",
-      "t": "{driver.name} knocked out the higher-seeded {rival.name} in a tandem battle at {venue.name}, the biggest upset of round {round} in the {league.name}.",
+      "t": "{driver.name} knocked out the higher-seeded {rival.name} in a tandem battle at the {venue.name}, the biggest upset of round {round} in the {league.name}.",
       "tones": [
         "neutral"
       ],
@@ -337,7 +337,7 @@
     },
     {
       "id": "drift_upset_battle.l.002",
-      "t": "Seeded well below {rival.name} after qualifying, {driver.name} won their battle at {venue.name} by {gap} and moved on through the bracket.",
+      "t": "Seeded well below {rival.name} after qualifying, {driver.name} won their battle at the {venue.name} by {gap} and moved on through the bracket.",
       "tones": [
         "neutral"
       ],
@@ -347,7 +347,7 @@
     },
     {
       "id": "drift_upset_battle.l.003",
-      "t": "{driver.name} ({team.name}) caused an upset at {venue.name}, beating {rival.name} despite starting the bracket from a much lower seed.",
+      "t": "{driver.name} ({team.name}) caused an upset at the {venue.name}, beating {rival.name} despite starting the bracket from a much lower seed.",
       "tones": [
         "neutral"
       ],
@@ -357,7 +357,7 @@
     },
     {
       "id": "drift_upset_battle.l.004",
-      "t": "The bracket at {venue.name} lost one of its favourites early when {driver.name} beat {rival.name} in their tandem.",
+      "t": "The bracket at the {venue.name} lost one of its favourites early when {driver.name} beat {rival.name} in their tandem.",
       "tones": [
         "neutral"
       ],
@@ -367,7 +367,7 @@
     },
     {
       "id": "drift_upset_battle.l.005",
-      "t": "Qualifying suggested {rival.name} would cruise through, but {driver.name} had other ideas and won their battle at {venue.name}.",
+      "t": "Qualifying suggested {rival.name} would cruise through, but {driver.name} had other ideas and won their battle at the {venue.name}.",
       "tones": [
         "neutral"
       ],
@@ -377,7 +377,7 @@
     },
     {
       "id": "drift_upset_battle.l.006",
-      "t": "{driver.name} produced the upset of the round at {venue.name}, out-chasing and out-leading the higher-seeded {rival.name}.",
+      "t": "{driver.name} produced the upset of the round at the {venue.name}, out-chasing and out-leading the higher-seeded {rival.name}.",
       "tones": [
         "neutral",
         "hype"
@@ -388,7 +388,7 @@
     },
     {
       "id": "drift_upset_battle.l.007",
-      "t": "{driver.name} came into the bracket at {venue.name} as an outsider and left {rival.name} in a cloud of tyre smoke, winning their battle by {gap}.",
+      "t": "{driver.name} came into the bracket at the {venue.name} as an outsider and left {rival.name} in a cloud of tyre smoke, winning their battle by {gap}.",
       "tones": [
         "hype"
       ],
@@ -398,7 +398,7 @@
     },
     {
       "id": "drift_upset_battle.l.008",
-      "t": "Fearless on the lead run, glued to the door on the chase: {driver.name} produced the drive of {driver.his} career so far to beat {rival.name} at {venue.name}.",
+      "t": "Fearless on the lead run, glued to the door on the chase: {driver.name} produced the drive of {driver.his} career so far to beat {rival.name} at the {venue.name}.",
       "tones": [
         "hype"
       ],
@@ -418,7 +418,7 @@
     },
     {
       "id": "drift_upset_battle.l.010",
-      "t": "Nobody gave {driver.name} much of a chance against {rival.name} at {venue.name}. Two runs later, the higher seed was out.",
+      "t": "Nobody gave {driver.name} much of a chance against {rival.name} at the {venue.name}. Two runs later, the higher seed was out.",
       "tones": [
         "dramatic"
       ],
@@ -428,7 +428,7 @@
     },
     {
       "id": "drift_upset_battle.l.011",
-      "t": "{driver.name} hung on to the door of {rival.name} through every transition at {venue.name}, then led clean and wide to complete one of the upsets of the season.",
+      "t": "{driver.name} hung on to the door of {rival.name} through every transition at the {venue.name}, then led clean and wide to complete one of the upsets of the season.",
       "tones": [
         "dramatic"
       ],
@@ -438,7 +438,7 @@
     },
     {
       "id": "drift_upset_battle.l.012",
-      "t": "One battle, one shock: {driver.name} beat {rival.name} by {gap} and blew the {league.short} bracket at {venue.name} wide open.",
+      "t": "One battle, one shock: {driver.name} beat {rival.name} by {gap} and blew the {league.short} bracket at the {venue.name} wide open.",
       "tones": [
         "dramatic"
       ],
@@ -448,7 +448,7 @@
     },
     {
       "id": "drift_upset_battle.l.013",
-      "t": "{rival.name} arrived at {venue.name} as one of the top seeds and left early, beaten by {driver.name} after a chase run the judges did not like.",
+      "t": "{rival.name} arrived at the {venue.name} as one of the top seeds and left early, beaten by {driver.name} after a chase run the judges did not like.",
       "tones": [
         "critical"
       ],
@@ -458,7 +458,7 @@
     },
     {
       "id": "drift_upset_battle.l.014",
-      "t": "A lower seed was not supposed to trouble {rival.name}. {driver.name} did more than trouble {driver.his} opponent at {venue.name}, winning their tandem outright.",
+      "t": "A lower seed was not supposed to trouble {rival.name}. {driver.name} did more than trouble {driver.his} opponent at the {venue.name}, winning their tandem outright.",
       "tones": [
         "critical"
       ],
@@ -468,7 +468,7 @@
     },
     {
       "id": "drift_upset_battle.l.015",
-      "t": "Too much caution on the lead run cost {rival.name} dearly at {venue.name}, where {driver.name} took the battle and the upset.",
+      "t": "Too much caution on the lead run cost {rival.name} dearly at the {venue.name}, where {driver.name} took the battle and the upset.",
       "tones": [
         "critical"
       ],
@@ -488,7 +488,7 @@
     },
     {
       "id": "drift_upset_battle.l.017",
-      "t": "{driver.name} came to {venue.name} as a lower seed and is leaving as the reason several fantasy brackets now need rewriting.",
+      "t": "{driver.name} came to the {venue.name} as a lower seed and is leaving as the reason several fantasy brackets now need rewriting.",
       "tones": [
         "wry"
       ],
@@ -508,7 +508,7 @@
     },
     {
       "id": "drift_upset_battle.l.019",
-      "t": "It was a quiet walk back to the paddock for {rival.name} after defeat to {driver.name}, a result few at {venue.name} had seen coming.",
+      "t": "It was a quiet walk back to the paddock for {rival.name} after defeat to {driver.name}, a result few at the {venue.name} had seen coming.",
       "tones": [
         "somber"
       ],
@@ -518,7 +518,7 @@
     },
     {
       "id": "drift_upset_battle.l.020",
-      "t": "Is {driver.name} ready to make a habit of this? The lower seed beat {rival.name} at {venue.name}, and the rest of the {league.short} bracket has noticed.",
+      "t": "Is {driver.name} ready to make a habit of this? The lower seed beat {rival.name} at the {venue.name}, and the rest of the {league.short} bracket has noticed.",
       "tones": [
         "speculative"
       ],
@@ -528,7 +528,7 @@
     },
     {
       "id": "drift_upset_battle.l.021",
-      "t": "The upset by {driver.name} over {rival.name} at {venue.name} raises a fair question: was the qualifying order wrong, or did the bracket just do what brackets do?",
+      "t": "The upset by {driver.name} over {rival.name} at the {venue.name} raises a fair question: was the qualifying order wrong, or did the bracket just do what brackets do?",
       "tones": [
         "speculative"
       ],
@@ -538,7 +538,7 @@
     },
     {
       "id": "drift_upset_battle.l.022",
-      "t": "{driver.name} beat the higher-seeded {rival.name} at {venue.name} in a battle decided by {gap}.",
+      "t": "{driver.name} beat the higher-seeded {rival.name} at the {venue.name} in a battle decided by {gap}.",
       "tones": [
         "neutral",
         "somber"
@@ -549,7 +549,7 @@
     },
     {
       "id": "drift_upset_battle.l.023",
-      "t": "Lower seeds rarely beat {rival.name}, but {driver.name} managed it at {venue.name} with a pair of clean, committed runs.",
+      "t": "Lower seeds rarely beat {rival.name}, but {driver.name} managed it at the {venue.name} with a pair of clean, committed runs.",
       "tones": [
         "neutral",
         "critical"
@@ -560,7 +560,7 @@
     },
     {
       "id": "drift_upset_battle.l.024",
-      "t": "The battle went to the underdog: {driver.name} knocked out {rival.name} at {venue.name} after two tight runs.",
+      "t": "The battle went to the underdog: {driver.name} knocked out {rival.name} at the {venue.name} after two tight runs.",
       "tones": [
         "neutral",
         "dramatic"
@@ -571,7 +571,7 @@
     },
     {
       "id": "drift_upset_battle.l.025",
-      "t": "If seedings were destiny, {rival.name} would still be in the bracket at {venue.name}. Instead {driver.name} is through and grinning.",
+      "t": "If seedings were destiny, {rival.name} would still be in the bracket at the {venue.name}. Instead {driver.name} is through and grinning.",
       "tones": [
         "hype",
         "wry"
@@ -582,7 +582,7 @@
     },
     {
       "id": "drift_upset_battle.l.026",
-      "t": "Seeded {driver.seed.ord} after qualifying, {driver.name} beat the {rival.seed.ord}-seeded {rival.name} at {venue.name} to cause the upset of round {round}.",
+      "t": "Seeded {driver.seed.ord} after qualifying, {driver.name} beat the {rival.seed.ord}-seeded {rival.name} at the {venue.name} to cause the upset of round {round}.",
       "tones": [
         "neutral"
       ],
@@ -592,7 +592,7 @@
     },
     {
       "id": "drift_upset_battle.l.027",
-      "t": "The {driver.seed.ord} seed against the {rival.seed.ord} was supposed to be a formality. {driver.name} turned it into the battle of the day at {venue.name}, beating {rival.name} by {gap}.",
+      "t": "The {driver.seed.ord} seed against the {rival.seed.ord} was supposed to be a formality. {driver.name} turned it into the battle of the day at the {venue.name}, beating {rival.name} by {gap}.",
       "tones": [
         "hype",
         "dramatic"
@@ -603,7 +603,7 @@
     },
     {
       "id": "drift_upset_battle.l.028",
-      "t": "The lead changed hands on the judges' cards from one run to the next, and when the call came, it was {driver.name}, not {rival.name}, who went through at {venue.name}.",
+      "t": "The lead changed hands on the judges' cards from one run to the next, and when the call came, it was {driver.name}, not {rival.name}, who went through at the {venue.name}.",
       "tones": [
         "dramatic"
       ],

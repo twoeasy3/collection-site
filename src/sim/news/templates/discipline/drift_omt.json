@@ -287,7 +287,7 @@
   "ledes": [
     {
       "id": "drift_omt.l.001",
-      "t": "{driver.name} beat {rival.name} in a one-more-time battle at {venue.name}, after the judges could not separate the pair over the first two runs.",
+      "t": "{driver.name} beat {rival.name} in a one-more-time battle at the {venue.name}, after the judges could not separate the pair over the first two runs.",
       "tones": [
         "neutral"
       ],
@@ -307,7 +307,7 @@
     },
     {
       "id": "drift_omt.l.003",
-      "t": "A one-more-time call at {venue.name} sent {driver.name} and {rival.name} back to the start line, with {driver.last} taking the decision at the second attempt.",
+      "t": "A one-more-time call at the {venue.name} sent {driver.name} and {rival.name} back to the start line, with {driver.last} taking the decision at the second attempt.",
       "tones": [
         "neutral"
       ],
@@ -317,7 +317,7 @@
     },
     {
       "id": "drift_omt.l.004",
-      "t": "{driver.name} ({team.name}) progressed at {venue.name} after a one-more-time battle against {rival.name}, winning the rerun by {gap}.",
+      "t": "{driver.name} ({team.name}) progressed at the {venue.name} after a one-more-time battle against {rival.name}, winning the rerun by {gap}.",
       "tones": [
         "neutral"
       ],
@@ -337,7 +337,7 @@
     },
     {
       "id": "drift_omt.l.006",
-      "t": "{driver.name} advanced at {venue.name} on the strength of the rerun, beating {rival.name} after the original tandem ended level.",
+      "t": "{driver.name} advanced at the {venue.name} on the strength of the rerun, beating {rival.name} after the original tandem ended level.",
       "tones": [
         "neutral"
       ],
@@ -347,7 +347,7 @@
     },
     {
       "id": "drift_omt.l.007",
-      "t": "{driver.name} found a little more angle and a little more proximity on the rerun to edge {rival.name} after an OMT call at {venue.name}.",
+      "t": "{driver.name} found a little more angle and a little more proximity on the rerun to edge {rival.name} after an OMT call at the {venue.name}.",
       "tones": [
         "neutral",
         "hype"
@@ -358,7 +358,7 @@
     },
     {
       "id": "drift_omt.l.008",
-      "t": "Two tandems, four runs and a great deal of smoke later, {driver.name} was declared the winner over {rival.name} at {venue.name}.",
+      "t": "Two tandems, four runs and a great deal of smoke later, {driver.name} was declared the winner over {rival.name} at the {venue.name}.",
       "tones": [
         "neutral",
         "wry"
@@ -369,7 +369,7 @@
     },
     {
       "id": "drift_omt.l.009",
-      "t": "{driver.name} and {rival.name} put on the show of the day at {venue.name}, trading inches of door-to-door smoke over four runs before {driver.last} got the nod.",
+      "t": "{driver.name} and {rival.name} put on the show of the day at the {venue.name}, trading inches of door-to-door smoke over four runs before {driver.last} got the nod.",
       "tones": [
         "hype"
       ],
@@ -389,7 +389,7 @@
     },
     {
       "id": "drift_omt.l.011",
-      "t": "Smoke, angle and absolutely no backing off: {driver.name} won a breathless OMT against {rival.name} at {venue.name}.",
+      "t": "Smoke, angle and absolutely no backing off: {driver.name} won a breathless OMT against {rival.name} at the {venue.name}.",
       "tones": [
         "hype"
       ],
@@ -399,7 +399,7 @@
     },
     {
       "id": "drift_omt.l.012",
-      "t": "It took a rerun, but {driver.name} is through: a fearless lead run and a tight chase gave {driver.him} the edge over {rival.name} at {venue.name}.",
+      "t": "It took a rerun, but {driver.name} is through: a fearless lead run and a tight chase gave {driver.him} the edge over {rival.name} at the {venue.name}.",
       "tones": [
         "hype",
         "dramatic"
@@ -420,7 +420,7 @@
     },
     {
       "id": "drift_omt.l.014",
-      "t": "Four runs, two drivers and one place in the next round: {driver.name} edged {rival.name} at {venue.name} after the judges sent them back for one more time.",
+      "t": "Four runs, two drivers and one place in the next round: {driver.name} edged {rival.name} at the {venue.name} after the judges sent them back for one more time.",
       "tones": [
         "dramatic"
       ],
@@ -450,7 +450,7 @@
     },
     {
       "id": "drift_omt.l.017",
-      "t": "Neither {driver.name} nor {rival.name} did enough to win the first battle outright at {venue.name}, and the rerun was hardly a classic either, with {driver.last} squeezing through.",
+      "t": "Neither {driver.name} nor {rival.name} did enough to win the first battle outright at the {venue.name}, and the rerun was hardly a classic either, with {driver.last} squeezing through.",
       "tones": [
         "critical"
       ],
@@ -470,7 +470,7 @@
     },
     {
       "id": "drift_omt.l.019",
-      "t": "{driver.name} won the rerun at {venue.name}, though it was a scrappy first tandem from both drivers that forced the OMT in the first place.",
+      "t": "{driver.name} won the rerun at the {venue.name}, though it was a scrappy first tandem from both drivers that forced the OMT in the first place.",
       "tones": [
         "critical"
       ],
@@ -490,7 +490,7 @@
     },
     {
       "id": "drift_omt.l.021",
-      "t": "{driver.name} and {rival.name} used up a fair amount of rubber and patience at {venue.name}, needing one more time before {driver.last} finally went through.",
+      "t": "{driver.name} and {rival.name} used up a fair amount of rubber and patience at the {venue.name}, needing one more time before {driver.last} finally went through.",
       "tones": [
         "wry"
       ],
@@ -500,7 +500,7 @@
     },
     {
       "id": "drift_omt.l.022",
-      "t": "{rival.name} could hardly have done more at {venue.name}, matching {driver.name} over two runs and pushing again in the OMT, only to fall short by {gap}.",
+      "t": "{rival.name} could hardly have done more at the {venue.name}, matching {driver.name} over two runs and pushing again in the OMT, only to fall short by {gap}.",
       "tones": [
         "somber"
       ],
@@ -520,7 +520,7 @@
     },
     {
       "id": "drift_omt.l.024",
-      "t": "{driver.name} went through after an OMT with {rival.name} at {venue.name}. Whether four hard runs leave {driver.him} sharper or spent for the next battle is the open question.",
+      "t": "{driver.name} went through after an OMT with {rival.name} at the {venue.name}. Whether four hard runs leave {driver.him} sharper or spent for the next battle is the open question.",
       "tones": [
         "speculative"
       ],
@@ -530,7 +530,7 @@
     },
     {
       "id": "drift_omt.l.025",
-      "t": "Can {driver.name} carry the momentum of a one-more-time win over {rival.name} through the rest of the bracket at {venue.name}?",
+      "t": "Can {driver.name} carry the momentum of a one-more-time win over {rival.name} through the rest of the bracket at the {venue.name}?",
       "tones": [
         "speculative"
       ],
@@ -540,7 +540,7 @@
     },
     {
       "id": "drift_omt.l.026",
-      "t": "The {league.short} bracket at {venue.name} may yet be decided by that OMT: {driver.name} beat {rival.name} in it, and nobody else has had to work as hard to get through.",
+      "t": "The {league.short} bracket at the {venue.name} may yet be decided by that OMT: {driver.name} beat {rival.name} in it, and nobody else has had to work as hard to get through.",
       "tones": [
         "speculative",
         "neutral"

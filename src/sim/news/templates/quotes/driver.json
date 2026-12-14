@@ -8,7 +8,7 @@
     {"id":"driver.q.005","t":"We said at the start of the year we could do this, and people laughed. Nobody is laughing now","sentiment":"elated"},
     {"id":"driver.q.006","t":"Days like this make all the early alarms and long drives home worth it","sentiment":"elated"},
     {"id":"driver.q.007","t":"I'm trying to look calm on the outside, but inside I'm jumping up and down like a little kid","sentiment":"elated"},
-    {"id":"driver.q.008","t":"Winning at {venue.name} is special. I'll be smiling about this one for a long time","sentiment":"elated"},
+    {"id":"driver.q.008","t":"Winning at the {venue.name} is special. I'll be smiling about this one for a long time","sentiment":"elated"},
     {"id":"driver.q.009","t":"Pure joy. There's no other way to describe it","sentiment":"elated"},
     {"id":"driver.q.010","t":"The whole crew deserves a holiday, and the first round of lemonade is on me","sentiment":"elated","needs":["venue"]},
     {"id":"driver.q.011","t":"When everything clicks like that, even the stopwatch feels like it's on your side","sentiment":"elated","needs":["venue"]},

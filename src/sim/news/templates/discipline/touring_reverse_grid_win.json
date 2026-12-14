@@ -15,7 +15,7 @@
     },
     {
       "id": "touring_reverse_grid_win.h.002",
-      "t": "From {grid.ord} on the grid, {driver.last} takes Race 2 at {venue.name}",
+      "t": "From {grid.ord} on the grid, {driver.last} takes Race 2 at the {venue.name}",
       "tones": [
         "neutral"
       ],
@@ -334,7 +334,7 @@
   "ledes": [
     {
       "id": "touring_reverse_grid_win.l.001",
-      "t": "{driver.name} won the reverse-grid Race 2 at {venue.name} from {grid.ord} on the grid, giving {team.name} victory in round {round} of the {league.name}.",
+      "t": "{driver.name} won the reverse-grid Race 2 at the {venue.name} from {grid.ord} on the grid, giving {team.name} victory in round {round} of the {league.name}.",
       "tones": [
         "neutral"
       ],
@@ -344,7 +344,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.002",
-      "t": "Starting {grid.ord} after the Race 1 top eight was inverted, {driver.name} worked through the pack to win the second race of round {round} at {venue.name}.",
+      "t": "Starting {grid.ord} after the Race 1 top eight was inverted, {driver.name} worked through the pack to win the second race of round {round} at the {venue.name}.",
       "tones": [
         "neutral"
       ],
@@ -354,7 +354,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.003",
-      "t": "{driver.name} made the reverse grid work in {driver.his} favour at {venue.name}, climbing from {grid.ord} to take Race 2 for {team.name}.",
+      "t": "{driver.name} made the reverse grid work in {driver.his} favour at the {venue.name}, climbing from {grid.ord} to take Race 2 for {team.name}.",
       "tones": [
         "neutral",
         "hype"
@@ -365,7 +365,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.004",
-      "t": "The second {league.short} race at {venue.name} went to {driver.name}, who started {grid.ord} and crossed the line {gap} ahead of {rival.name}.",
+      "t": "The second {league.short} race at the {venue.name} went to {driver.name}, who started {grid.ord} and crossed the line {gap} ahead of {rival.name}.",
       "tones": [
         "neutral"
       ],
@@ -375,7 +375,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.005",
-      "t": "Round {round} of the {league.name} ended with {driver.name} on top in the reverse-grid race, a recovery from {grid.ord} on the grid at {venue.name}.",
+      "t": "Round {round} of the {league.name} ended with {driver.name} on top in the reverse-grid race, a recovery from {grid.ord} on the grid at the {venue.name}.",
       "tones": [
         "neutral"
       ],
@@ -385,7 +385,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.006",
-      "t": "{team.name} took the second race at {venue.name} as {driver.name} turned {grid.ord} on the grid into a win.",
+      "t": "{team.name} took the second race at the {venue.name} as {driver.name} turned {grid.ord} on the grid into a win.",
       "tones": [
         "neutral"
       ],
@@ -395,7 +395,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.007",
-      "t": "{driver.name} ({team.short}) won Race 2 at {venue.name} from {grid.ord} on the grid, a tidy drive that stayed clear of the trouble around {driver.him}.",
+      "t": "{driver.name} ({team.short}) won Race 2 at the {venue.name} from {grid.ord} on the grid, a tidy drive that stayed clear of the trouble around {driver.him}.",
       "tones": [
         "neutral",
         "somber"
@@ -406,7 +406,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.008",
-      "t": "{driver.name} started Race 2 at {venue.name} in {grid.ord} and finished it in first, which is very much the right way round.",
+      "t": "{driver.name} started Race 2 at the {venue.name} in {grid.ord} and finished it in first, which is very much the right way round.",
       "tones": [
         "neutral",
         "wry"
@@ -417,7 +417,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.009",
-      "t": "{driver.name} was in irresistible form in Race 2 at {venue.name}, picking off car after car from {grid.ord} on the grid before taking the flag for {team.name}.",
+      "t": "{driver.name} was in irresistible form in Race 2 at the {venue.name}, picking off car after car from {grid.ord} on the grid before taking the flag for {team.name}.",
       "tones": [
         "hype"
       ],
@@ -427,7 +427,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.010",
-      "t": "Bumpers, elbows and a lot of nerve: {driver.name} picked {driver.his} way through from {grid.ord} to win the reverse-grid race at {venue.name}.",
+      "t": "Bumpers, elbows and a lot of nerve: {driver.name} picked {driver.his} way through from {grid.ord} to win the reverse-grid race at the {venue.name}.",
       "tones": [
         "hype"
       ],
@@ -437,7 +437,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.011",
-      "t": "Lap after lap {driver.name} found a gap where there seemed to be none, and by the flag {driver.he} had turned {grid.ord} on the grid into victory at {venue.name}.",
+      "t": "Lap after lap {driver.name} found a gap where there seemed to be none, and by the flag {driver.he} had turned {grid.ord} on the grid into victory at the {venue.name}.",
       "tones": [
         "hype",
         "dramatic"
@@ -448,7 +448,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.012",
-      "t": "{driver.name} was the star of round {round}: a scything reverse-grid drive from {grid.ord} that had the whole {team.name} garage celebrating at {venue.name}.",
+      "t": "{driver.name} was the star of round {round}: a scything reverse-grid drive from {grid.ord} that had the whole {team.name} garage celebrating at the {venue.name}.",
       "tones": [
         "hype"
       ],
@@ -458,7 +458,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.013",
-      "t": "Race 2 at {venue.name} was a [[brawl|scramble|free-for-all]] from the first corner, and {driver.name} came out of it in front after starting {grid.ord}.",
+      "t": "Race 2 at the {venue.name} was a [[brawl|scramble|free-for-all]] from the first corner, and {driver.name} came out of it in front after starting {grid.ord}.",
       "tones": [
         "dramatic"
       ],
@@ -468,7 +468,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.014",
-      "t": "{driver.name} held off a late charge from {rival.name} to win Race 2 at {venue.name} by {gap}, completing a climb from {grid.ord} on the reverse grid.",
+      "t": "{driver.name} held off a late charge from {rival.name} to win Race 2 at the {venue.name} by {gap}, completing a climb from {grid.ord} on the reverse grid.",
       "tones": [
         "dramatic"
       ],
@@ -478,7 +478,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.015",
-      "t": "Three-wide into the first braking zone, contact through the opening sequence, a scramble for every inch: Race 2 at {venue.name} had it all, and {driver.name} came through from {grid.ord} to win.",
+      "t": "Three-wide into the first braking zone, contact through the opening sequence, a scramble for every inch: Race 2 at the {venue.name} had it all, and {driver.name} came through from {grid.ord} to win.",
       "tones": [
         "dramatic"
       ],
@@ -488,7 +488,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.016",
-      "t": "The reverse grid did exactly what it was designed to do at {venue.name}, and the cars at the front made a mess of it, leaving {driver.name} to win Race 2 from {grid.ord}.",
+      "t": "The reverse grid did exactly what it was designed to do at the {venue.name}, and the cars at the front made a mess of it, leaving {driver.name} to win Race 2 from {grid.ord}.",
       "tones": [
         "critical"
       ],
@@ -498,7 +498,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.017",
-      "t": "{driver.name} won Race 2 at {venue.name} from {grid.ord}, though the result owed as much to clumsy driving ahead as to {driver.his} own pace.",
+      "t": "{driver.name} won Race 2 at the {venue.name} from {grid.ord}, though the result owed as much to clumsy driving ahead as to {driver.his} own pace.",
       "tones": [
         "critical"
       ],
@@ -508,7 +508,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.018",
-      "t": "Race 2 at {venue.name} featured more [[bent panels|door rubbing|bodywork damage]] than clean passing, and {driver.name}, from {grid.ord}, was the one left standing.",
+      "t": "Race 2 at the {venue.name} featured more [[bent panels|door rubbing|bodywork damage]] than clean passing, and {driver.name}, from {grid.ord}, was the one left standing.",
       "tones": [
         "critical"
       ],
@@ -518,7 +518,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.019",
-      "t": "Inverting the grid is supposed to make life hard for the quick drivers. {driver.name} won Race 2 at {venue.name} from {grid.ord} anyway.",
+      "t": "Inverting the grid is supposed to make life hard for the quick drivers. {driver.name} won Race 2 at the {venue.name} from {grid.ord} anyway.",
       "tones": [
         "wry"
       ],
@@ -528,7 +528,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.020",
-      "t": "{driver.name} spent Race 2 at {venue.name} politely declining to stay where the reverse grid had put {driver.him}, and finished it on the top step.",
+      "t": "{driver.name} spent Race 2 at the {venue.name} politely declining to stay where the reverse grid had put {driver.him}, and finished it on the top step.",
       "tones": [
         "wry"
       ],
@@ -538,7 +538,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.021",
-      "t": "In a subdued paddock at {venue.name}, {driver.name} took a measured Race 2 victory from {grid.ord} on the grid for {team.name}.",
+      "t": "In a subdued paddock at the {venue.name}, {driver.name} took a measured Race 2 victory from {grid.ord} on the grid for {team.name}.",
       "tones": [
         "somber"
       ],
@@ -548,7 +548,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.022",
-      "t": "There was little celebration from {driver.name} after Race 2 at {venue.name}, a long and attritional win from {grid.ord} that {driver.he} called simply a job done.",
+      "t": "There was little celebration from {driver.name} after Race 2 at the {venue.name}, a long and attritional win from {grid.ord} that {driver.he} called simply a job done.",
       "tones": [
         "somber"
       ],
@@ -558,7 +558,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.023",
-      "t": "The win from {grid.ord} by {driver.name} in Race 2 at {venue.name} has the {league.short} paddock wondering whether {team.name} has found something.",
+      "t": "The win from {grid.ord} by {driver.name} in Race 2 at the {venue.name} has the {league.short} paddock wondering whether {team.name} has found something.",
       "tones": [
         "speculative"
       ],
@@ -568,7 +568,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.024",
-      "t": "Was it the reverse grid, or is {driver.name} simply getting faster? {driver.He} won Race 2 at {venue.name} from {grid.ord}, and that question will follow {driver.him} to the next round.",
+      "t": "Was it the reverse grid, or is {driver.name} simply getting faster? {driver.He} won Race 2 at the {venue.name} from {grid.ord}, and that question will follow {driver.him} to the next round.",
       "tones": [
         "speculative"
       ],
@@ -578,7 +578,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.025",
-      "t": "If {driver.name} can win from {grid.ord} at {venue.name}, the rest of the {league.short} field may need to rethink what counts as a safe lead.",
+      "t": "If {driver.name} can win from {grid.ord} at the {venue.name}, the rest of the {league.short} field may need to rethink what counts as a safe lead.",
       "tones": [
         "speculative"
       ],
@@ -588,7 +588,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.026",
-      "t": "With the top eight inverted for Race 2, {driver.name} lined up {grid.ord} at {venue.name} and came away with the win.",
+      "t": "With the top eight inverted for Race 2, {driver.name} lined up {grid.ord} at the {venue.name} and came away with the win.",
       "tones": [
         "neutral"
       ],
@@ -598,7 +598,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.027",
-      "t": "Standing water, a crowded inverted grid and almost no visibility in the spray: {driver.name} came through all of it from {grid.ord} to win Race 2 at {venue.name}.",
+      "t": "Standing water, a crowded inverted grid and almost no visibility in the spray: {driver.name} came through all of it from {grid.ord} to win Race 2 at the {venue.name}.",
       "tones": [
         "neutral",
         "hype",
@@ -615,7 +615,7 @@
     },
     {
       "id": "touring_reverse_grid_win.l.028",
-      "t": "A wet Race 2 at {venue.name} caught out several of the front-row starters, and {driver.name} picked through the wreckage from {grid.ord} to win.",
+      "t": "A wet Race 2 at the {venue.name} caught out several of the front-row starters, and {driver.name} picked through the wreckage from {grid.ord} to win.",
       "tones": [
         "neutral",
         "critical"

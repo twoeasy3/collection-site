@@ -32,6 +32,31 @@ const LAST_RESORT = Object.freeze({ headlines: 'Paddock notebook', ledes: 'The p
 const PERSON_ROOTS = ['driver', 'rival', 'teammate', 'codriver', 'replacement', 'leader'];
 const TEAM_ROOTS = ['team', 'from_team', 'to_team', 'rival_team'];
 
+// ---- quote suitability (T9 news-quality pass): a quote must match the story, not just its sentiment.
+// Quotes carry no topic tag, so contract / staying / injury talk is recognised from the text and allowed only on
+// events where it makes sense (e.g. no "signing on for another chapter here" under a team one-two or a buyout).
+const QUOTE_TOPICS = Object.freeze([
+  // staying with the current team: renewals and sagas that end with the driver staying
+  { re: /another chapter here|signing on for|\bstay(?:ing)? (?:here|put|with (?:us|this team))\b/i,
+    ok: (type) => type === 'renewal' || type === 'saga_end_stays' || type === 'contract_rebel' },
+  // the speaker's team holds the contract (fending off interest)
+  { re: /under contract with us/i,
+    ok: (type) => ['rumour_linked', 'bid_rejected', 'saga_update', 'saga_end_stays', 'counter_offer', 'contract_rebel', 'renewal'].includes(type) },
+  // generic contract / deal talk: market stories only
+  { re: /\bcontracts?\b|\bsign(?:ed|ing|s)?\b|\brenew(?:al|ed|ing)?\b|\bnew deal\b|\bextension\b|\bmy manager\b/i,
+    ok: (type) => MARKET_FAMILIES.includes(familyOf(type)) },
+  // injuries, medical and crash-safety talk: misfortune stories only
+  { re: /\binjur(?:y|ies|ed)\b|\bhospital\b|\bmedical\b|\bunharmed\b|\bwalked away\b|\bsafety measures\b|\brehab/i,
+    ok: (type) => familyOf(type) === 'misfortune' || type === 'dnf_crash' || type === 'rivalry_flashpoint' },
+]);
+
+/** true when a quote template's content suits the event type (sentiment/needs/disc are checked by `eligible`). */
+export function quoteSuits(tpl, eventType) {
+  const text = (tpl && tpl.t) || '';
+  for (const topic of QUOTE_TOPICS) if (topic.re.test(text) && !topic.ok(eventType)) return false;
+  return true;
+}
+
 /** Accepts TEMPLATES, the module namespace ({ TEMPLATES } / { default }), or a partial object. */
 export function normalizeTemplates(t) {
   const src = t && (t.TEMPLATES || (t.default && t.default.events ? t.default : t));
@@ -202,10 +227,11 @@ export function composeItem(event, { world = {}, templates, memory, base, day, s
       const qs = speakerSlots(slots, speaker);
       if (isPresent(qs['speaker.name'])) {
         const qctx = { discipline, tier, slots: qs, tone: null, sentiments: sentimentsFor(event, speaker), speaker };
-        let pool = eligible(file.quotes, qctx);
+        const suits = (t) => quoteSuits(t, event.type);
+        let pool = eligible(file.quotes, qctx).filter(suits);
         let poolKey = `${event.type}|quotes|${discKey}`;
-        if (!pool.length) { pool = eligible(T.quotes[speaker] && T.quotes[speaker].quotes, qctx); poolKey = `quotes:${speaker}|quotes|${discKey}`; }
-        if (!pool.length) { pool = eligible(fb.quotes, qctx); poolKey = `_fallback|quotes|${discKey}`; }
+        if (!pool.length) { pool = eligible(T.quotes[speaker] && T.quotes[speaker].quotes, qctx).filter(suits); poolKey = `quotes:${speaker}|quotes|${discKey}`; }
+        if (!pool.length) { pool = eligible(fb.quotes, qctx).filter(suits); poolKey = `_fallback|quotes|${discKey}`; }
         const tpl = chooseTemplate(pool, { poolKey, leadEntity: lead, day, stampEntity: false }, memory, qrng);
         if (tpl) {
           try {

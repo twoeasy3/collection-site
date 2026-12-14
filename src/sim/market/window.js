@@ -39,7 +39,7 @@ import { decide, utility } from './decide.js';
 
 export const MARKET = {
   BIDS_PER_DAY: 1, BIDS_DEADLINE: 2, RUMOURS_MAX: 3, FALSE_RUMOUR_P: 0.3,
-  ROOKIES_MIN: 8, ROOKIES_EXTRA: 4, ROOKIE_CODRIVERS: 2,
+  ROOKIES_MIN: 8, ROOKIES_EXTRA: 2, ROOKIE_CODRIVERS: 2,
   ROOKIE: { skillMean: 34, skillSd: 6, minAge: 16, maxAge: 20, tier: 4 },
   RESERVE_PROMOTE_MARGIN: 2, RELEGATION_RELEASE_AMBITION: 0.75,
 };
@@ -405,6 +405,8 @@ function retirementsIn(world, d, season, opts) {
   for (const pid of sortedIds(world.people)) {
     const p = world.people[pid];
     if (p.role !== 'driver' || p.primary !== d) continue;
+    // unsigned free agents walking away are not replaced by rookies (T9: keeps the FA pool bounded)
+    if (p.retireReason === 'unsigned') continue;
     if (p.retiring || (p.status === 'retired' && p.retiredSeason === season)) n++;
   }
   return n;
