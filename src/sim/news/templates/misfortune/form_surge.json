@@ -96,7 +96,7 @@
     },
     {
       "id": "form_surge.h.008",
-      "t": "Form rises for {driver.last} at {team.short}",
+      "t": "Form rises for {driver.last} at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -262,7 +262,7 @@
     },
     {
       "id": "form_surge.l.003",
-      "t": "{driver.name} has strung together a run of strong results, and the {team.short} driver is outperforming the car.",
+      "t": "{driver.name} has strung together a run of strong results, and the {team.name} driver is outperforming the car.",
       "tones": [
         "neutral",
         "hype",
@@ -326,7 +326,7 @@
     },
     {
       "id": "form_surge.l.007",
-      "t": "{driver.name}, {driver.age}, is driving with real confidence, consistently finishing higher than the {team.short} car's pace suggests.",
+      "t": "{driver.name}, {driver.age}, is driving with real confidence, consistently finishing higher than the {team.name} car's pace suggests.",
       "tones": [
         "neutral",
         "hype",
@@ -354,13 +354,12 @@
       ],
       "needs": [
         "driver",
-        "discipline",
         "discipline.lower"
       ]
     },
     {
       "id": "form_surge.l.009",
-      "t": "{driver.name} is on fire. The {team.short} driver keeps beating cars that, on paper, should be faster.",
+      "t": "{driver.name} is on fire. The {team.name} driver keeps beating cars that, on paper, should be faster.",
       "tones": [
         "hype"
       ],

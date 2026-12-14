@@ -5,7 +5,7 @@
   "headlines": [
     {
       "id": "standin_debut.h.001",
-      "t": "{driver.last} called up as stand-in at {team.short}",
+      "t": "{driver.last} called up as stand-in at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "id": "standin_debut.h.002",
-      "t": "Stand-in deal for {driver.last} at {team.short}",
+      "t": "Stand-in deal for {driver.last} at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -61,7 +61,7 @@
     },
     {
       "id": "standin_debut.h.005",
-      "t": "{driver.last} steps in at {team.short}",
+      "t": "{driver.last} steps in at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -115,7 +115,7 @@
     },
     {
       "id": "standin_debut.h.009",
-      "t": "Opportunity knocks for {driver.last} at {team.short}",
+      "t": "Opportunity knocks for {driver.last} at {team.name}",
       "tones": [
         "hype"
       ],
@@ -142,7 +142,7 @@
     },
     {
       "id": "standin_debut.h.011",
-      "t": "Audition time: {driver.last} drives for {team.short}",
+      "t": "Audition time: {driver.last} drives for {team.name}",
       "tones": [
         "speculative"
       ],
@@ -156,7 +156,7 @@
     },
     {
       "id": "standin_debut.h.012",
-      "t": "Is {driver.last} the answer {team.short} needed?",
+      "t": "Is {driver.last} the answer {team.name} needed?",
       "tones": [
         "speculative"
       ],
@@ -209,7 +209,7 @@
     },
     {
       "id": "standin_debut.h.016",
-      "t": "Sofa swapped for a race seat: {driver.last} joins {team.short}",
+      "t": "Sofa swapped for a race seat: {driver.last} joins {team.name}",
       "tones": [
         "wry"
       ],
@@ -273,7 +273,7 @@
     },
     {
       "id": "standin_debut.l.003",
-      "t": "A short-notice call has put {driver.name} in a {team.short} car. The stand-in deal runs to the end of the season.",
+      "t": "A short-notice call has put {driver.name} in a {team.name} car. The stand-in deal runs to the end of the season.",
       "tones": [
         "neutral",
         "hype",

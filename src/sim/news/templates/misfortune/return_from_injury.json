@@ -18,7 +18,7 @@
     },
     {
       "id": "return_from_injury.h.002",
-      "t": "Back in the {team.short} car: {driver.last}",
+      "t": "Back in the {team.name} car: {driver.last}",
       "tones": [
         "neutral"
       ],
@@ -32,7 +32,7 @@
     },
     {
       "id": "return_from_injury.h.003",
-      "t": "Fit again, {driver.last} returns for {team.short}",
+      "t": "Fit again, {driver.last} returns for {team.name}",
       "tones": [
         "neutral"
       ],
@@ -72,7 +72,7 @@
     },
     {
       "id": "return_from_injury.h.006",
-      "t": "Recovery complete: {driver.last} rejoins {team.short}",
+      "t": "Recovery complete: {driver.last} rejoins {team.name}",
       "tones": [
         "neutral"
       ],
@@ -226,11 +226,16 @@
       ],
       "needs": [
         "driver"
-      ]
+      ],
+      "when": {
+        "kind": [
+          "injury"
+        ]
+      }
     },
     {
       "id": "return_from_injury.h.018",
-      "t": "What {driver.last}'s return means for {team.short}",
+      "t": "What {driver.last}'s return means for {team.name}",
       "tones": [
         "speculative"
       ],
@@ -241,6 +246,43 @@
         "driver",
         "team"
       ]
+    },
+    {
+      "id": "return_from_injury.h.019",
+      "t": "Illness behind {driver.last}, who returns for {team.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ],
+      "when": {
+        "kind": [
+          "illness"
+        ]
+      }
+    },
+    {
+      "id": "return_from_injury.h.020",
+      "t": "Bug beaten: {driver.last} is ready to race again",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ],
+      "when": {
+        "kind": [
+          "illness"
+        ]
+      }
     }
   ],
   "ledes": [
@@ -264,7 +306,7 @@
     },
     {
       "id": "return_from_injury.l.002",
-      "t": "After a spell on the sidelines, {driver.name} is back. The {team.short} driver has completed {driver.his} recovery and been cleared to race.",
+      "t": "After a spell on the sidelines, {driver.name} is back. The {team.name} driver has completed {driver.his} recovery and been cleared to race.",
       "tones": [
         "neutral",
         "hype",
@@ -294,11 +336,16 @@
       "needs": [
         "team",
         "driver"
-      ]
+      ],
+      "when": {
+        "kind": [
+          "injury"
+        ]
+      }
     },
     {
       "id": "return_from_injury.l.004",
-      "t": "Doctors have given {driver.name} the all-clear, ending a period out of action and returning the {team.short} line-up to full strength.",
+      "t": "{driver.name} has shaken off the illness that kept {driver.him} out and is back in the {team.name} car for the coming round.",
       "tones": [
         "neutral",
         "hype",
@@ -311,11 +358,16 @@
       "needs": [
         "driver",
         "team"
-      ]
+      ],
+      "when": {
+        "kind": [
+          "illness"
+        ]
+      }
     },
     {
       "id": "return_from_injury.l.005",
-      "t": "{driver.name} returns to racing after injury, rested, recovered and eager to make up for lost time.",
+      "t": "Fully recovered from illness, {driver.name} returns to the {league.name} with {team.name}.",
       "tones": [
         "neutral",
         "hype",
@@ -326,12 +378,19 @@
         "*"
       ],
       "needs": [
-        "driver"
-      ]
+        "driver",
+        "league",
+        "team"
+      ],
+      "when": {
+        "kind": [
+          "illness"
+        ]
+      }
     },
     {
       "id": "return_from_injury.l.006",
-      "t": "{driver.name} is fit to race again and will reclaim {driver.his} seat at {team.name} for the next round.",
+      "t": "Doctors have given {driver.name} the all-clear, ending a period out of action and returning the {team.name} line-up to full strength.",
       "tones": [
         "neutral",
         "hype",
@@ -348,6 +407,44 @@
     },
     {
       "id": "return_from_injury.l.007",
+      "t": "{driver.name} returns to racing after injury, rested, recovered and eager to make up for lost time.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ],
+      "when": {
+        "kind": [
+          "injury"
+        ]
+      }
+    },
+    {
+      "id": "return_from_injury.l.008",
+      "t": "{driver.name} is fit to race again and will reclaim {driver.his} seat at {team.name} for the next round.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "team"
+      ]
+    },
+    {
+      "id": "return_from_injury.l.009",
       "t": "The wait is over: {driver.name} is fit again and back behind the wheel for {team.name}.",
       "tones": [
         "hype"
@@ -361,7 +458,7 @@
       ]
     },
     {
-      "id": "return_from_injury.l.008",
+      "id": "return_from_injury.l.010",
       "t": "{driver.name} is back, and the {driver.natAdj} driver sounds ready to hit the ground running in the {league.short}.",
       "tones": [
         "hype"
@@ -376,7 +473,7 @@
       ]
     },
     {
-      "id": "return_from_injury.l.009",
+      "id": "return_from_injury.l.011",
       "t": "Not long ago {driver.name} was watching from the sidelines. Now the {team.name} driver is back, cleared to race and determined to make up for the missed rounds.",
       "tones": [
         "dramatic"
@@ -390,8 +487,8 @@
       ]
     },
     {
-      "id": "return_from_injury.l.010",
-      "t": "{driver.name} returns from injury for the next round, though how quickly {driver.he} regains full rhythm remains to be seen.",
+      "id": "return_from_injury.l.012",
+      "t": "{driver.name} returns to action for the next round, though how quickly {driver.he} regains full rhythm remains to be seen.",
       "tones": [
         "speculative"
       ],
@@ -403,7 +500,7 @@
       ]
     },
     {
-      "id": "return_from_injury.l.011",
+      "id": "return_from_injury.l.013",
       "t": "The return of {driver.name} hands {team.name} a selection question: who makes way now that the regular is fit again?",
       "tones": [
         "speculative"
@@ -417,7 +514,7 @@
       ]
     },
     {
-      "id": "return_from_injury.l.012",
+      "id": "return_from_injury.l.014",
       "t": "{driver.name} is cleared to return and will be back on the stages with {team.name} at the next rally.",
       "tones": [
         "neutral",
@@ -434,8 +531,8 @@
       ]
     },
     {
-      "id": "return_from_injury.l.013",
-      "t": "{driver.name} rejoins the {team.name} crew for the next endurance round after recovering from injury.",
+      "id": "return_from_injury.l.015",
+      "t": "{driver.name} rejoins the {team.name} crew for the next endurance round after a spell out of action.",
       "tones": [
         "neutral",
         "hype",

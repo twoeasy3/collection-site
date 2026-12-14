@@ -18,7 +18,7 @@
     },
     {
       "id": "morale_crisis.h.002",
-      "t": "Tough times for {driver.last} at {team.short}",
+      "t": "Tough times for {driver.last} at {team.name}",
       "tones": [
         "somber"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "id": "morale_crisis.h.005",
-      "t": "Unhappy {driver.last} adds to {team.short} troubles",
+      "t": "Unhappy {driver.last} adds to {team.name} troubles",
       "tones": [
         "critical"
       ],
@@ -72,7 +72,7 @@
     },
     {
       "id": "morale_crisis.h.006",
-      "t": "The {driver.last} situation needs fixing at {team.short}",
+      "t": "The {driver.last} situation needs fixing at {team.name}",
       "tones": [
         "critical"
       ],
@@ -112,7 +112,7 @@
     },
     {
       "id": "morale_crisis.h.009",
-      "t": "Ready to walk away? {driver.last} unsettled at {team.short}",
+      "t": "Ready to walk away? {driver.last} unsettled at {team.name}",
       "tones": [
         "speculative"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "id": "morale_crisis.h.012",
-      "t": "Rift at {team.short}? {driver.last} said to be unhappy",
+      "t": "Rift at {team.name}? {driver.last} said to be unhappy",
       "tones": [
         "speculative"
       ],
@@ -237,7 +237,7 @@
     },
     {
       "id": "morale_crisis.l.002",
-      "t": "All is not well in the {driver.name} camp. The {team.short} driver has cut a frustrated figure in recent rounds.",
+      "t": "All is not well in the {driver.name} camp. The {team.name} driver has cut a frustrated figure in recent rounds.",
       "tones": [
         "neutral",
         "somber",
@@ -387,7 +387,7 @@
     },
     {
       "id": "morale_crisis.l.011",
-      "t": "{driver.name}'s unhappiness has sparked speculation that the {team.short} driver could look for a move when the transfer window opens.",
+      "t": "{driver.name}'s unhappiness has sparked speculation that the {team.name} driver could look for a move when the transfer window opens.",
       "tones": [
         "speculative"
       ],
@@ -446,7 +446,7 @@
     },
     {
       "id": "morale_crisis.d.002",
-      "t": "Senior figures at {team.short} have reportedly held talks with {driver.him}.",
+      "t": "Senior figures at {team.name} have reportedly held talks with {driver.him}.",
       "tones": [
         "neutral",
         "somber",

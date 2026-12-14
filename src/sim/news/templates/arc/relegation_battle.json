@@ -154,7 +154,7 @@
     },
     {
       "id": "relegation_battle.l.004",
-      "t": "{team.name} needs points, and soon: the team is on {team.points} and in the {league.name} drop zone.",
+      "t": "{team.name} needs points, and soon: the team is on {team.points} points and in the {league.name} drop zone.",
       "tones": [
         "neutral"
       ]

@@ -73,7 +73,7 @@
     },
     {
       "id": "dnf_mechanical.h.006",
-      "t": "Reliability bites at {team.short} as {driver.last} retires",
+      "t": "Reliability bites at {team.name} as {driver.last} retires",
       "tones": [
         "neutral"
       ],
@@ -180,7 +180,7 @@
     },
     {
       "id": "dnf_mechanical.h.014",
-      "t": "Another failure, another blank: {team.short} reliability under scrutiny",
+      "t": "Another failure, another blank: {team.name} reliability under scrutiny",
       "tones": [
         "critical"
       ],
@@ -193,7 +193,7 @@
     },
     {
       "id": "dnf_mechanical.h.015",
-      "t": "{driver.last} let down by fragile {team.short} machinery",
+      "t": "{driver.last} let down by fragile {team.name} machinery",
       "tones": [
         "critical"
       ],
@@ -207,7 +207,7 @@
     },
     {
       "id": "dnf_mechanical.h.016",
-      "t": "Questions for {team.short} after {driver.last} breakdown",
+      "t": "Questions for {team.name} after {driver.last} breakdown",
       "tones": [
         "critical"
       ],
@@ -235,7 +235,7 @@
     },
     {
       "id": "dnf_mechanical.h.018",
-      "t": "Hard questions in the {team.short} garage after {driver.last} retirement",
+      "t": "Hard questions in the {team.name} garage after {driver.last} retirement",
       "tones": [
         "critical"
       ],
@@ -328,7 +328,7 @@
     },
     {
       "id": "dnf_mechanical.h.025",
-      "t": "Hard day for {team.short} as {driver.last} stops",
+      "t": "Hard day for {team.name} as {driver.last} stops",
       "tones": [
         "somber"
       ],
@@ -383,7 +383,7 @@
     },
     {
       "id": "dnf_mechanical.h.029",
-      "t": "{driver.last} stops on track as {team.short} hydraulics fail",
+      "t": "{driver.last} stops on track as {team.name} hydraulics fail",
       "tones": [
         "dramatic"
       ],
@@ -410,7 +410,7 @@
     },
     {
       "id": "dnf_mechanical.h.031",
-      "t": "Reliability woes resurface at {team.short}: {driver.last} out of the grand prix",
+      "t": "Reliability woes resurface at {team.name}: {driver.last} out of the grand prix",
       "tones": [
         "critical"
       ],
@@ -450,7 +450,7 @@
     },
     {
       "id": "dnf_mechanical.h.034",
-      "t": "Long race ends early for {driver.last} and the {team.short} crew",
+      "t": "Long race ends early for {driver.last} and the {team.name} crew",
       "tones": [
         "dramatic"
       ],
@@ -464,7 +464,7 @@
     },
     {
       "id": "dnf_mechanical.h.035",
-      "t": "Stricken {team.short} car ends its race in the garage",
+      "t": "Stricken {team.name} car ends its race in the garage",
       "tones": [
         "neutral"
       ],
@@ -477,7 +477,7 @@
     },
     {
       "id": "dnf_mechanical.h.036",
-      "t": "Hours of work undone as the {team.short} car fails",
+      "t": "Hours of work undone as the {team.name} car fails",
       "tones": [
         "somber"
       ],
@@ -490,7 +490,7 @@
     },
     {
       "id": "dnf_mechanical.h.037",
-      "t": "Endurance finds the weak point in the {team.short} car",
+      "t": "Endurance finds the weak point in the {team.name} car",
       "tones": [
         "critical"
       ],
@@ -503,7 +503,7 @@
     },
     {
       "id": "dnf_mechanical.h.038",
-      "t": "The clock keeps running, the {team.short} car does not",
+      "t": "The clock keeps running, the {team.name} car does not",
       "tones": [
         "wry"
       ],
@@ -810,7 +810,7 @@
     },
     {
       "id": "dnf_mechanical.l.004",
-      "t": "There was no finish for {driver.name} at {venue.name}, where a failure on the {team.short} car forced {driver.him} to stop.",
+      "t": "There was no finish for {driver.name} at {venue.name}, where a failure on the {team.name} car forced {driver.him} to stop.",
       "tones": [
         "neutral",
         "critical",
@@ -827,7 +827,7 @@
     },
     {
       "id": "dnf_mechanical.l.005",
-      "t": "{driver.name} had been making steady progress when the car developed a fault, and the {team.short} driver had no choice but to retire.",
+      "t": "{driver.name} had been making steady progress when the car developed a fault, and the {team.name} driver had no choice but to retire.",
       "tones": [
         "neutral",
         "critical",
@@ -878,7 +878,7 @@
     },
     {
       "id": "dnf_mechanical.l.008",
-      "t": "The {league.short} field lost {driver.name} in round {round}, a mechanical failure ending the {team.short} driver's involvement at {venue.name}.",
+      "t": "The {league.short} field lost {driver.name} in round {round}, a mechanical failure ending the {team.name} driver's involvement at {venue.name}.",
       "tones": [
         "neutral",
         "critical",
@@ -961,7 +961,7 @@
     },
     {
       "id": "dnf_mechanical.l.013",
-      "t": "{driver.name} could only watch the warning lights flicker as a failure stopped {driver.his} {team.short} car at {venue.name}.",
+      "t": "{driver.name} could only watch the warning lights flicker as a failure stopped {driver.his} {team.name} car at {venue.name}.",
       "tones": [
         "dramatic"
       ],
@@ -991,7 +991,7 @@
     },
     {
       "id": "dnf_mechanical.l.015",
-      "t": "For the {team.short} engineers, {driver.name}'s retirement in round {round} is an uncomfortable reminder that speed means little without reliability.",
+      "t": "For the {team.name} engineers, {driver.name}'s retirement in round {round} is an uncomfortable reminder that speed means little without reliability.",
       "tones": [
         "critical"
       ],
@@ -1065,7 +1065,7 @@
     },
     {
       "id": "dnf_mechanical.l.020",
-      "t": "{driver.name} climbed out of the stricken {team.short} car at {venue.name} and walked back to the garage, a race of promise ended by a failure.",
+      "t": "{driver.name} climbed out of the stricken {team.name} car at {venue.name} and walked back to the garage, a race of promise ended by a failure.",
       "tones": [
         "somber"
       ],
@@ -1097,7 +1097,7 @@
     },
     {
       "id": "dnf_mechanical.l.022",
-      "t": "{driver.name} retired from round {round} after the {team.short} pit wall told {driver.him} to stop the car to prevent further damage.",
+      "t": "{driver.name} retired from round {round} after the {team.name} pit wall told {driver.him} to stop the car to prevent further damage.",
       "tones": [
         "neutral",
         "critical",
@@ -1132,7 +1132,7 @@
     },
     {
       "id": "dnf_mechanical.l.024",
-      "t": "{driver.name} was mid-stint when the {team.short} car developed a fault, and the long race at {venue.name} was over for the whole crew.",
+      "t": "{driver.name} was mid-stint when the {team.name} car developed a fault, and the long race at {venue.name} was over for the whole crew.",
       "tones": [
         "neutral",
         "critical",
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "dnf_mechanical.l.030",
-      "t": "{driver.name} was forced to withdraw from the battles at {venue.name} after the {team.short} car suffered a mechanical failure.",
+      "t": "{driver.name} was forced to withdraw from the battles at {venue.name} after the {team.name} car suffered a mechanical failure.",
       "tones": [
         "neutral",
         "critical",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": "dnf_mechanical.d.007",
-      "t": "The {team.short} crew offered no excuses, only a promise to find the root cause.",
+      "t": "The {team.name} crew offered no excuses, only a promise to find the root cause.",
       "tones": [
         "neutral",
         "dramatic",
@@ -1444,7 +1444,7 @@
     },
     {
       "id": "dnf_mechanical.d.013",
-      "t": "Reliability will be top of the agenda in the {team.short} debrief.",
+      "t": "Reliability will be top of the agenda in the {team.name} debrief.",
       "tones": [
         "neutral",
         "dramatic",

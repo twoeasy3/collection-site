@@ -19,14 +19,14 @@
     },
     {
       "id": "milestone.h.003",
-      "t": "{milestone} for {driver.last} at {venue.name}",
+      "t": "{milestone} for {driver.last} at {venue.short}",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "milestone.h.004",
-      "t": "Milestone day for {driver.last} at {venue.name}",
+      "t": "Milestone day for {driver.last} at {venue.short}",
       "tones": [
         "neutral"
       ]
@@ -82,7 +82,7 @@
     },
     {
       "id": "milestone.h.012",
-      "t": "A day to remember for {driver.last} at {venue.name}",
+      "t": "A day to remember for {driver.last} at {venue.short}",
       "tones": [
         "hype"
       ]
@@ -126,14 +126,14 @@
   "ledes": [
     {
       "id": "milestone.l.001",
-      "t": "{driver.name} reached {driver.his} {milestone} at {venue.name}, a landmark few in {discipline.lower} get to celebrate.",
+      "t": "{driver.name} reached {driver.his} {milestone} at {venue.short}, a landmark few in {discipline.lower} get to celebrate.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "milestone.l.002",
-      "t": "Round {round} at {venue.name} marked a milestone for {driver.name}: start number {starts}.",
+      "t": "Round {round} at {venue.short} marked a milestone for {driver.name}: start number {starts}.",
       "tones": [
         "neutral"
       ]
@@ -154,14 +154,14 @@
     },
     {
       "id": "milestone.l.005",
-      "t": "A milestone for {team.name}'s {driver.name}, who started for the {starts.ord} time at {venue.name}.",
+      "t": "A milestone for {team.name}'s {driver.name}, who started for the {starts.ord} time at {venue.short}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "milestone.l.006",
-      "t": "{driver.name}, {driver.age}, brought up {driver.his} {milestone} in round {round} at {venue.name}.",
+      "t": "{driver.name}, {driver.age}, brought up {driver.his} {milestone} in round {round} at {venue.short}.",
       "tones": [
         "neutral"
       ]
@@ -189,21 +189,21 @@
     },
     {
       "id": "milestone.l.010",
-      "t": "{starts} starts and still hungry: {driver.name} marked another landmark at {venue.name}.",
+      "t": "{starts} starts and still hungry: {driver.name} marked another landmark at {venue.short}.",
       "tones": [
         "hype"
       ]
     },
     {
       "id": "milestone.l.011",
-      "t": "Some careers are measured in longevity, others in wins. {driver.name} celebrated {driver.his} {milestone} at {venue.name}, and the list keeps growing.",
+      "t": "Some careers are measured in longevity, others in wins. {driver.name} celebrated {driver.his} {milestone} at {venue.short}, and the list keeps growing.",
       "tones": [
         "hype"
       ]
     },
     {
       "id": "milestone.l.012",
-      "t": "{driver.name} reached {starts} starts at {venue.name}. Someone, somewhere, has kept count of every one.",
+      "t": "{driver.name} reached {starts} starts at {venue.short}. Someone, somewhere, has kept count of every one.",
       "tones": [
         "wry"
       ]
@@ -234,7 +234,7 @@
     },
     {
       "id": "milestone.d.003",
-      "t": "The milestone came in round {round} at {venue.name}."
+      "t": "The milestone came in round {round} at {venue.short}."
     },
     {
       "id": "milestone.d.004",

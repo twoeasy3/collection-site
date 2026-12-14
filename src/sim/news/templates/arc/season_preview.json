@@ -146,7 +146,7 @@
   "ledes": [
     {
       "id": "season_preview.l.001",
-      "t": "The {year} {league.name} season gets under way {?venue: at {venue.name}} this week, and the title is wide open.",
+      "t": "The {year} {league.name} season gets under way {?venue: at {venue.short}} this week, and the title is wide open.",
       "tones": [
         "neutral"
       ]
@@ -237,7 +237,7 @@
     },
     {
       "id": "season_preview.l.014",
-      "t": "The {league.name} opens its {year} campaign {?venue: at {venue.name}} with {rounds.total} rounds on the calendar.",
+      "t": "The {league.name} opens its {year} campaign {?venue: at {venue.short}} with {rounds.total} rounds on the calendar.",
       "tones": [
         "neutral"
       ]
@@ -246,7 +246,7 @@
   "details": [
     {
       "id": "season_preview.d.001",
-      "t": "The calendar opens at {venue.name}."
+      "t": "The calendar opens with the {venue.name}."
     },
     {
       "id": "season_preview.d.002",

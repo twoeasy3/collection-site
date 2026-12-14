@@ -105,7 +105,7 @@
   "ledes": [
     {
       "id": "record_broken.l.001",
-      "t": "{driver.name} has set a new {league.name} record for {record} after round {round} at {venue.name}.",
+      "t": "{driver.name} has set a new {league.name} record for {record} after round {round} at {venue.short}.",
       "tones": [
         "neutral"
       ]
@@ -119,7 +119,7 @@
     },
     {
       "id": "record_broken.l.003",
-      "t": "A {league.name} record has fallen. {driver.name} set the new mark at {venue.name}.",
+      "t": "A {league.name} record has fallen. {driver.name} set the new mark at {venue.short}.",
       "tones": [
         "neutral"
       ]
@@ -161,7 +161,7 @@
     },
     {
       "id": "record_broken.l.009",
-      "t": "Records are made to be broken, and {driver.name} took that literally at {venue.name}.",
+      "t": "Records are made to be broken, and {driver.name} took that literally at {venue.short}.",
       "tones": [
         "wry"
       ]

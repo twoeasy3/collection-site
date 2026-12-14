@@ -44,7 +44,7 @@
     },
     {
       "id": "form_slump.h.004",
-      "t": "Slump deepens for {driver.last} at {team.short}",
+      "t": "Slump deepens for {driver.last} at {team.name}",
       "tones": [
         "critical"
       ],
@@ -58,7 +58,7 @@
     },
     {
       "id": "form_slump.h.005",
-      "t": "Underperforming {driver.last} tests {team.short} patience",
+      "t": "Underperforming {driver.last} tests {team.name} patience",
       "tones": [
         "critical"
       ],
@@ -112,7 +112,7 @@
     },
     {
       "id": "form_slump.h.009",
-      "t": "Lean spell for {driver.last} at {team.short}",
+      "t": "Lean spell for {driver.last} at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "id": "form_slump.h.012",
-      "t": "How long can {team.short} wait for {driver.last}?",
+      "t": "How long can {team.name} wait for {driver.last}?",
       "tones": [
         "speculative"
       ],
@@ -301,7 +301,7 @@
     },
     {
       "id": "form_slump.l.002",
-      "t": "Results have dried up for {driver.name}. The {team.short} driver has spent recent rounds well below {driver.his} usual level.",
+      "t": "Results have dried up for {driver.name}. The {team.name} driver has spent recent rounds well below {driver.his} usual level.",
       "tones": [
         "neutral",
         "critical",
@@ -351,7 +351,7 @@
     },
     {
       "id": "form_slump.l.005",
-      "t": "{driver.name} has struggled for pace and consistency in recent rounds, and the {team.short} garage is searching for answers.",
+      "t": "{driver.name} has struggled for pace and consistency in recent rounds, and the {team.name} garage is searching for answers.",
       "tones": [
         "neutral",
         "critical",
@@ -576,7 +576,7 @@
     },
     {
       "id": "form_slump.d.007",
-      "t": "Morale in the {team.short} camp is said to be under strain.",
+      "t": "Morale in the {team.name} camp is said to be under strain.",
       "tones": [
         "neutral",
         "critical",

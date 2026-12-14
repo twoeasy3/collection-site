@@ -26,7 +26,7 @@
     },
     {
       "id": "title_clinch.h.004",
-      "t": "{team.name}'s {driver.last} wraps up the championship at {venue.name}",
+      "t": "{team.name}'s {driver.last} wraps up the championship at {venue.short}",
       "tones": [
         "neutral"
       ]
@@ -89,7 +89,7 @@
     },
     {
       "id": "title_clinch.h.013",
-      "t": "{driver.last} seals the title at {venue.name}, and the {league.short} exhales",
+      "t": "{driver.last} seals the title at {venue.short}, and the {league.short} exhales",
       "tones": [
         "dramatic"
       ]
@@ -115,21 +115,21 @@
   "ledes": [
     {
       "id": "title_clinch.l.001",
-      "t": "{driver.name} has clinched the {league.name} title with {rounds.left} still to run, after round {round} at {venue.name} left {driver.him} out of reach.",
+      "t": "{driver.name} has clinched the {league.name} title with {rounds.left} still to run, after round {round} at {venue.short} left {driver.him} out of reach.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "title_clinch.l.002",
-      "t": "Round {round} at {venue.name} settled it: {driver.name} of {team.name} is the {year} {league.name} champion.",
+      "t": "Round {round} at {venue.short} settled it: {driver.name} of {team.name} is the {year} {league.name} champion.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "title_clinch.l.003",
-      "t": "{driver.name} is champion. A result at {venue.name} put {driver.him} beyond the reach of {rival.name}, who can no longer close the gap.",
+      "t": "{driver.name} is champion. A result at {venue.short} put {driver.him} beyond the reach of {rival.name}, who can no longer close the gap.",
       "tones": [
         "neutral"
       ]
@@ -143,14 +143,14 @@
     },
     {
       "id": "title_clinch.l.005",
-      "t": "The {league.name} title is decided early. {driver.name} sealed it at {venue.name}, {points.ahead} clear of {rival.name}.",
+      "t": "The {league.name} title is decided early. {driver.name} sealed it at {venue.short}, {points.ahead} clear of {rival.name}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "title_clinch.l.006",
-      "t": "What a season from {driver.name}! The {team.name} driver wrapped up the {league.name} title at {venue.name}, with rounds to spare.",
+      "t": "What a season from {driver.name}! The {team.name} driver wrapped up the {league.name} title at {venue.short}, with rounds to spare.",
       "tones": [
         "hype"
       ]
@@ -164,28 +164,28 @@
     },
     {
       "id": "title_clinch.l.008",
-      "t": "Champion, and with time to spare. {driver.name} put the {league.name} title out of reach at {venue.name}.",
+      "t": "Champion, and with time to spare. {driver.name} put the {league.name} title out of reach at {venue.short}.",
       "tones": [
         "hype"
       ]
     },
     {
       "id": "title_clinch.l.009",
-      "t": "For {rival.name}, the arithmetic finally ran out at {venue.name}. For {driver.name}, it means the {league.name} title.",
+      "t": "For {rival.name}, the arithmetic finally ran out at {venue.short}. For {driver.name}, it means the {league.name} title.",
       "tones": [
         "dramatic"
       ]
     },
     {
       "id": "title_clinch.l.010",
-      "t": "It came down to numbers at {venue.name}, and the numbers said {driver.name}. The {league.short} title is settled.",
+      "t": "It came down to numbers at {venue.short}, and the numbers said {driver.name}. The {league.short} title is settled.",
       "tones": [
         "dramatic"
       ]
     },
     {
       "id": "title_clinch.l.011",
-      "t": "{driver.name} needed one more strong result. {driver.He} got it at {venue.name}, and with it the {league.name} title.",
+      "t": "{driver.name} needed one more strong result. {driver.He} got it at {venue.short}, and with it the {league.name} title.",
       "tones": [
         "dramatic"
       ]

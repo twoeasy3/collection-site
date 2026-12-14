@@ -57,7 +57,7 @@
     },
     {
       "id": "injury.h.005",
-      "t": "{team.short} without {driver.last} as recovery begins",
+      "t": "{team.name} without {driver.last} as recovery begins",
       "tones": [
         "somber"
       ],
@@ -123,7 +123,7 @@
     },
     {
       "id": "injury.h.010",
-      "t": "Injury confirmed for {team.short} driver {driver.last}",
+      "t": "Injury confirmed for {team.name} driver {driver.last}",
       "tones": [
         "neutral"
       ],
@@ -176,7 +176,7 @@
     },
     {
       "id": "injury.h.014",
-      "t": "Options open at {team.short} while {driver.last} recovers",
+      "t": "Options open at {team.name} while {driver.last} recovers",
       "tones": [
         "speculative"
       ],
@@ -190,7 +190,7 @@
     },
     {
       "id": "injury.h.015",
-      "t": "Injury to {driver.last} opens a door at {team.short}",
+      "t": "Injury to {driver.last} opens a door at {team.name}",
       "tones": [
         "speculative"
       ],
@@ -252,7 +252,7 @@
     },
     {
       "id": "injury.l.003",
-      "t": "Doctors have advised {driver.name} to rest after an injury, and the {team.short} driver will sit out at least the next round.",
+      "t": "Doctors have advised {driver.name} to rest after an injury, and the {team.name} driver will sit out at least the next round.",
       "tones": [
         "neutral",
         "somber"
@@ -370,7 +370,7 @@
     },
     {
       "id": "injury.l.011",
-      "t": "With {driver.name} out injured, attention turns to who will take the wheel of the {team.short} car while {driver.he} recovers.",
+      "t": "With {driver.name} out injured, attention turns to who will take the wheel of the {team.name} car while {driver.he} recovers.",
       "tones": [
         "speculative"
       ],
@@ -535,6 +535,93 @@
       "needs": [
         "driver"
       ]
+    },
+    {
+      "id": "injury.d.009",
+      "t": "{driver.last} is expected to miss just one round.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver"
+      ],
+      "when": {
+        "rounds.out": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "injury.d.010",
+      "t": "Current estimates have {driver.last} out for {rounds.out} rounds.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "rounds.out"
+      ],
+      "when": {
+        "rounds.out": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "injury.d.011",
+      "t": "The team expects {driver.last} to be back within {rounds.out} rounds, all being well.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "rounds.out"
+      ],
+      "when": {
+        "rounds.out": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "injury.d.012",
+      "t": "A longer absence of around {rounds.out} rounds is expected, though the team says the recovery is on track.",
+      "tones": [
+        "neutral",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "rounds.out"
+      ],
+      "when": {
+        "rounds.out": [
+          4,
+          5
+        ]
+      }
     }
   ],
   "quotes": []

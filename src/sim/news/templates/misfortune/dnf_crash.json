@@ -101,7 +101,7 @@
     },
     {
       "id": "dnf_crash.h.008",
-      "t": "No finish for {team.short} as {driver.last} goes off",
+      "t": "No finish for {team.name} as {driver.last} goes off",
       "tones": [
         "neutral"
       ],
@@ -329,7 +329,7 @@
     },
     {
       "id": "dnf_crash.h.025",
-      "t": "A day to forget for {driver.last} and {team.short}",
+      "t": "A day to forget for {driver.last} and {team.name}",
       "tones": [
         "somber"
       ],
@@ -435,7 +435,7 @@
     },
     {
       "id": "dnf_crash.h.033",
-      "t": "{team.short} car out after {driver.last} accident",
+      "t": "{team.name} car out after {driver.last} accident",
       "tones": [
         "neutral"
       ],
@@ -449,7 +449,7 @@
     },
     {
       "id": "dnf_crash.h.034",
-      "t": "Crash in traffic ends the {team.short} race",
+      "t": "Crash in traffic ends the {team.name} race",
       "tones": [
         "dramatic"
       ],
@@ -462,7 +462,7 @@
     },
     {
       "id": "dnf_crash.h.035",
-      "t": "Caught out in traffic: {driver.last} and the {team.short} car retire",
+      "t": "Caught out in traffic: {driver.last} and the {team.name} car retire",
       "tones": [
         "neutral"
       ],
@@ -489,7 +489,7 @@
     },
     {
       "id": "dnf_crash.h.037",
-      "t": "Costly stint: {driver.last} crash ends {team.short} challenge",
+      "t": "Costly stint: {driver.last} crash ends {team.name} challenge",
       "tones": [
         "critical"
       ],
@@ -503,7 +503,7 @@
     },
     {
       "id": "dnf_crash.h.038",
-      "t": "{driver.last} shoulders the blame for {team.short} retirement",
+      "t": "{driver.last} shoulders the blame for {team.name} retirement",
       "tones": [
         "critical"
       ],
@@ -846,7 +846,7 @@
     },
     {
       "id": "dnf_crash.l.006",
-      "t": "{driver.name} was out of round {round} after an accident, the {team.short} car too damaged to continue.",
+      "t": "{driver.name} was out of round {round} after an accident, the {team.name} car too damaged to continue.",
       "tones": [
         "neutral",
         "critical",
@@ -1035,7 +1035,7 @@
     },
     {
       "id": "dnf_crash.l.018",
-      "t": "{driver.name} climbed from the damaged {team.short} car at {venue.name}, round {round} over well short of the finish.",
+      "t": "{driver.name} climbed from the damaged {team.name} car at {venue.name}, round {round} over well short of the finish.",
       "tones": [
         "somber"
       ],
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "dnf_crash.l.020",
-      "t": "A mistake under braking sent {driver.name} into the run-off at {venue.name}, and the {team.short} car was too damaged to continue the grand prix.",
+      "t": "A mistake under braking sent {driver.name} into the run-off at {venue.name}, and the {team.name} car was too damaged to continue the grand prix.",
       "tones": [
         "neutral",
         "critical",
@@ -1102,7 +1102,7 @@
     },
     {
       "id": "dnf_crash.l.022",
-      "t": "Caught out while negotiating traffic, {driver.name} went off at {venue.name} and the {team.short} entry was retired.",
+      "t": "Caught out while negotiating traffic, {driver.name} went off at {venue.name} and the {team.name} entry was retired.",
       "tones": [
         "neutral",
         "critical",
@@ -1284,7 +1284,7 @@
     },
     {
       "id": "dnf_crash.d.005",
-      "t": "The {team.short} mechanics face a busy few days rebuilding the car.",
+      "t": "The {team.name} mechanics face a busy few days rebuilding the car.",
       "tones": [
         "neutral",
         "dramatic",
@@ -1395,7 +1395,7 @@
     },
     {
       "id": "dnf_crash.d.012",
-      "t": "The {team.short} garage was quick to back its driver afterwards.",
+      "t": "The {team.name} garage was quick to back its driver afterwards.",
       "tones": [
         "neutral",
         "dramatic",

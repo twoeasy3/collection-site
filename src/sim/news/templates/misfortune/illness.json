@@ -57,7 +57,7 @@
     },
     {
       "id": "illness.h.005",
-      "t": "{team.short} without {driver.last} after illness",
+      "t": "{team.name} without {driver.last} after illness",
       "tones": [
         "neutral"
       ],
@@ -232,7 +232,7 @@
     },
     {
       "id": "illness.l.002",
-      "t": "Illness has ruled {driver.name} out of the coming round, with the {team.short} driver advised to rest and recover.",
+      "t": "Illness has ruled {driver.name} out of the coming round, with the {team.name} driver advised to rest and recover.",
       "tones": [
         "neutral",
         "somber"
@@ -276,7 +276,7 @@
     },
     {
       "id": "illness.l.005",
-      "t": "Doctors advised {driver.name} against racing after the {team.short} driver reported feeling unwell.",
+      "t": "Doctors advised {driver.name} against racing after the {team.name} driver reported feeling unwell.",
       "tones": [
         "neutral",
         "somber"
@@ -321,7 +321,7 @@
     },
     {
       "id": "illness.l.008",
-      "t": "{driver.name}'s season takes an unwelcome pause after illness forced the {team.short} driver to withdraw.",
+      "t": "{driver.name}'s season takes an unwelcome pause after illness forced the {team.name} driver to withdraw.",
       "tones": [
         "neutral",
         "somber"
@@ -503,6 +503,47 @@
       "needs": [
         "driver"
       ]
+    },
+    {
+      "id": "illness.d.008",
+      "t": "Only one round should be missed, according to the team.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "when": {
+        "rounds.out": [
+          1
+        ]
+      }
+    },
+    {
+      "id": "illness.d.009",
+      "t": "{driver.last} is expected to be out for {rounds.out} rounds.",
+      "tones": [
+        "neutral",
+        "somber",
+        "wry"
+      ],
+      "disc": [
+        "*"
+      ],
+      "needs": [
+        "driver",
+        "rounds.out"
+      ],
+      "when": {
+        "rounds.out": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
     }
   ],
   "quotes": []

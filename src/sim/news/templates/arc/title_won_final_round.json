@@ -19,7 +19,7 @@
     },
     {
       "id": "title_won_final_round.h.003",
-      "t": "Heartbreak for {rival.last} as {driver.last} takes the title at {venue.name}",
+      "t": "Heartbreak for {rival.last} as {driver.last} takes the title at {venue.short}",
       "tones": [
         "dramatic"
       ]
@@ -33,7 +33,7 @@
     },
     {
       "id": "title_won_final_round.h.005",
-      "t": "{driver.last} holds firm at {venue.name} to win the title",
+      "t": "{driver.last} holds firm at {venue.short} to win the title",
       "tones": [
         "dramatic"
       ]
@@ -54,7 +54,7 @@
     },
     {
       "id": "title_won_final_round.h.008",
-      "t": "{league.short} title goes to {driver.last} at {venue.name}",
+      "t": "{league.short} title goes to {driver.last} at {venue.short}",
       "tones": [
         "neutral"
       ]
@@ -115,14 +115,14 @@
   "ledes": [
     {
       "id": "title_won_final_round.l.001",
-      "t": "{driver.name} is the {year} {league.name} champion after the final round at {venue.name}, finishing {points.ahead} ahead of {rival.name}.",
+      "t": "{driver.name} is the {year} {league.name} champion after the final round at {venue.short}, finishing {points.ahead} ahead of {rival.name}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "title_won_final_round.l.002",
-      "t": "The {league.name} title was settled in the season's last round at {venue.name}, with {driver.name} edging {rival.name} by {points.ahead}.",
+      "t": "The {league.name} title was settled in the season's last round at {venue.short}, with {driver.name} edging {rival.name} by {points.ahead}.",
       "tones": [
         "neutral"
       ]
@@ -136,21 +136,21 @@
     },
     {
       "id": "title_won_final_round.l.004",
-      "t": "After a full season of competition, {driver.name} took the {league.name} title by {points.ahead} at {venue.name}.",
+      "t": "After a full season of competition, {driver.name} took the {league.name} title by {points.ahead} at {venue.short}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "title_won_final_round.l.005",
-      "t": "It went all the way to the final round, and at {venue.name} it fell {driver.name}'s way. {rival.name} missed out by {points.ahead}.",
+      "t": "It went all the way to the final round, and at {venue.short} it fell {driver.name}'s way. {rival.name} missed out by {points.ahead}.",
       "tones": [
         "dramatic"
       ]
     },
     {
       "id": "title_won_final_round.l.006",
-      "t": "{rival.name} arrived at {venue.name} with a chance. {driver.name} left with the title. The final margin: {points.ahead}.",
+      "t": "{rival.name} arrived at {venue.short} with a chance. {driver.name} left with the title. The final margin: {points.ahead}.",
       "tones": [
         "dramatic"
       ]
@@ -164,7 +164,7 @@
     },
     {
       "id": "title_won_final_round.l.008",
-      "t": "The season ended where the tension peaked: at {venue.name}, where {driver.name} beat {rival.name} to the {league.short} title by {points.ahead}.",
+      "t": "The season ended where the tension peaked: at {venue.short}, where {driver.name} beat {rival.name} to the {league.short} title by {points.ahead}.",
       "tones": [
         "dramatic"
       ]
@@ -178,14 +178,14 @@
     },
     {
       "id": "title_won_final_round.l.010",
-      "t": "What a way to win it. {driver.name} delivered at {venue.name} and takes the {league.short} title home.",
+      "t": "What a way to win it. {driver.name} delivered at {venue.short} and takes the {league.short} title home.",
       "tones": [
         "hype"
       ]
     },
     {
       "id": "title_won_final_round.l.011",
-      "t": "Under the most pressure of the year, {driver.name} produced the goods at {venue.name} to claim the {league.name} title.",
+      "t": "Under the most pressure of the year, {driver.name} produced the goods at {venue.short} to claim the {league.name} title.",
       "tones": [
         "hype"
       ]

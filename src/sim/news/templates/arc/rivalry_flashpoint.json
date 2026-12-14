@@ -5,7 +5,7 @@
   "headlines": [
     {
       "id": "rivalry_flashpoint.h.001",
-      "t": "{driver.last} and {rival.last}: the rivalry boils over at {venue.name}",
+      "t": "{driver.last} and {rival.last}: the rivalry boils over at {venue.short}",
       "tones": [
         "dramatic"
       ]
@@ -75,7 +75,7 @@
     },
     {
       "id": "rivalry_flashpoint.h.011",
-      "t": "Tension between {driver.last} and {rival.last} after {venue.name}",
+      "t": "Tension between {driver.last} and {rival.last} after {venue.short}",
       "tones": [
         "neutral"
       ]
@@ -126,14 +126,14 @@
   "ledes": [
     {
       "id": "rivalry_flashpoint.l.001",
-      "t": "The rivalry between {driver.name} and {rival.name} flared again in round {round} at {venue.name}.",
+      "t": "The rivalry between {driver.name} and {rival.name} flared again in round {round} at {venue.short}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "rivalry_flashpoint.l.002",
-      "t": "{driver.name} and {rival.name} left {venue.name} with very different views of what happened in round {round}.",
+      "t": "{driver.name} and {rival.name} left {venue.short} with very different views of what happened in round {round}.",
       "tones": [
         "neutral"
       ]
@@ -147,28 +147,28 @@
     },
     {
       "id": "rivalry_flashpoint.l.004",
-      "t": "The {league.short} paddock is talking about one thing after {venue.name}: {driver.name} versus {rival.name}.",
+      "t": "The {league.short} paddock is talking about one thing after {venue.short}: {driver.name} versus {rival.name}.",
       "tones": [
         "neutral"
       ]
     },
     {
       "id": "rivalry_flashpoint.l.005",
-      "t": "It was always going to happen. {driver.name} and {rival.name}, rivals all season, finally boiled over at {venue.name}.",
+      "t": "It was always going to happen. {driver.name} and {rival.name}, rivals all season, finally boiled over at {venue.short}.",
       "tones": [
         "dramatic"
       ]
     },
     {
       "id": "rivalry_flashpoint.l.006",
-      "t": "The fiercest rivalry in the {league.name} produced fresh sparks at {venue.name}, where {driver.name} and {rival.name} once again found themselves at odds.",
+      "t": "The fiercest rivalry in the {league.name} produced fresh sparks at {venue.short}, where {driver.name} and {rival.name} once again found themselves at odds.",
       "tones": [
         "dramatic"
       ]
     },
     {
       "id": "rivalry_flashpoint.l.007",
-      "t": "{driver.name} and {rival.name} have been circling each other all season. At {venue.name}, the tension finally spilled into the open.",
+      "t": "{driver.name} and {rival.name} have been circling each other all season. At {venue.short}, the tension finally spilled into the open.",
       "tones": [
         "dramatic"
       ]
@@ -182,7 +182,7 @@
     },
     {
       "id": "rivalry_flashpoint.l.009",
-      "t": "Both {driver.name} and {rival.name} left {venue.name} with questions to answer about how far a rivalry should go.",
+      "t": "Both {driver.name} and {rival.name} left {venue.short} with questions to answer about how far a rivalry should go.",
       "tones": [
         "critical"
       ]
@@ -203,14 +203,14 @@
     },
     {
       "id": "rivalry_flashpoint.l.012",
-      "t": "{driver.name} and {rival.name} found new ways to disagree at {venue.name}. Neither seemed short of material.",
+      "t": "{driver.name} and {rival.name} found new ways to disagree at {venue.short}. Neither seemed short of material.",
       "tones": [
         "wry"
       ]
     },
     {
       "id": "rivalry_flashpoint.l.013",
-      "t": "If {driver.name} and {rival.name} ever become team-mates, someone should sell tickets. For now, they are content to annoy each other at {venue.name}.",
+      "t": "If {driver.name} and {rival.name} ever become team-mates, someone should sell tickets. For now, they are content to annoy each other at {venue.short}.",
       "tones": [
         "wry"
       ]

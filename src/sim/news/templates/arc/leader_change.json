@@ -251,7 +251,7 @@
   "ledes": [
     {
       "id": "leader_change.l.001",
-      "t": "{driver.name} is the new leader of the {league.name} after round {round} at {venue.name}, {points.ahead} ahead of {rival.name}.",
+      "t": "{driver.name} is the new leader of the {league.name} after round {round} at {venue.short}, {points.ahead} ahead of {rival.name}.",
       "tones": [
         "neutral"
       ]
@@ -265,7 +265,7 @@
     },
     {
       "id": "leader_change.l.003",
-      "t": "The {league.name} has a new leader: {driver.name} moved {points.ahead} clear of {rival.name} at {venue.name}.",
+      "t": "The {league.name} has a new leader: {driver.name} moved {points.ahead} clear of {rival.name} at {venue.short}.",
       "tones": [
         "neutral"
       ]
@@ -293,7 +293,7 @@
     },
     {
       "id": "leader_change.l.007",
-      "t": "There is a new name at the top of the {league.name}. {driver.name} leads by {points.ahead} after the round at {venue.name}.",
+      "t": "There is a new name at the top of the {league.name}. {driver.name} leads by {points.ahead} after the round at {venue.short}.",
       "tones": [
         "neutral"
       ]
@@ -335,14 +335,14 @@
     },
     {
       "id": "leader_change.l.013",
-      "t": "{driver.name} is on a charge. The {team.name} driver swept past {rival.name} in the standings at {venue.name} and now leads the {league.name} by {points.ahead}.",
+      "t": "{driver.name} is on a charge. The {team.name} driver swept past {rival.name} in the standings at {venue.short} and now leads the {league.name} by {points.ahead}.",
       "tones": [
         "hype"
       ]
     },
     {
       "id": "leader_change.l.014",
-      "t": "What a run from {driver.name}! A haul of points at {venue.name} lifts {driver.him} to the top of the {league.name}.",
+      "t": "What a run from {driver.name}! A haul of points at {venue.short} lifts {driver.him} to the top of the {league.name}.",
       "tones": [
         "hype"
       ]
@@ -370,7 +370,7 @@
     },
     {
       "id": "leader_change.l.018",
-      "t": "The {league.name} lead changed hands at {venue.name}, where {rival.name} lost top spot and {driver.name} took it by {points.ahead}.",
+      "t": "The {league.name} lead changed hands at {venue.short}, where {rival.name} lost top spot and {driver.name} took it by {points.ahead}.",
       "tones": [
         "dramatic"
       ]
@@ -440,7 +440,7 @@
     },
     {
       "id": "leader_change.l.028",
-      "t": "{rival.name} gave up the {league.name} lead at {venue.name}, and {driver.name} wasted no time taking it.",
+      "t": "{rival.name} gave up the {league.name} lead at {venue.short}, and {driver.name} wasted no time taking it.",
       "tones": [
         "critical"
       ]
@@ -487,7 +487,7 @@
     },
     {
       "id": "leader_change.d.007",
-      "t": "Round {round} at {venue.name} proved to be the swing point."
+      "t": "Round {round} at {venue.short} proved to be the swing point."
     },
     {
       "id": "leader_change.d.008",

@@ -5,7 +5,7 @@
   "headlines": [
     {
       "id": "reserve_debut.h.001",
-      "t": "Reserve {driver.last} steps up at {team.short}",
+      "t": "Reserve {driver.last} steps up at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -33,7 +33,7 @@
     },
     {
       "id": "reserve_debut.h.003",
-      "t": "Promotion from reserve for {driver.last} at {team.short}",
+      "t": "Promotion from reserve for {driver.last} at {team.name}",
       "tones": [
         "neutral"
       ],
@@ -86,7 +86,7 @@
     },
     {
       "id": "reserve_debut.h.007",
-      "t": "Reserve no more: {driver.last} lines up for {team.short}",
+      "t": "Reserve no more: {driver.last} lines up for {team.name}",
       "tones": [
         "hype"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "id": "reserve_debut.h.012",
-      "t": "Is {driver.last} the future at {team.short}?",
+      "t": "Is {driver.last} the future at {team.name}?",
       "tones": [
         "speculative"
       ],
@@ -179,7 +179,7 @@
     },
     {
       "id": "reserve_debut.h.014",
-      "t": "No time to prepare as {driver.last} races for {team.short}",
+      "t": "No time to prepare as {driver.last} races for {team.name}",
       "tones": [
         "dramatic"
       ],
@@ -273,7 +273,7 @@
     },
     {
       "id": "reserve_debut.l.004",
-      "t": "The {team.short} reserve, {driver.name}, gets a race start with the regular driver unavailable.",
+      "t": "The {team.name} reserve, {driver.name}, gets a race start with the regular driver unavailable.",
       "tones": [
         "neutral",
         "hype",
