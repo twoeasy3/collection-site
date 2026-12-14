@@ -9,7 +9,10 @@ import staticSeed from '../../src/sim/seed/static-seed.json' with { type: 'json'
 import * as solaris from '../../src/racingLeague/solaris/data.js';
 import * as horizon from '../../src/racingLeague/horizon/data.js';
 import * as ridgeline from '../../src/racingLeague/ridgeline/data.js';
-import { COUNTRY_NAMES } from '../../src/racingLeague/hub/driverIndex.js';
+// Country codes the sim must have name pools for (kept inline so this test does not depend on UI files).
+const COUNTRY_NAMES = Object.fromEntries(
+  ['ar','at','au','be','br','ca','ch','cz','de','dk','eg','es','fi','fr','gb','ie','in','is','it','jp','ke','kr','mx','nl','no','nz','pl','pt','se','us','za','cn','pe','cl','co','hu'].map((c) => [c, c]),
+);
 
 import { DISCIPLINES, TIERS, ROSTER, LEAGUES, BASE_YEAR, BANNED_SHORT_CODES, leagueId } from '../../src/sim/config/universe.js';
 import { mulberry32 } from '../../src/sim/rng.js';
