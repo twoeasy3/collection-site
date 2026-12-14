@@ -10,6 +10,7 @@ import { PriceBadge } from './PriceScale';
 import StopForm from './StopForm';
 import DetailPanel from './DetailPanel';
 import CalendarPanel from './CalendarPanel';
+import StatsPanel from './StatsPanel';
 import { stopIcon, colorForStop, placingIcon } from './markerIcon';
 import { asVisitDates } from './visitDates';
 
@@ -114,6 +115,7 @@ function CoffeeRuns() {
   const [showLabels, setShowLabels] = useState(true);
   const [hideLunch, setHideLunch] = useState(false);
   const [sortBy, setSortBy] = useState('date');
+  const [sideView, setSideView] = useState('calendar');
   const [mapFullscreen, setMapFullscreen] = useState(false);
   const [bearing, setBearing] = useState(0);
   const [gestureActive, setGestureActive] = useState(false);
@@ -393,7 +395,16 @@ function CoffeeRuns() {
         </div>
 
         <div className="cr-calendar-col">
-          <CalendarPanel stops={stops} selectedId={selectedId} onSelectStop={focusStop} />
+          <div className="cr-stats-toggle">
+            {['calendar', 'stats'].map(v => (
+              <button key={v} className={sideView === v ? 'active' : ''} onClick={() => setSideView(v)}>
+                {v === 'calendar' ? 'Calendar' : 'Stats'}
+              </button>
+            ))}
+          </div>
+          {sideView === 'calendar'
+            ? <CalendarPanel stops={stops} selectedId={selectedId} onSelectStop={focusStop} />
+            : <StatsPanel stops={visibleStops} onSelectStop={focusStop} />}
         </div>
       </div>
 
