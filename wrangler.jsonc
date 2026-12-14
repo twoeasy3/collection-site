@@ -3,6 +3,9 @@
   "name": "collection-site",
   "main": "./src/worker.js",
   "compatibility_date": "2026-05-28",
+  "triggers": {
+    "crons": ["7 * * * *"]
+  },
   "observability": {
     "enabled": true
   },
