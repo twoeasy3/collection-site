@@ -1,0 +1,688 @@
+{
+  "event": "touring_ballast_leader_win",
+  "family": "discipline",
+  "frequency": "M",
+  "headlines": [
+    {
+      "id": "touring_ballast_leader_win.h.001",
+      "t": "{driver.last} wins at {venue.short} despite carrying {kg} kg of ballast",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.002",
+      "t": "Leader {driver.last} wins with {kg} kg on board at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.003",
+      "t": "{kg} kg heavier, {driver.last} still takes victory at {venue.name}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "kg",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.004",
+      "t": "{driver.last} stretches {driver.his} lead with a ballasted win at {venue.short}",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.005",
+      "t": "{driver.last} [[defies|beats]] the ballast and the field at {venue.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.006",
+      "t": "Unstoppable {driver.last} hauls {kg} kg to the top step",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.007",
+      "t": "Title leader {driver.last} answers the ballast with a statement win",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.008",
+      "t": "{driver.last} makes {kg} kg look like nothing at {venue.short}",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.009",
+      "t": "Weight? What weight? {driver.last} wins with {kg} kg on board",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.010",
+      "t": "The ballast was supposed to slow {driver.last} down. About that",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.011",
+      "t": "{driver.last} adds {kg} kg, subtracts the opposition",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.012",
+      "t": "{driver.last} wins carrying {kg} kg; rivals check their own scales",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.013",
+      "t": "Ballast fails to slow {driver.last} as {league.short} rivals [[come up short|fall flat]]",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "league"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.014",
+      "t": "Chasing pack has no answer, even with {driver.last} carrying {kg} kg",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.015",
+      "t": "Questions for the chasers after ballasted {driver.last} wins at {venue.short}",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.016",
+      "t": "Is success ballast doing its job? {driver.last} wins with {kg} kg aboard",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.017",
+      "t": "Can anyone stop {driver.last}? Leader wins with {kg} kg aboard",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.018",
+      "t": "If {kg} kg can't stop {driver.last}, what can?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "kg",
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.019",
+      "t": "Ballasted win puts {driver.last} on course for the title, or does it?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.h.020",
+      "t": "What happens when the ballast comes off {driver.last}?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    }
+  ],
+  "ledes": [
+    {
+      "id": "touring_ballast_leader_win.l.001",
+      "t": "Championship leader {driver.name} carried {kg} kg of success ballast and still won at {venue.name}, a result that tightens {driver.his} grip on the {league.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg",
+        "venue",
+        "league"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.002",
+      "t": "{driver.name} ({team.name}) won round {round} of the {league.name} at {venue.name} despite running with {kg} kg of ballast as the series leader.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "team",
+        "round",
+        "league",
+        "venue",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.003",
+      "t": "Success ballast is meant to drag the leader back to the pack. At {venue.name}, {driver.name} won with {kg} kg on board.",
+      "tones": [
+        "neutral",
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.004",
+      "t": "The heaviest car on the grid crossed the line first at {venue.name}, where {driver.name} won with {kg} kg of ballast for {team.name}.",
+      "tones": [
+        "neutral"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "kg",
+        "team"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.005",
+      "t": "{driver.name} made light work of a {kg} kg handicap at {venue.name}, winning for {team.name} and stretching {driver.his} championship lead.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "kg",
+        "venue",
+        "team"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.006",
+      "t": "Ballast, pressure, a hungry field behind: none of it mattered to {driver.name}, who won at {venue.name} with {kg} kg aboard.",
+      "tones": [
+        "hype"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.007",
+      "t": "{driver.name} leads the {league.short} for a reason. Carrying {kg} kg at {venue.name}, {driver.he} still beat {rival.name} to the flag by {gap}.",
+      "tones": [
+        "hype",
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "league",
+        "kg",
+        "venue",
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.008",
+      "t": "Somebody may want to check the scales at {venue.name}. {driver.name} won there carrying {kg} kg of success ballast.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.009",
+      "t": "{driver.name} spent the weekend at {venue.name} lugging {kg} kg of lead around and won anyway, which seems a little unfair on everyone else.",
+      "tones": [
+        "wry"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.010",
+      "t": "The ballast system has one job, and at {venue.name} it did not do it: {driver.name} won with {kg} kg on board while the chasing pack faltered.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.011",
+      "t": "{driver.name} won at {venue.name} with {kg} kg of ballast, and the drivers behind in the standings will have to explain how a car that heavy got away.",
+      "tones": [
+        "critical"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "kg"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.012",
+      "t": "The win for {driver.name} at {venue.name}, with {kg} kg on board, raises an awkward question for the {league.short} field: what happens when the ballast comes off?",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver",
+        "venue",
+        "kg",
+        "league"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.013",
+      "t": "With {kg} kg of ballast and the series lead, {driver.name} won at {venue.name}. The rest of the grid is already wondering how much of a title fight is left.",
+      "tones": [
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "kg",
+        "driver",
+        "venue"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.l.014",
+      "t": "Pressed by {rival.name} lap after lap and carrying {kg} kg, {driver.name} held on to win at {venue.name} by {gap}.",
+      "tones": [
+        "dramatic"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "rival",
+        "kg",
+        "driver",
+        "venue",
+        "gap"
+      ]
+    }
+  ],
+  "details": [
+    {
+      "id": "touring_ballast_leader_win.d.001",
+      "t": "Ballast in the {league.short} follows the standings: 51 kg for the leader, falling by 6 kg per place to 3 kg for ninth.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "league"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.002",
+      "t": "There is no ballast in the final round, so the handicap on {driver.last} will not last forever.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.003",
+      "t": "{driver.last} leads the standings with {driver.points} points.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.004",
+      "t": "{rival.name} finished {gap} behind in second.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "rival",
+        "gap"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.005",
+      "t": "{team.name} will carry the maximum weight again next time out, with {driver.last} still on top of the table.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "team",
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.006",
+      "t": "Engineers at {team.short} reworked the set-up around the extra weight, and {team.principal} praised the effort.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "team"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.007",
+      "t": "Extra weight costs time everywhere, but it hurts most under braking and over the kerbs, and {driver.last} seemed to lose very little in either.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "driver"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.008",
+      "t": "It was round {round} of the {season.label} campaign.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "critical",
+        "wry",
+        "somber",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "round",
+        "season.label"
+      ]
+    },
+    {
+      "id": "touring_ballast_leader_win.d.009",
+      "t": "Grip levels shifted through the weekend at {venue.short}, and {driver.last} adapted to them faster than anyone else.",
+      "tones": [
+        "neutral",
+        "hype",
+        "dramatic",
+        "wry",
+        "speculative"
+      ],
+      "disc": [
+        "touring"
+      ],
+      "needs": [
+        "venue",
+        "driver"
+      ]
+    }
+  ],
+  "quotes": []
+}
