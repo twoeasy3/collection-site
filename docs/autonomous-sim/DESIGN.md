@@ -1343,3 +1343,25 @@ T0 ─┬─► T1..T5 (engines) ─┐
 - **Salaries and budgets.** A T1 top team with prestige 90 has 400·1.24 = 496 k Cr. Two value-95 stars cost 2·82.6 = 165, so T1 is not budget-bound. A T4 team with prestige 10 has 15·0.76 = 11.4, and three value-45 drivers (2.8 each) cost 8.4, so it can afford one value-60 (7.7) only by skimping elsewhere. Lower tiers cannot hoard stars. ✓.
 - **Cross-discipline plausibility.** A 90-skill rally star moving to touring (SIM 0.55) starts at 90 − 30·0.45 = 76.5, minus adaptation 6 = 70.5 effective on debut, against a T1 touring mean of about 80. A T1 team would only bid with a good projection, so most crossovers land in T2. The ceiling of 92 − 15·0.45 ≈ 85 makes them stars after about 16 starts (1 − 0.96¹⁶ ≈ 48% of the gap closed per season, while the adaptation penalty decays as e^(−16/8) ≈ 0.14 → ~0.8). This gives the target 1–15% cross-discipline share of signings.
 - **Population.** About 580 seats. Retirements are about 6–8% per season (age ≥ 34 hazard plus forced plus low-skill) ≈ 35–45, against rookies of 5 × ≥ 8 + 2 ≈ 42 or more, and unsigned FAs retire after 3 windows. The population stays stable within ±15%, which T9 verifies.
+
+---
+
+## T0 clarifications
+
+Binding additions and precisions made while landing T0. They are additive: no §3 contract changed.
+
+1. **`npm run test:sim`** is `node --no-warnings --import ./tests/sim/register.mjs --test 'tests/sim/**/*.test.mjs'`. On Node 22, `--test tests/sim/` treats the directory as a module and fails with `ERR_UNSUPPORTED_DIR_IMPORT`. Name test files `tests/sim/*.test.mjs`.
+2. **`prebuild`** runs `scripts/sim/build-template-index.mjs` only if that file exists, and propagates its exit code. Until T11 lands it does nothing, so `npm run build` keeps working.
+3. **`engines/index.js`** exports `ENGINES` (`{ gp, endurance, rally, touring, drift }`, the module namespaces) and `getEngine(d)`. It statically imports `./gp.js` … `./drift.js`, so it will not load until all five of T1–T5 have landed. Until then, use `STUB_ENGINES` / `makeStubEngine(d)` from `engines/_stub.js` (same shape), or accept an injected `engines` map (T9: `opts.engines ?? ENGINES` is recommended).
+4. **Extra `config/universe.js` exports** (everything is deep-frozen, so copy before mutating):
+   - constants: `TIERS = [1,2,3,4]`, `ROUNDS_PER_SEASON = 16`, `INAUGURAL_LABEL`, `BANNED_SHORT_CODES`, `ENTRANT_KIND`, `ENDURANCE_CLASSES = ['Prototype','GT']`, `AGE_EVERY_N_SEASONS = 1`
+   - registry: `LEAGUES` (20 rows `{ id, discipline, tier, name, short, tierKind }` in canonical order), `LEAGUE_BY_ID`, `parseLeagueId(id)`, `leagueName(d,t)`, `leagueShort(d,t)`
+   - labels: `toRoman(n)`, `crossSeasonLabel(eventId, season)` (`'Edition IV · 2031'` for CL season 0). `seasonLabel` returns `'Inaugural Trials · <year>'` whenever `season + seasonOffset ≤ 0`.
+   - clock: `cycleDay(day)`, `seasonOfDay(day)`, `seasonStartDay(season)`, `roundOfCycleDay(cd)` (null on non-race days), `roundDayIndex(season, round)`, `phaseOfCycleDay(cd)`. Day 0 (bootstrap) is cycle day 28 of season 0, so its phase is `offseason`.
+5. **`Venue`** gains the optional `weather: 'wet'|'dry'` field that §3.8 touring uses.
+6. **`rng.js` extras:** `uniform(rng, lo, hi)` (U(lo,hi), one draw) and `compareIds(a, b)` (code-unit comparator for id tie-breaks). `pick` and `weightedPick` return `undefined` for an empty array and consume no draw. `weightedPick` treats negative weights as 0, falls back to a uniform pick if all weights are 0, and always consumes exactly one draw. `hash32` hashes UTF-16 code units.
+7. **`engines/common.js` semantics:**
+   - `rollDnf(rng, { base, reliability, consistency, crashBase })` consumes ONE draw. `pMech = base*(1.6 − reliability/100)` and `pCrash = crashBase*(1.5 − consistency/100)`; `u < pMech` gives `DNF_MECH`, `u < pMech + pCrash` gives `DNF_CRASH`. Example (GP race): `{ base: 0.03, crashBase: 0.015 }`; halve both for the sprint.
+   - `awardTable` gives `table[i]` to the i-th FIN entrant in `order`. Ids absent from `statusMap` count as FIN. Only scoring ids are returned.
+   - `sumPoints` returns keys in sorted order.
+   - Extra exports: `clamp(x, lo, hi)` and `entrantPersonIds(entrant)` (works for driver, car and crew entrants).
