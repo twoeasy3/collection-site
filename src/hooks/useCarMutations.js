@@ -36,16 +36,25 @@ export function useCarMutations({
     } catch { showToast(API_UNREACHABLE, 'error'); }
   }, [showToast]);
 
+  // Resolves one AI suggestion from the maintenance table. Local state is
+  // updated too, so the row disappears and a second action on the same car
+  // builds on this one instead of overwriting it from a stale copy.
+  const applyAiResolution = useCallback((updated) => {
+    setCars(prev => prev.map(c => c.ID === updated.ID ? updated : c));
+    setSelectedCar(prev => prev && prev.ID === updated.ID ? updated : prev);
+    saveSingleCar(updated);
+  }, [setCars, setSelectedCar, saveSingleCar]);
+
   const handleRejectAiSuggestion = useCallback(async (car, field) => {
     const appField = AI_FIELD_TO_APP_FIELD[field];
     const note = await dialog.prompt({ title: `Reject AI ${field}`, message: 'Note for why this is being rejected (helps the next AI pass avoid the same mistake).', defaultValue: car.AiRejected || '', multiline: true, confirmLabel: 'Reject', danger: true });
     if (note === null) return;
-    saveSingleCar({ ...car, [appField]: AI_FIELD_EMPTY_VALUE[field], AiSuggested: omitKey(car.AiSuggested, field), AiRejected: note });
-  }, [saveSingleCar, dialog]);
+    applyAiResolution({ ...car, [appField]: AI_FIELD_EMPTY_VALUE[field], AiSuggested: omitKey(car.AiSuggested, field), AiRejected: note });
+  }, [applyAiResolution, dialog]);
 
   const handleApproveAiSuggestion = useCallback((car, field) => {
-    saveSingleCar({ ...car, AiSuggested: omitKey(car.AiSuggested, field) });
-  }, [saveSingleCar]);
+    applyAiResolution({ ...car, AiSuggested: omitKey(car.AiSuggested, field) });
+  }, [applyAiResolution]);
 
   const handlePublish = async () => {
     try {

@@ -73,8 +73,15 @@ export const toAppCar = (row) => ({
   ImageVersion: row.image_version || 0,
 });
 
-export const AI_FIELD_TO_APP_FIELD = { year: 'Year', series: 'Series', category: 'Category', description: 'Description', country: 'Country' };
-export const AI_FIELD_EMPTY_VALUE = { year: '', series: '', description: '', category: [], country: [] };
+// Placeholder rows created by "Fill to ID" to reserve IDs. Hidden from the
+// public display (also enforced server-side in worker.js).
+export const UNNAMED_CAR_MODEL = 'UNNAMED_CAR';
+
+// Fields an AI pass may fill in, keyed as they appear in ai_suggested.
+// Rejecting a suggestion resets the field to its empty value; Model can't be
+// blank, so a rejected model goes back to the placeholder name.
+export const AI_FIELD_TO_APP_FIELD = { make: 'Make', model: 'Model', brand: 'Brand', year: 'Year', series: 'Series', category: 'Category', description: 'Description', country: 'Country' };
+export const AI_FIELD_EMPTY_VALUE = { make: '', model: UNNAMED_CAR_MODEL, brand: '', year: '', series: '', description: '', category: [], country: [] };
 export const omitKey = (obj, key) => { const { [key]: _omitted, ...rest } = obj || {}; return rest; };
 
 export const toDBRow = (car) => ({
@@ -96,9 +103,6 @@ export const toDBRow = (car) => ({
   image_version: car.ImageVersion || 0,
 });
 
-// Placeholder rows created by "Fill to ID" to reserve IDs. Hidden from the
-// public display (also enforced server-side in worker.js).
-export const UNNAMED_CAR_MODEL = 'UNNAMED_CAR';
 export const isUnnamedCar = (car) => String(car.Model || '').trim().toUpperCase() === UNNAMED_CAR_MODEL;
 
 // Template for a brand-new car row; pass overrides for anything non-empty.
