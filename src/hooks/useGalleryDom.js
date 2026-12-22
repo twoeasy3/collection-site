@@ -62,7 +62,13 @@ export function useSelectedCardHighlight(gridPaneRef, selectedId, selectedGroup)
 // into view. `scrollKey` bundles the filter inputs whose change should
 // re-trigger the scroll even when the selection itself didn't move.
 export function useAutoScrollToSelection({ enabled, gridPaneRef, selectedCar, selectedCarGroup, groupsRef, scrollKey, ignoreBrand }) {
+  const selectedId = selectedCar?.ID ?? null;
+  const lastScrollKey = useRef(scrollKey);
   useEffect(() => {
+    // Only a filter change may send the pane back to the top; a selection
+    // that simply isn't in the grid leaves the scroll position alone.
+    const filtersChanged = lastScrollKey.current !== scrollKey;
+    lastScrollKey.current = scrollKey;
     if (!enabled || !selectedCar) return;
     const raf = requestAnimationFrame(() => {
       const pane = gridPaneRef.current;
@@ -86,8 +92,10 @@ export function useAutoScrollToSelection({ enabled, gridPaneRef, selectedCar, se
           }
         }
       }
-      if (pane) pane.scrollTo({ top: 0, behavior: 'smooth' });
+      if (pane && filtersChanged) pane.scrollTo({ top: 0, behavior: 'smooth' });
     });
     return () => cancelAnimationFrame(raf);
-  }, [enabled, scrollKey, selectedCar, selectedCarGroup]);
+    // Keyed on the car's ID, not the object: saving an edit or resolving an AI
+    // guess replaces the object and must not scroll the list.
+  }, [enabled, scrollKey, selectedId, selectedCarGroup]);
 }
