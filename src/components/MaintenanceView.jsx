@@ -1,8 +1,9 @@
 import { thStyle, tdStyle } from '../constants';
 import { AI_FIELD_TO_APP_FIELD } from '../utils/carUtils';
 import DataQualityView from './DataQualityView';
+import AiReviewCards from './AiReviewCards';
 
-const tabBtn = (active) => ({ padding: '5px 12px', fontSize: '0.8em', fontWeight: 'bold', backgroundColor: active ? '#fd7e14' : 'transparent', color: active ? '#fff' : '#fd7e14', border: 'none', cursor: 'pointer' });
+const tabBtn = (active) => ({ flexShrink: 0, padding: '8px 12px', fontSize: '0.8em', fontWeight: 'bold', backgroundColor: active ? '#fd7e14' : 'transparent', color: active ? '#fff' : '#fd7e14', border: 'none', cursor: 'pointer' });
 const tableWrap = { flexGrow: 1, overflow: 'auto', padding: '0 10px', contain: 'content' };
 const tableStyle = { width: '100%', tableLayout: 'fixed', borderCollapse: 'collapse', fontSize: '0.85em' };
 const emptyCell = { ...tdStyle, textAlign: 'center', color: '#28a745', fontWeight: 'bold', padding: '30px' };
@@ -130,13 +131,13 @@ function AiSuggestionsTable({ pendingAiSuggestions, onEditCar, onApprove, onReje
 function MaintenanceView({
   cars, missingData, missingLoading, missingSubTab, setMissingSubTab, onRefresh,
   brokenCars, onSelectBrokenCar,
-  pendingAiSuggestions, onEditSuggestionCar, onApproveSuggestion, onRejectSuggestion,
-  onEditCar,
+  pendingAiSuggestions, onEditSuggestionCar, onApproveSuggestion, onRejectSuggestion, onApproveAllSuggestions,
+  onEditCar, isMobile, imageUpdates,
 }) {
   return (
     <div style={{ flexGrow: 1, display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
-      <div style={{ padding: '10px 15px', backgroundColor: 'var(--bg)', borderBottom: '1px solid var(--bd)', display: 'flex', alignItems: 'center', gap: '12px', flexShrink: 0 }}>
-        <div style={{ display: 'flex', border: '1px solid #fd7e14', borderRadius: '4px', overflow: 'hidden' }}>
+      <div style={{ padding: isMobile ? '8px 10px' : '10px 15px', backgroundColor: 'var(--bg)', borderBottom: '1px solid var(--bd)', display: 'flex', alignItems: 'center', gap: '12px', flexShrink: 0, overflowX: 'auto' }}>
+        <div style={{ display: 'flex', flexShrink: 0, border: '1px solid #fd7e14', borderRadius: '4px', overflow: 'hidden', whiteSpace: 'nowrap' }}>
           <button onClick={() => setMissingSubTab('missing')} style={tabBtn(missingSubTab === 'missing')}>Missing Files {!missingLoading && `(${missingData.length})`}</button>
           <button onClick={() => setMissingSubTab('broken')} style={tabBtn(missingSubTab === 'broken')}>Broken Images ({brokenCars.length})</button>
           <button onClick={() => setMissingSubTab('aiSuggestions')} style={tabBtn(missingSubTab === 'aiSuggestions')}>AI Suggestions ({pendingAiSuggestions.length})</button>
@@ -150,7 +151,10 @@ function MaintenanceView({
       </div>
       {missingSubTab === 'missing' && <MissingFilesTable missingData={missingData} missingLoading={missingLoading} />}
       {missingSubTab === 'broken' && <BrokenImagesTable brokenCars={brokenCars} onSelectCar={onSelectBrokenCar} />}
-      {missingSubTab === 'aiSuggestions' && (
+      {missingSubTab === 'aiSuggestions' && isMobile && (
+        <AiReviewCards pendingAiSuggestions={pendingAiSuggestions} imageUpdates={imageUpdates} onEditCar={onEditSuggestionCar} onApprove={onApproveSuggestion} onReject={onRejectSuggestion} onApproveAll={onApproveAllSuggestions} />
+      )}
+      {missingSubTab === 'aiSuggestions' && !isMobile && (
         <AiSuggestionsTable pendingAiSuggestions={pendingAiSuggestions} onEditCar={onEditSuggestionCar} onApprove={onApproveSuggestion} onReject={onRejectSuggestion} />
       )}
       {missingSubTab === 'quality' && <DataQualityView cars={cars} onEditCar={onEditCar} />}
