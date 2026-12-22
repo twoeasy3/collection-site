@@ -5,7 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -n vite,flask -c blue,green \"vite\" \"python server.py\"",
+    "prebuild": "node -e \"const f='scripts/sim/build-template-index.mjs';if(require('fs').existsSync(f))process.exit(require('child_process').spawnSync(process.execPath,[f],{stdio:'inherit'}).status??1)\"",
     "build": "vite build",
+    "test:sim": "node --no-warnings --import ./tests/sim/register.mjs --test 'tests/sim/**/*.test.mjs'",
+    "sim:templates": "node scripts/sim/build-template-index.mjs",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy"
   },
