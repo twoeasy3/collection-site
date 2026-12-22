@@ -31,18 +31,31 @@ export const CarCardImage = React.memo(({ id, model, imageUpdate, eagerLoad }) =
   prev.eagerLoad === next.eagerLoad
 );
 
+// Make and model as they appear on a card. A part that is still a pending AI
+// guess is tinted like an AI-guessed year so it reads as unconfirmed.
+const AI_NAME_STYLE = { color: 'var(--ai-year-color)' };
+const CardName = ({ car, hideMake, aiPendingFields }) => {
+  const isCustom = car.Supername && car.Supername.trim().toLowerCase() === 'custom';
+  const parts = [
+    isCustom && { key: 'custom', text: car.Supername.trim() },
+    !hideMake && car.Make && { key: 'make', text: car.Make, ai: aiPendingFields.includes('make') },
+    car.Model && { key: 'model', text: car.Model, ai: aiPendingFields.includes('model') },
+  ].filter(Boolean);
+  return parts.map((part, i) => (
+    <React.Fragment key={part.key}>
+      {i > 0 && ' '}
+      {part.ai ? <span style={AI_NAME_STYLE} title="AI guess, not yet reviewed">{part.text}</span> : part.text}
+    </React.Fragment>
+  ));
+};
+
 // Receives imageUpdate only for its own car ID so uploads don't re-render other cards.
 export const GalleryCard = React.memo(({ car, groupName, isGalleryEditingRef, sidebarView, imageUpdate, fallbackGridImage, onSelect, showToast, eagerLoad, hideId, isPublic, stats }) => {
   const validYear = car.Year && car.Year.toUpperCase() !== 'N/A' ? car.Year : null;
   const aiPendingFields = car.AiSuggested ? Object.keys(car.AiSuggested) : [];
   const aiYearPending = aiPendingFields.includes('year');
   const aiOtherPending = !isPublic && aiPendingFields.some(f => f !== 'year');
-  const isCustom = car.Supername && car.Supername.trim().toLowerCase() === 'custom';
-  const customPrefix = isCustom ? car.Supername.trim() : null;
   const hideMake = (car.NameFormat || 0) === 2 || sidebarView === 'make';
-  const nameWithoutYear = hideMake
-    ? [customPrefix, car.Model].filter(Boolean).join(' ')
-    : [customPrefix, car.Make, car.Model].filter(Boolean).join(' ');
 
   const handleClick = useCallback(() => {
     if (isGalleryEditingRef.current) {
@@ -81,7 +94,7 @@ export const GalleryCard = React.memo(({ car, groupName, isGalleryEditingRef, si
       }}>
         {!hideId && <span style={{ color: 'var(--tx-3)', marginRight: '5px' }}>#{car.ID}</span>}
         {sidebarView !== 'decade' && validYear && <span style={{ color: aiYearPending ? 'var(--ai-year-color)' : 'var(--year-color)', marginRight: '4px', fontWeight: 'bold' }}>{validYear}</span>}
-        {nameWithoutYear}
+        <CardName car={car} hideMake={hideMake} aiPendingFields={aiPendingFields} />
         {car.Make && <CountryFlags make={car.Make} carCountry={car.Country} />}
         {car.Broken_image === 'TRUE' && <span style={{ color: '#ff4d4d', marginLeft: '5px', fontWeight: 'bold' }}>[Broken]</span>}
       </div>
@@ -102,12 +115,7 @@ export const StackedCard = React.memo(({ firstCar, groupName, count, stackCarIds
   const aiPendingFields = firstCar.AiSuggested ? Object.keys(firstCar.AiSuggested) : [];
   const aiYearPending = aiPendingFields.includes('year');
   const aiOtherPending = !isPublic && aiPendingFields.some(f => f !== 'year');
-  const isCustom = firstCar.Supername && firstCar.Supername.trim().toLowerCase() === 'custom';
-  const customPrefix = isCustom ? firstCar.Supername.trim() : null;
   const hideMake = (firstCar.NameFormat || 0) === 2 || sidebarView === 'make';
-  const nameWithoutYear = hideMake
-    ? [customPrefix, firstCar.Model].filter(Boolean).join(' ')
-    : [customPrefix, firstCar.Make, firstCar.Model].filter(Boolean).join(' ');
   const version = imageUpdate || firstCar.ImageVersion;
   const src = `${BASE_PATH}/half_standard_cars/${firstCar.ID} (1).jpg${version ? `?t=${version}` : ''}`;
 
@@ -130,7 +138,7 @@ export const StackedCard = React.memo(({ firstCar, groupName, count, stackCarIds
         </div>
         <div style={{ fontSize: '0.8em', padding: '2px 4px', color: 'var(--tx)', lineHeight: '1em', height: '2em', whiteSpace: 'normal', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', textOverflow: 'ellipsis', wordWrap: 'break-word', boxSizing: 'content-box' }}>
           {sidebarView !== 'decade' && validYear && <span style={{ color: aiYearPending ? 'var(--ai-year-color)' : 'var(--year-color)', marginRight: '4px', fontWeight: 'bold' }}>{validYear}</span>}
-          {nameWithoutYear}
+          <CardName car={firstCar} hideMake={hideMake} aiPendingFields={aiPendingFields} />
           {firstCar.Make && <CountryFlags make={firstCar.Make} carCountry={firstCar.Country} />}
           {firstCar.Brand && firstCar.Brand.trim() && <span style={{ color: 'var(--tx-3)', marginLeft: '4px' }}>{firstCar.Brand.trim()}</span>}
         </div>
