@@ -405,6 +405,8 @@ function App({ isPublic = false }) {
             onEditSuggestionCar={(car) => openCarInGallery(car, true)}
             onApproveSuggestion={mutations.handleApproveAiSuggestion}
             onRejectSuggestion={mutations.handleRejectAiSuggestion}
+            onApproveAllSuggestions={mutations.handleApproveAllAiSuggestions}
+            isMobile={isMobile} imageUpdates={imageUpdates}
           />
         )}
 

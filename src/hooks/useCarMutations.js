@@ -56,6 +56,10 @@ export function useCarMutations({
     applyAiResolution({ ...car, AiSuggested: omitKey(car.AiSuggested, field) });
   }, [applyAiResolution]);
 
+  const handleApproveAllAiSuggestions = useCallback((car) => {
+    applyAiResolution({ ...car, AiSuggested: {} });
+  }, [applyAiResolution]);
+
   const handlePublish = async () => {
     try {
       const response = await publishSite();
@@ -194,7 +198,7 @@ export function useCarMutations({
   return {
     backupAvailable,
     saveToDB, saveSingleCar, handleSaveGalleryDraft, handleApplyGalleryEdits, cancelGalleryEdits,
-    handleApproveAiSuggestion, handleRejectAiSuggestion,
+    handleApproveAiSuggestion, handleRejectAiSuggestion, handleApproveAllAiSuggestions,
     handlePublish, undoSave,
     handleCreateNew, handleFillToId, handleDeleteGallery, handleSwapIds,
   };
