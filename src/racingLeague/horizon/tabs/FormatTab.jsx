@@ -1,7 +1,43 @@
-import { useState } from 'react';
-import { RACE_POINTS } from '../data';
+import { useCallback, useState } from 'react';
+import { RACE_POINTS, TIERS, CLASSES } from '../data';
+import TierSwitch from '../../shared/TierSwitch';
+import WhatIfSimulator from '../../shared/WhatIfSimulator';
+import { rescoreHorizon } from '../../shared/rescoring';
 
 const pointsAt = (pos) => (pos >= 1 && pos <= RACE_POINTS.length ? RACE_POINTS[pos - 1] : 0);
+
+function HorizonWhatIf() {
+  const [tierId, setTierId] = useState('tier1');
+  const [cls, setCls] = useState(CLASSES[0]);
+  const tier = TIERS[tierId];
+  const { season, teamsByClass, teamById } = tier;
+
+  const actual = season.finalStandings[cls];
+  const rescore = useCallback(
+    ({ racePoints }) => rescoreHorizon(season, { [cls]: teamsByClass[cls] }, { racePoints })[cls],
+    [season, teamsByClass, cls],
+  );
+  const labelFor = useCallback(id => teamById[id]?.name ?? id, [teamById]);
+
+  return (
+    <>
+      <TierSwitch tiers={TIERS} tier={tierId} onChange={setTierId} />
+      <div className="rl-toggle-row">
+        {CLASSES.map(c => (
+          <button key={c} className={`rl-toggle-btn${cls === c ? ' active' : ''}`} onClick={() => setCls(c)}>{c}</button>
+        ))}
+      </div>
+      <WhatIfSimulator
+        actual={actual}
+        rescore={rescore}
+        labelFor={labelFor}
+        fieldSize={teamsByClass[cls].length}
+        defaultCustom={RACE_POINTS}
+        entityLabel="Team"
+      />
+    </>
+  );
+}
 
 function FormatTab() {
   const [posA, setPosA] = useState(1);
@@ -65,6 +101,9 @@ function FormatTab() {
           </div>
         </div>
       </div>
+
+      <div className="rl-section-title">What if?</div>
+      <HorizonWhatIf />
     </div>
   );
 }

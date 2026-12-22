@@ -1,13 +1,29 @@
-import { useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { TIERS } from '../data';
 import TierSwitch from '../../shared/TierSwitch';
 import { carImageUrl } from '../../shared/carImages';
+import HeadToHead from '../../shared/HeadToHead';
+import { compareEntrants, solarisOrders } from '../../shared/headToHead';
 
 function TeamsTab() {
   const [tierId, setTierId] = useState('tier1');
   const [selectedDriverId, setSelectedDriverId] = useState(null);
+  const [h2hSprints, setH2hSprints] = useState(false);
   const tier = TIERS[tierId];
   const { teams, driversByTeam, teamById, driverById, season } = tier;
+
+  const h2hEntrants = useMemo(
+    () => teams.flatMap(t => driversByTeam[t.id].map(d => ({ id: d.id, label: `#${d.number} ${d.name}`, color: t.colorPrimary }))),
+    [teams, driversByTeam],
+  );
+  // Follows the selected driver (and their teammate); with nothing selected
+  // HeadToHead falls back to the first pair, i.e. the first team's drivers.
+  const h2hDefaultA = selectedDriverId ?? undefined;
+  const h2hDefaultB = selectedDriverId ? driversByTeam[driverById[selectedDriverId].teamId].find(d => d.id !== selectedDriverId)?.id : undefined;
+  const h2hCompute = useCallback((idA, idB) => {
+    const { races, ...opts } = solarisOrders(season.races, h2hSprints);
+    return compareEntrants(races, opts.getOrder, idA, idB, opts);
+  }, [season, h2hSprints]);
 
   const pointsFor = (driverId) => season.finalDriverStandings.find(d => d.id === driverId)?.points ?? 0;
   const rankFor = (id) => season.finalDriverStandings.findIndex(x => x.id === id) + 1;
@@ -89,6 +105,21 @@ function TeamsTab() {
           <button className="rl-detail-close" onClick={() => setSelectedDriverId(null)} aria-label="Close">×</button>
         </div>
       )}
+
+      <div className="rl-section-title">Head to head</div>
+      <HeadToHead
+        key={tierId}
+        entrants={h2hEntrants}
+        defaultA={h2hDefaultA}
+        defaultB={h2hDefaultB}
+        compute={h2hCompute}
+        controls={(
+          <div className="rl-toggle-row">
+            <button className={`rl-toggle-btn${!h2hSprints ? ' active' : ''}`} onClick={() => setH2hSprints(false)}>Grands prix only</button>
+            <button className={`rl-toggle-btn${h2hSprints ? ' active' : ''}`} onClick={() => setH2hSprints(true)}>Include sprints</button>
+          </div>
+        )}
+      />
     </div>
   );
 }
