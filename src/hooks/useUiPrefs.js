@@ -21,7 +21,11 @@ export function useUiPrefs() {
   const [sortMode, setSortMode] = useState(() => (localStorage.getItem('sortMode') === 'rating' ? 'rating' : 'name'));
   useEffect(() => { localStorage.setItem('sortMode', sortMode); }, [sortMode]);
 
-  const [autoScroll, setAutoScroll] = useState(() => localStorage.getItem('autoScroll') !== 'false');
+  // On by default on desktop, off on phones, until the user picks one.
+  const [autoScroll, setAutoScroll] = useState(() => {
+    const saved = localStorage.getItem('autoScroll');
+    return saved === null ? window.innerWidth >= 700 : saved !== 'false';
+  });
   const toggleAutoScroll = useCallback(() => {
     setAutoScroll(prev => { const next = !prev; localStorage.setItem('autoScroll', String(next)); return next; });
   }, []);

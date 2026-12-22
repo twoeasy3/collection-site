@@ -92,6 +92,9 @@ function AppSidebar({
       {isMobile && (
         <div style={{ padding: '8px', borderBottom: '1px solid var(--sb-border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
           <ThemeToggle theme={view.theme} setTheme={view.setTheme} />
+          <button onClick={view.toggleAutoScroll} title="Scroll the gallery to the selected car" style={{ padding: '4px 8px', fontSize: '0.7em', fontWeight: 'bold', borderRadius: '4px', cursor: 'pointer', border: '1px solid #6c757d', backgroundColor: view.autoScroll ? '#6c757d' : 'transparent', color: view.autoScroll ? '#fff' : '#888' }}>
+            {view.autoScroll ? 'AUTO SCROLL' : 'SCROLL OFF'}
+          </button>
           <button onClick={() => setSidebarOpen(false)} style={{ padding: '4px 12px', backgroundColor: '#dc3545', color: '#fff', border: 'none', borderRadius: '4px', fontWeight: 'bold', cursor: 'pointer', fontSize: '0.85em' }}>✕ Close</button>
         </div>
       )}
